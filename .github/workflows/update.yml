@@ -1,4 +1,4 @@
-```yaml
+
 name: Update Polish EPG
 
 on:
@@ -132,4 +132,4 @@ jobs:
           else
             echo "EPG bez zmian"
           fi
-```
+
