@@ -24,37 +24,57 @@ jobs:
 
       - name: Download and modify EPG
         run: |
+        
           cat > fix.py <<'PY'
           import urllib.request
           import xml.etree.ElementTree as ET
+          import re
 
           url = "https://epg.ovh/pl.xml"
           print("Pobieram EPG...")
           data = urllib.request.urlopen(url, timeout=180).read()
-
-          print("Przetwarzam XMLTV...")
           root = ET.fromstring(data)
 
           added = 0
 
           for channel in root.findall("channel"):
               names = channel.findall("display-name")
-              for name in names:
-                  if name.text:
-                      value = name.text.strip()
-                      if value and not value.startswith("(PL) "):
-                          new_name = ET.Element("display-name", name.attrib)
-                          new_name.text = "(PL) " + value
-                          channel.append(new_name)
+              originals = [
+                  (n.text or "").strip()
+                  for n in names if (n.text or "").strip()
+              ]
+
+              existing = {n.casefold() for n in originals}
+
+              for original in originals:
+                  base = re.sub(r'^\(PL\)\s*', '', original,
+                                flags=re.I)
+                  base = re.sub(r'\s*4K\+\s*$', '', base,
+                                flags=re.I).strip()
+                  base = re.sub(r'\s+', ' ', base)
+
+                  if not base:
+                      continue
+
+                  for alias in [
+                      "(PL) " + base,
+                      "(PL) " + base + " 4K+"
+                  ]:
+                      if alias.casefold() not in existing:
+                          ET.SubElement(channel, "display-name").text = alias
+                          existing.add(alias.casefold())
                           added += 1
 
-          tree = ET.ElementTree(root)
-          tree.write("pl-fixed.xml", encoding="utf-8",
-                     xml_declaration=True)
+          ET.ElementTree(root).write(
+              "pl-fixed.xml",
+              encoding="utf-8",
+              xml_declaration=True
+          )
 
-          print("Dodano alternatywnych nazw:", added)
-          print("Liczba kanałów:", len(root.findall("channel")))
+          print("Dodano nazw:", added)
+          print("Kanałów:", len(root.findall("channel")))
           PY
+
 
           python fix.py
 
