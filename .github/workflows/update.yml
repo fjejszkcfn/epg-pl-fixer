@@ -24,57 +24,84 @@ jobs:
 
       - name: Download and modify EPG
         run: |
-        
           cat > fix.py <<'PY'
           import urllib.request
           import xml.etree.ElementTree as ET
           import re
 
           url = "https://epg.ovh/pl.xml"
+
           print("Pobieram EPG...")
-          data = urllib.request.urlopen(url, timeout=180).read()
+          request = urllib.request.Request(
+              url,
+              headers={"User-Agent": "EPG-XMLTV-Fixer/1.0"}
+          )
+          data = urllib.request.urlopen(request, timeout=300).read()
+
+          print("Przetwarzam XMLTV...")
           root = ET.fromstring(data)
 
           added = 0
 
           for channel in root.findall("channel"):
               names = channel.findall("display-name")
+
               originals = [
                   (n.text or "").strip()
-                  for n in names if (n.text or "").strip()
+                  for n in names
+                  if (n.text or "").strip()
               ]
 
               existing = {n.casefold() for n in originals}
 
               for original in originals:
-                  base = re.sub(r'^\(PL\)\s*', '', original,
-                                flags=re.I)
-                  base = re.sub(r'\s*4K\+\s*$', '', base,
-                                flags=re.I).strip()
+                  base = re.sub(
+                      r'^\(PL\)\s*',
+                      '',
+                      original,
+                      flags=re.IGNORECASE
+                  )
+
+                  base = re.sub(
+                      r'\s*4K\+\s*$',
+                      '',
+                      base,
+                      flags=re.IGNORECASE
+                  ).strip()
+
                   base = re.sub(r'\s+', ' ', base)
 
                   if not base:
                       continue
 
-                  for alias in [
+                  aliases = [
+                      base,
                       "(PL) " + base,
                       "(PL) " + base + " 4K+"
-                  ]:
+                  ]
+
+                  for alias in aliases:
                       if alias.casefold() not in existing:
-                          ET.SubElement(channel, "display-name").text = alias
+                          ET.SubElement(
+                              channel,
+                              "display-name"
+                          ).text = alias
+
                           existing.add(alias.casefold())
                           added += 1
 
-          ET.ElementTree(root).write(
+          tree = ET.ElementTree(root)
+
+          tree.write(
               "pl-fixed.xml",
               encoding="utf-8",
               xml_declaration=True
           )
 
-          print("Dodano nazw:", added)
-          print("Kanałów:", len(root.findall("channel")))
+          print("Dodano alternatywnych nazw:", added)
+          print("Liczba kanałów:", len(root.findall("channel")))
+          print("Gotowe!")
           PY
-
 
           python fix.py
 
@@ -83,10 +110,10 @@ jobs:
           git config user.name "EPG Bot"
           git config user.email "epg-bot@users.noreply.github.com"
           git add pl-fixed.xml
+
           if ! git diff --cached --quiet; then
             git commit -m "Update Polish EPG"
             git push
           else
             echo "EPG bez zmian"
           fi
-          
