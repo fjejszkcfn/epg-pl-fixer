@@ -1,0 +1,72 @@
+
+name: Update Polish EPG
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "17 */6 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Prepare Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Download and modify EPG
+        run: |
+          cat > fix.py <<'PY'
+          import urllib.request
+          import xml.etree.ElementTree as ET
+
+          url = "https://epg.ovh/pl.xml"
+          print("Pobieram EPG...")
+          data = urllib.request.urlopen(url, timeout=180).read()
+
+          print("Przetwarzam XMLTV...")
+          root = ET.fromstring(data)
+
+          added = 0
+
+          for channel in root.findall("channel"):
+              names = channel.findall("display-name")
+              for name in names:
+                  if name.text:
+                      value = name.text.strip()
+                      if value and not value.startswith("(PL) "):
+                          new_name = ET.Element("display-name", name.attrib)
+                          new_name.text = "(PL) " + value
+                          channel.append(new_name)
+                          added += 1
+
+          tree = ET.ElementTree(root)
+          tree.write("pl-fixed.xml", encoding="utf-8",
+                     xml_declaration=True)
+
+          print("Dodano alternatywnych nazw:", added)
+          print("Liczba kanałów:", len(root.findall("channel")))
+          PY
+
+          python fix.py
+
+      - name: Save updated EPG
+        run: |
+          git config user.name "EPG Bot"
+          git config user.email "epg-bot@users.noreply.github.com"
+          git add pl-fixed.xml
+          if ! git diff --cached --quiet; then
+            git commit -m "Update Polish EPG"
+            git push
+          else
+            echo "EPG bez zmian"
+          fi
+          
