@@ -1,4 +1,4 @@
-
+```yaml
 name: Update Polish EPG
 
 on:
@@ -75,7 +75,7 @@ jobs:
                   )
 
                   base = re.sub(
-                      r'\s*4K\+\s*$',
+                      r'\s*(?:4K\+|HD\+)\s*$',
                       '',
                       base,
                       flags=re.IGNORECASE
@@ -89,7 +89,8 @@ jobs:
                   aliases = [
                       base,
                       "(PL) " + base,
-                      "(PL) " + base + " 4K+"
+                      "(PL) " + base + " 4K+",
+                      "(PL) " + base + " HD+"
                   ]
 
                   for alias in aliases:
@@ -131,3 +132,4 @@ jobs:
           else
             echo "EPG bez zmian"
           fi
+```
