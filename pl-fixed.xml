@@ -1063917,62 +1063917,61 @@ Sezon: 2026.</desc>
     <desc lang="pl">Marcin Klimkowski.</desc>
     <category lang="pl">Radio</category>
   </programme>
-  <programme start="20261208000100 +0000" stop="20261208010100 +0000" channel="Radio 357">
+  <programme start="20261208000100 +0000" stop="20261208010000 +0000" channel="Radio 357">
     <title lang="pl">Noc do innych niepodobna</title>
     <desc lang="pl">Radio 357.</desc>
     <category lang="pl">Radio</category>
   </programme>
-  <programme start="20261208010100 +0000" stop="20261208030100 +0000" channel="Radio 357">
+  <programme start="20261208010100 +0000" stop="20261208030000 +0000" channel="Radio 357">
     <title lang="pl">Gadu gadu nocą - powtórka</title>
     <desc lang="pl">Radio 357.</desc>
     <category lang="pl">Radio</category>
   </programme>
-  <programme start="20261208030100 +0000" stop="20261208050100 +0000" channel="Radio 357">
+  <programme start="20261208030100 +0000" stop="20261208050000 +0000" channel="Radio 357">
     <title lang="pl">Noc do innych niepodobna</title>
     <desc lang="pl">Radio 357.</desc>
     <category lang="pl">Radio</category>
   </programme>
-  <programme start="20261208050100 +0000" stop="20261208080100 +0000" channel="Radio 357">
+  <programme start="20261208050100 +0000" stop="20261208080000 +0000" channel="Radio 357">
     <title lang="pl">Ranek</title>
     <desc lang="pl">Marcin Łukawski.</desc>
     <category lang="pl">Radio</category>
   </programme>
-  <programme start="20261208080100 +0000" stop="20261208110100 +0000" channel="Radio 357">
+  <programme start="20261208080100 +0000" stop="20261208110000 +0000" channel="Radio 357">
     <title lang="pl">Kieruj się na południe</title>
     <desc lang="pl">Marek Niedźwiecki.</desc>
     <category lang="pl">Radio</category>
   </programme>
-  <programme start="20261208110100 +0000" stop="20261208120100 +0000" channel="Radio 357">
+  <programme start="20261208110100 +0000" stop="20261208120000 +0000" channel="Radio 357">
     <title lang="pl">Co Państwo na to?</title>
     <desc lang="pl">Kuba Strzyczkowski.</desc>
     <category lang="pl">Radio</category>
   </programme>
-  <programme start="20261208120100 +0000" stop="20261208150100 +0000" channel="Radio 357">
+  <programme start="20261208120100 +0000" stop="20261208150000 +0000" channel="Radio 357">
     <title lang="pl">Mam grać?</title>
     <desc lang="pl">Bisior.</desc>
     <category lang="pl">Radio</category>
   </programme>
   <programme start="20261208150100 +0000" stop="20261208170100 +0000" channel="Radio 357">
-    <title lang="pl">Popołudniówka 357</title>
-    <desc lang="pl">Krzysztof Zimoch.</desc>
+    <title lang="pl">LIVE - 16:00 - Popołudniówka 357 - Krzysztof Zimoch</title>
     <category lang="pl">Radio</category>
   </programme>
-  <programme start="20261208170100 +0000" stop="20261208180100 +0000" channel="Radio 357">
+  <programme start="20261208170100 +0000" stop="20261208180000 +0000" channel="Radio 357">
     <title lang="pl">Pod osłoną nieba</title>
     <desc lang="pl">Darek Król.</desc>
     <category lang="pl">Radio</category>
   </programme>
-  <programme start="20261208180100 +0000" stop="20261208200100 +0000" channel="Radio 357">
+  <programme start="20261208180100 +0000" stop="20261208200000 +0000" channel="Radio 357">
     <title lang="pl">Gruzja</title>
     <desc lang="pl">Paweł Jóźwicki.</desc>
     <category lang="pl">Radio</category>
   </programme>
-  <programme start="20261208200100 +0000" stop="20261208210100 +0000" channel="Radio 357">
+  <programme start="20261208200100 +0000" stop="20261208210000 +0000" channel="Radio 357">
     <title lang="pl">Plac na rozdrożu</title>
     <desc lang="pl">Marcin Klimkowski.</desc>
     <category lang="pl">Radio</category>
   </programme>
-  <programme start="20261208210100 +0000" stop="20261208230100 +0000" channel="Radio 357">
+  <programme start="20261208210100 +0000" stop="20261208230000 +0000" channel="Radio 357">
     <title lang="pl">Włącz ten hałas</title>
     <desc lang="pl">Łukasz Dunaj.</desc>
     <category lang="pl">Radio</category>
@@ -1064107,7 +1064106,7 @@ Sezon: 2026.</desc>
     <desc lang="pl">Radio 357.</desc>
     <category lang="pl">Radio</category>
   </programme>
-  <programme start="20261211030100 +0000" stop="20261211040100 +0000" channel="Radio 357">
+  <programme start="20261211030100 +0000" stop="20261211050100 +0000" channel="Radio 357">
     <title lang="pl">Noc do innych niepodobna</title>
     <desc lang="pl">Radio 357.</desc>
     <category lang="pl">Radio</category>
@@ -1064142,9 +1064141,14 @@ Sezon: 2026.</desc>
     <desc lang="pl">Mateusz Fusiarz.</desc>
     <category lang="pl">Radio</category>
   </programme>
-  <programme start="20261211210100 +0000" stop="20261212060100 +0000" channel="Radio 357">
+  <programme start="20261211210100 +0000" stop="20261211230100 +0000" channel="Radio 357">
     <title lang="pl">Głośni jak miłość</title>
     <desc lang="pl">Piotr Stelmach.</desc>
+    <category lang="pl">Radio</category>
+  </programme>
+  <programme start="20261211230100 +0000" stop="20261212010100 +0000" channel="Radio 357">
+    <title lang="pl">Vibe</title>
+    <desc lang="pl">Bartłomiej Skubisz.</desc>
     <category lang="pl">Radio</category>
   </programme>
   <programme start="20261207050100 +0000" stop="20261207090000 +0000" channel="Radio Nowy Swiat">
@@ -1064190,47 +1064194,46 @@ Sezon: 2026.</desc>
     <title lang="pl">Muzyka do rana</title>
     <category lang="pl">Radio</category>
   </programme>
-  <programme start="20261208050100 +0000" stop="20261208090100 +0000" channel="Radio Nowy Swiat">
+  <programme start="20261208050100 +0000" stop="20261208090000 +0000" channel="Radio Nowy Swiat">
     <title lang="pl">Nowy świt</title>
-    <desc lang="pl">Mateusz Andruszkiewicz. .. Dalej &gt;&gt; Weronika Wawrzkowicz.</desc>
+    <desc lang="pl">Mateusz Andruszkiewicz. .. Dalej &gt;&gt; Weronika Wawrzkowicz | KĄCIK KOSMICZNY - Jędrzej Kowalewski: Rakiety wielokrotnego użytku? prof. Monika Kresa: Magda Umer a język ZNALEZIONE W INTERNECIE: Mateusz Kuśmierek Magdalena Górnicka-Partyka o książce “Co po Trumpie. Ameryka na rozdrożu” FINANSE OSOBISTE: Paweł Orlikowski.</desc>
     <category lang="pl">Radio</category>
   </programme>
-  <programme start="20261208090100 +0000" stop="20261208100100 +0000" channel="Radio Nowy Swiat">
+  <programme start="20261208090100 +0000" stop="20261208100000 +0000" channel="Radio Nowy Swiat">
     <title lang="pl">Igranie z graniem</title>
     <desc lang="pl">Zuzanna Iłenda... Dalej &gt;&gt; | Gość: Luiza Ganczarska (Wonder Woman).</desc>
     <category lang="pl">Radio</category>
   </programme>
-  <programme start="20261208100100 +0000" stop="20261208130100 +0000" channel="Radio Nowy Swiat">
+  <programme start="20261208100100 +0000" stop="20261208130000 +0000" channel="Radio Nowy Swiat">
     <title lang="pl">W środku dnia</title>
-    <desc lang="pl">Jan Niebudek.</desc>
+    <desc lang="pl">Jan Niebudek... Dalej &gt;&gt; | Marcin Masecki: Nowa płyta “Requiem dla snu” KOMITET RODZICIELSKI - Sylwia Ziemacka: Czy boimy się rodzicielstwa? PYPCIE NA JĘZYKU - Michał Rusinek: scena 1.</desc>
     <category lang="pl">Radio</category>
   </programme>
-  <programme start="20261208130100 +0000" stop="20261208150100 +0000" channel="Radio Nowy Swiat">
+  <programme start="20261208130100 +0000" stop="20261208150000 +0000" channel="Radio Nowy Swiat">
     <title lang="pl">Etykieta zastępcza</title>
     <desc lang="pl">Jakub Ferlin.</desc>
     <category lang="pl">Radio</category>
   </programme>
   <programme start="20261208150100 +0000" stop="20261208180100 +0000" channel="Radio Nowy Swiat">
-    <title lang="pl">Nowy Świat po południu</title>
-    <desc lang="pl">Michał Porycki.</desc>
+    <title lang="pl">LIVE - 16:00 - Nowy Świat po południu</title>
     <category lang="pl">Radio</category>
   </programme>
-  <programme start="20261208180100 +0000" stop="20261208200100 +0000" channel="Radio Nowy Swiat">
+  <programme start="20261208180100 +0000" stop="20261208200000 +0000" channel="Radio Nowy Swiat">
     <title lang="pl">Wagle</title>
     <desc lang="pl">Wojciech Waglewski... Dalej &gt;&gt; |...sam z nową muzyką, będzie troszkę muzeum..</desc>
     <category lang="pl">Radio</category>
   </programme>
-  <programme start="20261208200100 +0000" stop="20261208210100 +0000" channel="Radio Nowy Swiat">
+  <programme start="20261208200100 +0000" stop="20261208210000 +0000" channel="Radio Nowy Swiat">
     <title lang="pl">Punkt widzenia</title>
-    <desc lang="pl">Beata Grabarczyk.</desc>
+    <desc lang="pl">Beata Grabarczyk... Dalej &gt;&gt; | Agnieszka Zagner: Mniejszościowy rząd w Izraelu Tomasz Bielecki: Plan Le Pen i Meloni na UE.</desc>
     <category lang="pl">Radio</category>
   </programme>
-  <programme start="20261208210100 +0000" stop="20261208220100 +0000" channel="Radio Nowy Swiat">
+  <programme start="20261208210100 +0000" stop="20261208220000 +0000" channel="Radio Nowy Swiat">
     <title lang="pl">Bezkres</title>
     <desc lang="pl">Mikołaj Tyczyński.</desc>
     <category lang="pl">Radio</category>
   </programme>
-  <programme start="20261208220100 +0000" stop="20261208230100 +0000" channel="Radio Nowy Swiat">
+  <programme start="20261208220100 +0000" stop="20261208230000 +0000" channel="Radio Nowy Swiat">
     <title lang="pl">Między światami</title>
     <desc lang="pl">Mateusz Kuśmierek.</desc>
     <category lang="pl">Radio</category>
@@ -1066917,56 +1066920,56 @@ Sezon: 2026.</desc>
     <date>2026</date>
     <episode-num system="onscreen">S2</episode-num>
   </programme>
-  <programme start="20261208110500 +0100" stop="20261208124000 +0100" channel="Super Express">
-    <title lang="pl">EXPRESS BIEDRZYCKIEJ</title>
-    <desc lang="pl">Express Biedrzyckiej to serwis publicystyczno - informacyjny przedstawiający najważniejsze wydarzenia polityczne w kraju i za granicą.</desc>
-    <date>2026</date>
-    <episode-num system="onscreen">S3</episode-num>
-  </programme>
-  <programme start="20261208124000 +0100" stop="20261208133000 +0100" channel="Super Express">
+  <programme start="20261208110500 +0100" stop="20261208115500 +0100" channel="Super Express">
     <title lang="pl">NIEDYSKRETNIE O POLITYKACH</title>
     <desc lang="pl">Nowy format wideo „Niedyskretnie o Politykach” odsłoni kulisy polskiej sceny władzy, intryg i decyzji, które zapadają za zamkniętymi drzwiami.</desc>
     <date>2025</date>
     <episode-num system="onscreen">E57</episode-num>
   </programme>
-  <programme start="20261208133000 +0100" stop="20261208140000 +0100" channel="Super Express">
+  <programme start="20261208115500 +0100" stop="20261208132000 +0100" channel="Super Express">
+    <title lang="pl">EXPRESS BIEDRZYCKIEJ</title>
+    <desc lang="pl">Express Biedrzyckiej to serwis publicystyczno - informacyjny przedstawiający najważniejsze wydarzenia polityczne w kraju i za granicą.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S3</episode-num>
+  </programme>
+  <programme start="20261208132000 +0100" stop="20261208135500 +0100" channel="Super Express">
     <title lang="pl">ALFABET MILLERA NA ŻYWO</title>
     <date>2026</date>
     <episode-num system="onscreen">S2</episode-num>
   </programme>
-  <programme start="20261208140000 +0100" stop="20261208151500 +0100" channel="Super Express">
+  <programme start="20261208135500 +0100" stop="20261208151000 +0100" channel="Super Express">
     <title lang="pl">SUPER RING</title>
     <desc lang="pl">Artur Jarząbek zaprasza do studia ekspertów oraz gości, by wspólnie przeanalizować najnowsze informacje wpływające na codzienne życie widzów.</desc>
     <date>2026</date>
   </programme>
-  <programme start="20261208151500 +0100" stop="20261208163500 +0100" channel="Super Express">
+  <programme start="20261208151000 +0100" stop="20261208163000 +0100" channel="Super Express">
     <title lang="pl">Komentarze</title>
     <desc lang="pl">Karolina Pajączkowska zaprasza swoich gości do rozmowy na temat bieżących wydarzeń sceny politycznej.</desc>
     <date>2025</date>
     <episode-num system="onscreen">S1</episode-num>
   </programme>
-  <programme start="20261208163500 +0100" stop="20261208165000 +0100" channel="Super Express">
+  <programme start="20261208163000 +0100" stop="20261208164500 +0100" channel="Super Express">
     <title lang="pl">KOMMENTERY</title>
     <desc lang="pl">Doświadczony dziennikarz Adam Feder pyta przechodniów o aktualne tematy polityczne, społeczne i kulturowe.</desc>
     <date>2026</date>
   </programme>
-  <programme start="20261208165000 +0100" stop="20261208172000 +0100" channel="Super Express">
+  <programme start="20261208164500 +0100" stop="20261208171500 +0100" channel="Super Express">
     <title lang="pl">ALFABET MILLERA NA ŻYWO</title>
     <date>2026</date>
     <episode-num system="onscreen">S2</episode-num>
   </programme>
-  <programme start="20261208172000 +0100" stop="20261208182500 +0100" channel="Super Express">
+  <programme start="20261208171500 +0100" stop="20261208182000 +0100" channel="Super Express">
     <title lang="pl">PORANNY RING</title>
     <date>2026</date>
     <episode-num system="onscreen">S2</episode-num>
   </programme>
-  <programme start="20261208182500 +0100" stop="20261208190500 +0100" channel="Super Express">
+  <programme start="20261208182000 +0100" stop="20261208190000 +0100" channel="Super Express">
     <title lang="pl">NAJSZTUB PYTA</title>
     <desc lang="pl">Piotr Najsztub co tydzień zapraszać będzie swoich gości na pogłębioną rozmowę o polityce, wyzwaniach współczesności i czekającej nas przyszłości.</desc>
     <date>2025</date>
-    <episode-num system="onscreen">E53</episode-num>
+    <episode-num system="onscreen">E52</episode-num>
   </programme>
-  <programme start="20261208190500 +0100" stop="20261208200500 +0100" channel="Super Express">
+  <programme start="20261208190000 +0100" stop="20261208200500 +0100" channel="Super Express">
     <title lang="pl">RISERCZ</title>
     <desc lang="pl">Znani publicyści - Joanna Miziołek i Łukasz Warzecha co tydzień podsumują najważniejsze i najgorętsze wydarzenia społeczno-polityczne. Bezkompromisowo, krytycznie i ironicznie będą też recenzować postaci życia publicznego, tworząc autorską Ligę Porażek.</desc>
     <date>2026</date>
@@ -1066978,51 +1066981,56 @@ Sezon: 2026.</desc>
     <date>2025</date>
     <episode-num system="onscreen">E57</episode-num>
   </programme>
-  <programme start="20261208205500 +0100" stop="20261208222500 +0100" channel="Super Express">
+  <programme start="20261208205500 +0100" stop="20261208222000 +0100" channel="Super Express">
     <title lang="pl">EXPRESS BIEDRZYCKIEJ</title>
     <desc lang="pl">Express Biedrzyckiej to serwis publicystyczno - informacyjny przedstawiający najważniejsze wydarzenia polityczne w kraju i za granicą.</desc>
     <date>2026</date>
     <episode-num system="onscreen">S3</episode-num>
   </programme>
-  <programme start="20261208222500 +0100" stop="20261208233000 +0100" channel="Super Express">
+  <programme start="20261208222000 +0100" stop="20261208232000 +0100" channel="Super Express">
     <title lang="pl">PORANNY RING</title>
     <date>2026</date>
     <episode-num system="onscreen">S2</episode-num>
   </programme>
-  <programme start="20261208233000 +0100" stop="20261208234500 +0100" channel="Super Express">
+  <programme start="20261208232000 +0100" stop="20261208233500 +0100" channel="Super Express">
     <title lang="pl">KOMMENTERY</title>
     <desc lang="pl">Doświadczony dziennikarz Adam Feder pyta przechodniów o aktualne tematy polityczne, społeczne i kulturowe.</desc>
     <date>2026</date>
   </programme>
-  <programme start="20261208234500 +0100" stop="20261209002500 +0100" channel="Super Express">
+  <programme start="20261208233500 +0100" stop="20261209001500 +0100" channel="Super Express">
     <title lang="pl">NAJSZTUB PYTA</title>
     <desc lang="pl">Piotr Najsztub co tydzień zapraszać będzie swoich gości na pogłębioną rozmowę o polityce, wyzwaniach współczesności i czekającej nas przyszłości.</desc>
     <date>2025</date>
-    <episode-num system="onscreen">E53</episode-num>
+    <episode-num system="onscreen">E52</episode-num>
   </programme>
-  <programme start="20261209002500 +0100" stop="20261209012500 +0100" channel="Super Express">
-    <title lang="pl">RISERCZ</title>
-    <desc lang="pl">Znani publicyści - Joanna Miziołek i Łukasz Warzecha co tydzień podsumują najważniejsze i najgorętsze wydarzenia społeczno-polityczne. Bezkompromisowo, krytycznie i ironicznie będą też recenzować postaci życia publicznego, tworząc autorską Ligę Porażek.</desc>
+  <programme start="20261209001500 +0100" stop="20261209003000 +0100" channel="Super Express">
+    <title lang="pl">KOMMENTERY</title>
+    <desc lang="pl">Doświadczony dziennikarz Adam Feder pyta przechodniów o aktualne tematy polityczne, społeczne i kulturowe.</desc>
     <date>2026</date>
-    <episode-num system="onscreen">S2</episode-num>
   </programme>
-  <programme start="20261209012500 +0100" stop="20261209020000 +0100" channel="Super Express">
-    <title lang="pl">ALFABET MILLERA NA ŻYWO</title>
-    <date>2026</date>
-    <episode-num system="onscreen">S2</episode-num>
-  </programme>
-  <programme start="20261209020000 +0100" stop="20261209021000 +0100" channel="Super Express">
+  <programme start="20261209003000 +0100" stop="20261209004500 +0100" channel="Super Express">
     <title lang="pl">POKÓJ ZBRODNI</title>
     <desc lang="pl">Bartosz Wojsa przedstawia wstrząsające sprawy kryminalne z Polski w programie Pokój zbrodni.</desc>
     <date>2026</date>
     <episode-num system="onscreen">S2</episode-num>
   </programme>
-  <programme start="20261209021000 +0100" stop="20261209022500 +0100" channel="Super Express">
+  <programme start="20261209004500 +0100" stop="20261209014500 +0100" channel="Super Express">
+    <title lang="pl">RISERCZ</title>
+    <desc lang="pl">Znani publicyści - Joanna Miziołek i Łukasz Warzecha co tydzień podsumują najważniejsze i najgorętsze wydarzenia społeczno-polityczne. Bezkompromisowo, krytycznie i ironicznie będą też recenzować postaci życia publicznego, tworząc autorską Ligę Porażek.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20261209014500 +0100" stop="20261209022000 +0100" channel="Super Express">
+    <title lang="pl">ALFABET MILLERA NA ŻYWO</title>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20261209022000 +0100" stop="20261209023500 +0100" channel="Super Express">
     <title lang="pl">KOMMENTERY</title>
     <desc lang="pl">Doświadczony dziennikarz Adam Feder pyta przechodniów o aktualne tematy polityczne, społeczne i kulturowe.</desc>
     <date>2026</date>
   </programme>
-  <programme start="20261209022500 +0100" stop="20261209035500 +0100" channel="Super Express">
+  <programme start="20261209023500 +0100" stop="20261209040000 +0100" channel="Super Express">
     <title lang="pl">EXPRESS BIEDRZYCKIEJ</title>
     <desc lang="pl">Express Biedrzyckiej to serwis publicystyczno - informacyjny przedstawiający najważniejsze wydarzenia polityczne w kraju i za granicą.</desc>
     <date>2026</date>
@@ -1067032,6 +1067040,70 @@ Sezon: 2026.</desc>
     <title lang="pl">PORANNY RING</title>
     <date>2026</date>
     <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20261209050000 +0100" stop="20261209060500 +0100" channel="Super Express">
+    <title lang="pl">RISERCZ</title>
+    <desc lang="pl">Znani publicyści - Joanna Miziołek i Łukasz Warzecha co tydzień podsumują najważniejsze i najgorętsze wydarzenia społeczno-polityczne. Bezkompromisowo, krytycznie i ironicznie będą też recenzować postaci życia publicznego, tworząc autorską Ligę Porażek.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20261209060500 +0100" stop="20261209071000 +0100" channel="Super Express">
+    <title lang="pl">WARZECHA KONTRA</title>
+    <desc lang="pl">Program, dzięki, któremu będziesz na bieżąco z informacjami ze Świata. Usłyszysz opinie cenionych specjalistów w danej dziedzinie. Nie zabraknie również zaciętych dyskusji i ostrej wymiany zdań.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S3</episode-num>
+  </programme>
+  <programme start="20261209071000 +0100" stop="20261209081000 +0100" channel="Super Express">
+    <title lang="pl">RISERCZ</title>
+    <desc lang="pl">Wiktor Świetlik i Rafał Ziemkiewicz komentują najważniejsze wydarzenia polityczne na całym świecie.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S3</episode-num>
+  </programme>
+  <programme start="20261209081000 +0100" stop="20261209093500 +0100" channel="Super Express">
+    <title lang="pl">EXPRESS BIEDRZYCKIEJ</title>
+    <desc lang="pl">Express Biedrzyckiej to serwis publicystyczno - informacyjny przedstawiający najważniejsze wydarzenia polityczne w kraju i za granicą.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S3</episode-num>
+  </programme>
+  <programme start="20261209093500 +0100" stop="20261209102500 +0100" channel="Super Express">
+    <title lang="pl">NIEDYSKRETNIE O POLITYKACH</title>
+    <desc lang="pl">Nowy format wideo „Niedyskretnie o Politykach” odsłoni kulisy polskiej sceny władzy, intryg i decyzji, które zapadają za zamkniętymi drzwiami.</desc>
+    <date>2025</date>
+    <episode-num system="onscreen">E57</episode-num>
+  </programme>
+  <programme start="20261209102500 +0100" stop="20261209113000 +0100" channel="Super Express">
+    <title lang="pl">PORANNY RING</title>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20261209113000 +0100" stop="20261209125000 +0100" channel="Super Express">
+    <title lang="pl">Komentarze</title>
+    <desc lang="pl">Karolina Pajączkowska zaprasza swoich gości do rozmowy na temat bieżących wydarzeń sceny politycznej.</desc>
+    <date>2025</date>
+    <episode-num system="onscreen">S1</episode-num>
+  </programme>
+  <programme start="20261209125000 +0100" stop="20261209142000 +0100" channel="Super Express">
+    <title lang="pl">EXPRESS BIEDRZYCKIEJ</title>
+    <desc lang="pl">Express Biedrzyckiej to serwis publicystyczno - informacyjny przedstawiający najważniejsze wydarzenia polityczne w kraju i za granicą.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S3</episode-num>
+  </programme>
+  <programme start="20261209142000 +0100" stop="20261209152500 +0100" channel="Super Express">
+    <title lang="pl">RISERCZ</title>
+    <desc lang="pl">Znani publicyści - Joanna Miziołek i Łukasz Warzecha co tydzień podsumują najważniejsze i najgorętsze wydarzenia społeczno-polityczne. Bezkompromisowo, krytycznie i ironicznie będą też recenzować postaci życia publicznego, tworząc autorską Ligę Porażek.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20261209152500 +0100" stop="20261209160500 +0100" channel="Super Express">
+    <title lang="pl">NAJSZTUB PYTA</title>
+    <desc lang="pl">Piotr Najsztub co tydzień zapraszać będzie swoich gości na pogłębioną rozmowę o polityce, wyzwaniach współczesności i czekającej nas przyszłości.</desc>
+    <date>2025</date>
+    <episode-num system="onscreen">E53</episode-num>
+  </programme>
+  <programme start="20261209160500 +0100" stop="20261209171500 +0100" channel="Super Express">
+    <title lang="pl">SUPER RING</title>
+    <desc lang="pl">Artur Jarząbek zaprasza do studia ekspertów oraz gości, by wspólnie przeanalizować najnowsze informacje wpływające na codzienne życie widzów.</desc>
+    <date>2026</date>
   </programme>
   <programme start="20261207000500 +0000" stop="20261207010000 +0000" channel="Pogoda24 TV">
     <title lang="pl">77 TV 4: Przypadki szczęściarzy i pechowców</title>
@@ -1067243,6 +1067315,348 @@ Sezon: 2026.</desc>
   <programme start="20261208220500 +0000" stop="20261208230000 +0000" channel="Pogoda24 TV">
     <title lang="pl">77 TV 4: Przypadki natury</title>
   </programme>
+  <programme start="20261208230000 +0000" stop="20261209000000 +0000" channel="Pogoda24 TV">
+    <title lang="pl">77 TV 4: Przypadki, których się nie spodziewasz</title>
+  </programme>
+  <programme start="20261209000000 +0000" stop="20261209010000 +0000" channel="Pogoda24 TV">
+    <title lang="pl">77 TV 4: Przypadki inżynierii i technologii</title>
+  </programme>
+  <programme start="20261209010000 +0000" stop="20261209020500 +0000" channel="Pogoda24 TV">
+    <title lang="pl">77 TV 4: Przypadki służb mundurowych</title>
+  </programme>
+  <programme start="20261209020500 +0000" stop="20261209030000 +0000" channel="Pogoda24 TV">
+    <title lang="pl">Złote czasy telewizji: Kultowe produkcje, kultowe cytaty I</title>
+  </programme>
+  <programme start="20261209030000 +0000" stop="20261209040000 +0000" channel="Pogoda24 TV">
+    <title lang="pl">Złote czasy telewizji: Seriale III</title>
+  </programme>
+  <programme start="20261209040000 +0000" stop="20261209050000 +0000" channel="Pogoda24 TV">
+    <title lang="pl">Złote czasy telewizji: Erotyka</title>
+  </programme>
+  <programme start="20261209050000 +0000" stop="20261209050200 +0000" channel="Pogoda24 TV">
+    <title lang="pl">Czas na pogodę!</title>
+  </programme>
+  <programme start="20261209050200 +0000" stop="20261209060500 +0000" channel="Pogoda24 TV">
+    <title lang="pl">Charlie Luxton: domy nad morzem</title>
+  </programme>
+  <programme start="20261209060500 +0000" stop="20261209060700 +0000" channel="Pogoda24 TV">
+    <title lang="pl">Czas na pogodę!</title>
+  </programme>
+  <programme start="20261209060700 +0000" stop="20261209063500 +0000" channel="Pogoda24 TV">
+    <title lang="pl">Przepis na remont 2</title>
+  </programme>
+  <programme start="20261209063500 +0000" stop="20261209063700 +0000" channel="Pogoda24 TV">
+    <title lang="pl">Czas na pogodę!</title>
+  </programme>
+  <programme start="20261209063700 +0000" stop="20261209075000 +0000" channel="Pogoda24 TV">
+    <title lang="pl">Detektywi z Nicei 8: Pod presją</title>
+  </programme>
+  <programme start="20261209075000 +0000" stop="20261209075500 +0000" channel="Pogoda24 TV">
+    <title lang="pl">Czas na pogodę!</title>
+  </programme>
+  <programme start="20261209075500 +0000" stop="20261209090000 +0000" channel="Pogoda24 TV">
+    <title lang="pl">Detektywi z Nicei 8: Kosmici</title>
+  </programme>
+  <programme start="20261209090000 +0000" stop="20261209090200 +0000" channel="Pogoda24 TV">
+    <title lang="pl">Czas na pogodę!</title>
+  </programme>
+  <programme start="20261209090200 +0000" stop="20261209110000 +0000" channel="Pogoda24 TV">
+    <title lang="pl">Alex Hugo - górski detektyw: Zagubiony</title>
+  </programme>
+  <programme start="20261209110000 +0000" stop="20261209110500 +0000" channel="Pogoda24 TV">
+    <title lang="pl">Czas na pogodę!</title>
+  </programme>
+  <programme start="20261209110500 +0000" stop="20261209121500 +0000" channel="Pogoda24 TV">
+    <title lang="pl">Winnice miłości</title>
+  </programme>
+  <programme start="20261209121500 +0000" stop="20261209121700 +0000" channel="Pogoda24 TV">
+    <title lang="pl">Czas na pogodę!</title>
+  </programme>
+  <programme start="20261209121700 +0000" stop="20261209133000 +0000" channel="Pogoda24 TV">
+    <title lang="pl">Winnice miłości</title>
+  </programme>
+  <programme start="20261209133000 +0000" stop="20261209133500 +0000" channel="Pogoda24 TV">
+    <title lang="pl">Czas na pogodę!</title>
+  </programme>
+  <programme start="20261209133500 +0000" stop="20261209144000 +0000" channel="Pogoda24 TV">
+    <title lang="pl">Żar tropików 2</title>
+  </programme>
+  <programme start="20261209144000 +0000" stop="20261209144200 +0000" channel="Pogoda24 TV">
+    <title lang="pl">Czas na pogodę!</title>
+  </programme>
+  <programme start="20261209144200 +0000" stop="20261209155000 +0000" channel="Pogoda24 TV">
+    <title lang="pl">Żar tropików 2</title>
+  </programme>
+  <programme start="20261209155000 +0000" stop="20261209155500 +0000" channel="Pogoda24 TV">
+    <title lang="pl">Czas na pogodę!</title>
+  </programme>
+  <programme start="20261209155500 +0000" stop="20261209171000 +0000" channel="Pogoda24 TV">
+    <title lang="pl">Kuchenne rewolucje: Hiszpania 6</title>
+  </programme>
+  <programme start="20261209171000 +0000" stop="20261209171200 +0000" channel="Pogoda24 TV">
+    <title lang="pl">Czas na pogodę!</title>
+  </programme>
+  <programme start="20261209171200 +0000" stop="20261209184500 +0000" channel="Pogoda24 TV">
+    <title lang="pl">Kuchenne rewolucje: Hiszpania 6</title>
+  </programme>
+  <programme start="20261209184500 +0000" stop="20261209185000 +0000" channel="Pogoda24 TV">
+    <title lang="pl">Czas na pogodę!</title>
+  </programme>
+  <programme start="20261209185000 +0000" stop="20261209195500 +0000" channel="Pogoda24 TV">
+    <title lang="pl">Żar tropików 2</title>
+  </programme>
+  <programme start="20261209195500 +0000" stop="20261209195700 +0000" channel="Pogoda24 TV">
+    <title lang="pl">Czas na pogodę!</title>
+  </programme>
+  <programme start="20261209195700 +0000" stop="20261209205500 +0000" channel="Pogoda24 TV">
+    <title lang="pl">Polska przyszłości - nasze dylematy</title>
+  </programme>
+  <programme start="20261209205500 +0000" stop="20261209210000 +0000" channel="Pogoda24 TV">
+    <title lang="pl">Czas na pogodę!</title>
+  </programme>
+  <programme start="20261209210000 +0000" stop="20261209220500 +0000" channel="Pogoda24 TV">
+    <title lang="pl">II wojna światowa - zwycięstwa i porażki</title>
+  </programme>
+  <programme start="20261209220500 +0000" stop="20261209220700 +0000" channel="Pogoda24 TV">
+    <title lang="pl">Czas na pogodę!</title>
+  </programme>
+  <programme start="20261209220700 +0000" stop="20261209230500 +0000" channel="Pogoda24 TV">
+    <title lang="pl">77 TV 4: Przypadki głupich pomysłów</title>
+  </programme>
+  <programme start="20261208004300 +0000" stop="20261208013000 +0000" channel="Quadro 4K">
+    <title lang="pl">Jezioro Tahoe</title>
+    <desc lang="pl">Программа приглашает вас в путешествие к одному из самых живописных пресноводных водоемов Северной Америки. Озеро Тахо славится своей кристально чистой водой и захватывающими дух пейзажами. Вы узнаете о его уникальной экосистеме, богатой флоре и фауне, а также о том, как местные жители и туристы наслаждаются этим природным чудом круглый год. США.</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261208013000 +0000" stop="20261208015700 +0000" channel="Quadro 4K">
+    <title lang="pl">Error 500 (Server Error)!!1500.That’s an error.There was an error. Please try again later.That’s all we know.</title>
+    <desc lang="pl">Погружение в подводный мир превращается в настоящее путешествие, где перед глазами раскрываются морские пейзажи, прозрачная глубина и спокойная красота океана. Камера показывает, как меняется пространство под водой: от мягкого света у поверхности до загадочной тишины на глубине. Это история о наблюдении, свободе движения и особом настроении, которое дарит встреча с океаном. Кыргызстан.</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261208015700 +0000" stop="20261208022100 +0000" channel="Quadro 4K">
+    <title lang="pl">Cuda natury</title>
+    <desc lang="pl">Вместе мы отправимся в путешествие по самым удивительным уголкам планеты, где природа проявляет свою творческую силу и гениальность. Вы увидите редкие виды животных, уникальные природные явления и невероятные ландшафты, которые поражают воображение. Присоединяйтесь к нам и позвольте природе вдохновлять вас! США, Чехия.</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261208022100 +0000" stop="20261208023400 +0000" channel="Quadro 4K">
+    <title lang="pl">Moskwa. Rosja</title>
+    <desc lang="pl">Программа предлагает вам окунуться в атмосферу Москвы – города с тысячелетней историей и современным ритмом жизни. Вы увидите знаменитые памятники архитектуры, прогуляетесь по уютным улочкам и паркам, узнаете больше о культурной жизни Москвы и ее жителях. Эта программа позволит вам взглянуть на Москву глазами местных жителей и почувствовать пульс одного из крупнейших мегаполисов мира. Россия.</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261208023400 +0000" stop="20261208030300 +0000" channel="Quadro 4K">
+    <title lang="pl">Topór</title>
+    <desc lang="pl">Захватывающее путешествие по одному из самых самобытных городов страны. Вас ждут прогулки по живописным улицам, рассказы о необычных традициях и ремеслах, а также встречи с людьми, которые бережно хранят культурное наследие своего края. Узнайте, чем живет современный город, как здесь сочетаются древние обычаи и новые веяния, и почему это место так привлекает туристов и ценителей истории.</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261208030300 +0000" stop="20261208040400 +0000" channel="Quadro 4K">
+    <title lang="pl">Sny</title>
+    <desc lang="pl">Присоединяйтесь к программе, где мы отправимся в путешествие по природным чудесам, вдохновляющим на создание великих идей и стремлений. Вы узнаете, как природные пейзажи, от величественных горных хребтов до спокойных океанских побережий, влияют на творчество и воображение человека. Россия.</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261208040400 +0000" stop="20261208043700 +0000" channel="Quadro 4K">
+    <title lang="pl">Kolory życia</title>
+    <desc lang="pl">Откройте для себя удивительное многообразие цветов природы в нашей программе! Мы приглашаем вас в путешествие по миру ярких красок, где каждый оттенок имеет свое значение и играет важную роль в жизни растений, животных и экосистем. Вы узнаете, как цвета помогают выживать и привлекать внимание, как они меняются в зависимости от сезона и местности.</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261208043700 +0000" stop="20261208051000 +0000" channel="Quadro 4K">
+    <title lang="pl">Piękno oceanu</title>
+    <desc lang="pl">Океан – это место, где встречаются бескрайние просторы и удивительная подводная жизнь. В этом видео вы сможете насладиться видами океанских просторов, а также увидеть подводные миры, наполненные яркими существами и красотой, которая скрыта от глаз большинства людей. Почувствуйте атмосферу этого удивительного водного мира.</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261208051000 +0000" stop="20261208054300 +0000" channel="Quadro 4K">
+    <title lang="pl">Kolorowe życie zwierząt</title>
+    <desc lang="pl">В программе мы погружаемся в удивительный мир фауны, раскрывая тайны самых необычных существ планеты. Вы сможете увидеть потрясающие моменты из жизни животных, узнать о их повадках, адаптации и взаимодействии друг с другом. Присоединяйтесь к нам и откройте для себя невероятное разнообразие животного мира!</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261208054300 +0000" stop="20261208061600 +0000" channel="Quadro 4K">
+    <title lang="pl">Melodia jesieni</title>
+    <desc lang="pl">Погрузитесь в атмосферу осенней романтики вместе с нашей программой! В этот сезон природа наполняется особыми звуками и красками: шорох падающих листьев, тихий шелест ветра и мягкие оттенки золота и багрянца. Программа перенесет вас в мир спокойствия и созерцания, позволяя насладиться прекрасными видами осенней природы и расслабиться под аккомпанемент нежных мелодий.</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261208061600 +0000" stop="20261208064900 +0000" channel="Quadro 4K">
+    <title lang="pl">Piękna przyroda Szwajcarii</title>
+    <desc lang="pl">Швейцария – это страна, наполненная природной красотой. В этом видео вы сможете увидеть величественные Альпы, кристально чистые озера и зеленые долины, которые создают удивительные пейзажи. Почувствуйте атмосферу гармонии и умиротворения, путешествуя по живописным уголкам этой уникальной страны. Швейцария.</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261208064900 +0000" stop="20261208072300 +0000" channel="Quadro 4K">
+    <title lang="pl">Korsyka</title>
+    <desc lang="pl">Подарите себе путешествие на Корсику – остров, где сочетаются средиземноморская красота и уникальная культура. Наша программа познакомит вас с потрясающими пейзажами, историческими памятниками и традициями этого региона Франции. Исследуйте живописные бухты, древние крепости и аутентичные деревни, наслаждаясь местным колоритом и кухней! Франция.</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261208072300 +0000" stop="20261208075600 +0000" channel="Quadro 4K">
+    <title lang="pl">Świat zaśnieżonych gór</title>
+    <desc lang="pl">Приготовьтесь к захватывающему путешествию в царство вечного снега и льда! Мы перенесем вас в самые высокие и труднодоступные уголки планеты, где правят величественные вершины. Вы увидите, как живут растения и животные в условиях сурового высокогорья, узнаете о древних ледниках и их влиянии на климат, а также полюбуетесь потрясающими видами горных пейзажей.</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261208075600 +0000" stop="20261208082900 +0000" channel="Quadro 4K">
+    <title lang="pl">d/s Kraje Bliskiego Wschodu (Türkiye)</title>
+    <desc lang="pl">В новом выпуске мы исследуем яркие и разнообразные уголки Турции. Россия.</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261208082900 +0000" stop="20261208090300 +0000" channel="Quadro 4K">
+    <title lang="pl">Energia lasu</title>
+    <desc lang="pl">Лес – это не просто собрание деревьев, это живой организм, полный энергии и силы. В программе мы отправляемся вглубь лесных массивов, чтобы раскрыть тайну их влияния на человека и природу. Вы узнаете, как лес помогает очищать воздух, поддерживать баланс экосистем, и почему пребывание среди деревьев положительно сказывается на здоровье.</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261208090300 +0000" stop="20261208092600 +0000" channel="Quadro 4K">
+    <title lang="pl">Доха, Катар</title>
+    <desc lang="pl">Побывайте в лабиринтах традиционных рынков, ощутите свежесть садов посреди пустыни и полюбуйтесь футуристичными небоскребами. Древняя арабская культура и новейшие технологии создают в Дохе особый колорит, способный удивлять даже искушенного путешественника. Катар.</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261208092600 +0000" stop="20261208100800 +0000" channel="Quadro 4K">
+    <title lang="pl">Stepy Mongolii</title>
+    <desc lang="pl">Присоединяйтесь к захватывающему путешествию, в ходе которого вы сможете соприкоснуться с бескрайними просторами монгольских степей, услышать шелест ветра и почувствовать покой и свободу, исходящие от этой прекрасной земли. Вдохните свежий воздух степей и перенеситесь в мир вечных горизонтов и безграничных возможностей!</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261208100800 +0000" stop="20261208104400 +0000" channel="Quadro 4K">
+    <title lang="pl">Lato w tropikach</title>
+    <desc lang="pl">Программа проведет вас по райским уголкам Земли, расположенным на линии экватора. Откройте для себя разнообразие карибских пляжей, купайтесь в бирюзовом море Сейшел и Таити, узнавайте о яркой жизни аборигенов Бразилии и Австралии. Лето в тропиках ждет именно вас – зарядитесь позитивом и теплом навсегда!</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261208104400 +0000" stop="20261208113000 +0000" channel="Quadro 4K">
+    <title lang="pl">Piękno Indii</title>
+    <desc lang="pl">Это видео – дань уважения богатой культуре Индии и ее представлениям о красоте, которые остаются универсальными и понятными людям по всему миру. Погрузитесь в атмосферу индийских традиций, где каждый образ – это произведение искусства, а каждая деталь имеет свой глубокий смысл.</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261208113000 +0000" stop="20261208121500 +0000" channel="Quadro 4K">
+    <title lang="pl">Jeden dzień we Włoszech</title>
+    <desc lang="pl">Вы готовы перенестись в страну солнца, вина и страстей? Совершите увлекательное путешествие по итальянскому полуострову, впитывая ароматы свежих продуктов на рынках Рима, наслаждаясь итальянской кухней в уютных ресторанах Флоренции и любуясь закатами на берегах Неаполя.</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261208121500 +0000" stop="20261208125300 +0000" channel="Quadro 4K">
+    <title lang="pl">Budapeszt</title>
+    <desc lang="pl">Будапешт – величественная столица Венгрии, раскинувшаяся по обоим берегам могучего Дуная. Этот уникальный город, образованный в 1873 году путем слияния трех городов (Буды, Пешта и Обуды), является единственным в Европе городом-курортом благодаря многочисленным термальным источникам. Венгрия.</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261208125300 +0000" stop="20261208132700 +0000" channel="Quadro 4K">
+    <title lang="pl">Paryskie chwile</title>
+    <desc lang="pl">Париж – это особая атмосфера, ощущение праздника и праздник вкуса, будь то кофе в крошечной кофейне Монмартра или дегустация вин в маленьком бистро Латинского квартала. Во Франции жизнь течет медленно, давая возможность наслаждаться каждым моментом, каждым звуком, ароматом и вкусом.</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261208132700 +0000" stop="20261208141600 +0000" channel="Quadro 4K">
+    <title lang="pl">Nepal, Kraina Tysiąca Świątyń</title>
+    <desc lang="pl">Непал пленяет душу живописными горами Гималаев, будоражащими разум храмами и монастырями, наполняющими сердце покоем звуками медитаций и мантр. Здесь каждая вершина обладает сакральным значением, а религиозные церемонии проходят ежедневно, наполняя пространство особой энергией.</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261208141600 +0000" stop="20261208150300 +0000" channel="Quadro 4K">
+    <title lang="pl">Путешествие по Португалии</title>
+    <desc lang="pl">В нашем эфире вы откроете для себя уникальные уголки этой удивительной страны – от живописных берегов Атлантического океана до старинных улочек Лиссабона. Мы познакомим вас с богатой историей и культурой Португалии, попробуем традиционные блюда местной кухни и насладимся красотой природных ландшафтов. Португалия.</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261208150300 +0000" stop="20261208153700 +0000" channel="Quadro 4K">
+    <title lang="pl">Штат Айдахо. США</title>
+    <desc lang="pl">Айдахо – не просто точка на карте США. Это земля контрастов, где суровая природа соседствует с гостеприимством людей, а история переплетается с современностью. Узнайте, как формировался характер этого штата, почему его называют сердцем американского Запада, и какие тайны скрывают его просторы. От первых поселенцев до сегодняшних дней – каждый эпизод наполнен открытиями и яркими судьбами. США.</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261208153700 +0000" stop="20261208165000 +0000" channel="Quadro 4K">
+    <title lang="pl">Zorza polarna. Alaska</title>
+    <desc lang="pl">Приглашаем вас в уникальное путешествие к северным широтам Аляски, чтобы стать свидетелями одного из самых завораживающих природных явлений – северного сияния. Наша программа перенесет вас в мир, где ночное небо оживает яркими всполохами зеленого, фиолетового и розового цветов. США, Канада.</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261208165000 +0000" stop="20261208175100 +0000" channel="Quadro 4K">
+    <title lang="pl">Rzym, Włochy</title>
+    <desc lang="pl">Приглашаем вас в увлекательное путешествие по Риму! В этой программе вы окунетесь в богатую историю одного из старейших городов мира, который стал колыбелью западной цивилизации. Вы увидите легендарные памятники архитектуры, прогуляетесь по уютным улочкам исторического центра и насладитесь атмосферой города, где прошлое встречается с современностью. Россия.</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261208175100 +0000" stop="20261208185800 +0000" channel="Quadro 4K">
+    <title lang="pl">Wielki Sur. Kalifornia</title>
+    <desc lang="pl">Погрузитесь в удивительный мир одного из самых живописных уголков планеты – Биг-Сура! Этот уникальный природный заповедник на побережье Калифорнии поражает своей красотой: величественные скалы, буйная растительность, загадочные пещеры и бескрайние океанские просторы. Вы узнаете историю формирования этой местности, увидите редких животных и птиц, обитающих здесь, и откроете для себя тайны местной э.</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261208185800 +0000" stop="20261208191400 +0000" channel="Quadro 4K">
+    <title lang="pl">Góry i rzeki</title>
+    <desc lang="pl">Программа приглашает вас в путешествие по величественным горам и стремительным рекам, которые создают идеальную гармонию природы. Насладитесь захватывающими видами заснеженных вершин, бурлящих потоков воды и живописных долин, сопровождаемыми успокаивающей музыкой.</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261208191400 +0000" stop="20261208200000 +0000" channel="Quadro 4K">
+    <title lang="pl">Natura Polski</title>
+    <desc lang="pl">Добро пожаловать в удивительный мир природы Польши! Мы отправимся в путешествие по живописным уголкам страны, чтобы открыть для вас богатство ее флоры и фауны. Вы увидите величественные горы Татр, густые леса Беловежской пущи и кристально чистые озера Мазур.</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261208200000 +0000" stop="20261208202300 +0000" channel="Quadro 4K">
+    <title lang="pl">Greckie Meteory</title>
+    <desc lang="pl">Откройте для себя таинственное наследие Греции через фильм о Греческих Храмах Метеор, исторических святынях, сочетающих в себе древнюю мудрость и величественную красоту природы. Эти монастыри, расположенные на вершинах отвесных скал, поражают своим архитектурным совершенством и духовной силой. Россия.</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261208202300 +0000" stop="20261208210300 +0000" channel="Quadro 4K">
+    <title lang="pl">Indyk</title>
+    <desc lang="pl">Неспешное путешествие по Турции, где за кадром остаются суета и спешка, а на первый план выходят выразительные пейзажи, природные и городские виды, мягкий темп и спокойное настроение. Визуальный ряд помогает прочувствовать атмосферу страны и увидеть ее с новой, размеренной стороны. Турция.</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261208210300 +0000" stop="20261208220900 +0000" channel="Quadro 4K">
+    <title lang="pl">Природа России. Горный Алтай</title>
+    <desc lang="pl">Видео знакомит с уникальными пейзажами Горного Алтая – от величественных гор до прозрачных рек и зеленых долин. Зрители смогут ощутить атмосферу спокойствия и гармонии, наслаждаясь звуками природы и видом на живописные ландшафты, создавая настроение релакса и умиротворения. Россия.</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261208220900 +0000" stop="20261208224800 +0000" channel="Quadro 4K">
+    <title lang="pl">Морские коньки</title>
+    <desc lang="pl">Медитативное путешествие в подводный мир, где морская жизнь раскрывается в спокойном ритме. Камера внимательно наблюдает за необычными обитателями, передает плавность их движений и показывает выразительные детали крупным планом. Размеренные подводные кадры помогают отвлечься от суеты и насладиться красотой, тишиной и гармонией океанской среды без лишних слов.</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261208224800 +0000" stop="20261209000000 +0000" channel="Quadro 4K">
+    <title lang="pl">Góry Kaukazu. Północna Osetia-Alania</title>
+    <desc lang="pl">Погружение в горный мир Северной Осетии-Алания знакомит с одними из самых впечатляющих ландшафтов Кавказа. В кадре – заснеженные вершины, узкие ущелья, стремительные реки, перевалы и панорамы, где природа сохранила первозданную силу. Картина передает атмосферу высокогорья, красоту диких склонов и величие горных массивов, которые меняются с каждым поворотом дороги.</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261209000200 +0000" stop="20261209011500 +0000" channel="Quadro 4K">
+    <title lang="pl">Letnie kolory</title>
+    <desc lang="pl">В этом видео собраны самые красивые летние моменты: яркие поля, цветущие сады и безоблачные небеса. Зрители смогут насладиться каждым кадром, погружаясь в атмосферу спокойствия и легкости, которую приносит лето, и почувствовать гармонию с природой в ее самом прекрасном проявлении.</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261209011500 +0000" stop="20261209021100 +0000" channel="Quadro 4K">
+    <title lang="pl">Szwajcaria</title>
+    <desc lang="pl">Отправляйтесь в виртуальное путешествие по Швейцарии с нашей программой, посвященной этой уникальной стране! Вас ждут захватывающие виды альпийских вершин, кристально чистых озер и уютных горных деревень. Узнайте больше о швейцарской культуре, гастрономии и традициях, которые делают эту страну такой особенной! Россия.</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261209021100 +0000" stop="20261209023400 +0000" channel="Quadro 4K">
+    <title lang="pl">Ogród orchidei</title>
+    <desc lang="pl">Приглашаем вас в волшебный мир орхидей! В программе вы окунетесь в атмосферу изысканной красоты и утонченности. Узнаете секреты ухода за этими экзотическими цветами, познакомитесь с разнообразием видов и научитесь создавать собственные оранжереи. Орхидеи – это не просто растения, это настоящие произведения искусства природы.</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20261209023400 +0000" stop="20261210000000 +0000" channel="Quadro 4K">
+    <title lang="pl">Dolomity</title>
+    <desc lang="pl">Добро пожаловать в сердце итальянских Альп – Доломитовые горы! Эта программа перенесет вас в мир величественных скал, зеленых долин и кристально чистых озер. Вы откроете для себя уникальную природу этого региона, включенного в список Всемирного наследия ЮНЕСКО.</desc>
+    <date>2026</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
   <programme start="20261207060000 +0000" stop="20261207070000 +0000" channel="Vevo 80s">
     <title lang="pl">Rhythm &amp; Grooves</title>
     <desc lang="pl">R&amp;B and funk that had the '80s dancing and romancing.</desc>
@@ -1067324,6 +1067738,34 @@ Sezon: 2026.</desc>
     <desc lang="pl">Watch legendary artists on stage during their hottest moment.</desc>
   </programme>
   <programme start="20261208110000 +0000" stop="20261208120000 +0000" channel="Vevo 80s">
+    <title lang="pl">Ultimate Hits</title>
+    <desc lang="pl">Unforgettable hits from the '70s &amp; '80s.</desc>
+  </programme>
+  <programme start="20261208170000 +0000" stop="20261208180000 +0000" channel="Vevo 80s">
+    <title lang="pl">Classic Divas</title>
+    <desc lang="pl">Channel your inner diva with those icons from the 70s &amp; 80s.</desc>
+  </programme>
+  <programme start="20261208180000 +0000" stop="20261208190000 +0000" channel="Vevo 80s">
+    <title lang="pl">'80s Black Icons</title>
+    <desc lang="pl">Celebrate Black History Month with videos from Black artists whose music helped shape an entire generation.</desc>
+  </programme>
+  <programme start="20261208190000 +0000" stop="20261208200000 +0000" channel="Vevo 80s">
+    <title lang="pl">Ultimate Hits</title>
+    <desc lang="pl">Unforgettable hits from the '70s &amp; '80s.</desc>
+  </programme>
+  <programme start="20261208200000 +0000" stop="20261208210000 +0000" channel="Vevo 80s">
+    <title lang="pl">British Legends</title>
+    <desc lang="pl">The most influential music icons of the '70s &amp; '80s.</desc>
+  </programme>
+  <programme start="20261208210000 +0000" stop="20261208220000 +0000" channel="Vevo 80s">
+    <title lang="pl">Mellow Classics</title>
+    <desc lang="pl">Power ballads and mellow classics to help you unwind.</desc>
+  </programme>
+  <programme start="20261208220000 +0000" stop="20261208230000 +0000" channel="Vevo 80s">
+    <title lang="pl">I Want My '80s Videos!</title>
+    <desc lang="pl">A mix of all your favorite artists from the decadent decade.</desc>
+  </programme>
+  <programme start="20261208230000 +0000" stop="20261209000000 +0000" channel="Vevo 80s">
     <title lang="pl">Ultimate Hits</title>
     <desc lang="pl">Unforgettable hits from the '70s &amp; '80s.</desc>
   </programme>
@@ -1067410,6 +1067852,34 @@ Sezon: 2026.</desc>
   <programme start="20261208110000 +0000" stop="20261208120000 +0000" channel="Vevo 90s">
     <title lang="pl">Non-Stop Hits</title>
     <desc lang="pl">Biggest hits from both decades.</desc>
+  </programme>
+  <programme start="20261208170000 +0000" stop="20261208180000 +0000" channel="Vevo 90s">
+    <title lang="pl">'90s UK Number Ones</title>
+    <desc lang="pl">Every UK Number 1 from the '90s.</desc>
+  </programme>
+  <programme start="20261208180000 +0000" stop="20261208190000 +0000" channel="Vevo 90s">
+    <title lang="pl">'00s UK Number Ones</title>
+    <desc lang="pl">Every UK Number 1 from the '00s.</desc>
+  </programme>
+  <programme start="20261208190000 +0000" stop="20261208200000 +0000" channel="Vevo 90s">
+    <title lang="pl">Non-Stop Hits</title>
+    <desc lang="pl">Biggest hits from both decades.</desc>
+  </programme>
+  <programme start="20261208200000 +0000" stop="20261208210000 +0000" channel="Vevo 90s">
+    <title lang="pl">Y2K Party Essentials</title>
+    <desc lang="pl">Party to the biggest hits of the 2000s.</desc>
+  </programme>
+  <programme start="20261208210000 +0000" stop="20261208220000 +0000" channel="Vevo 90s">
+    <title lang="pl">'90s Party Hits</title>
+    <desc lang="pl">All your favourite party anthems from the '90s.</desc>
+  </programme>
+  <programme start="20261208220000 +0000" stop="20261208230000 +0000" channel="Vevo 90s">
+    <title lang="pl">Old School Hip-Hop Party</title>
+    <desc lang="pl">Get down with some old school party vibes.</desc>
+  </programme>
+  <programme start="20261208230000 +0000" stop="20261209000000 +0000" channel="Vevo 90s">
+    <title lang="pl">'90s Dance Anthems</title>
+    <desc lang="pl">Vogue your way through these '90s dance hits.</desc>
   </programme>
   <programme start="20261207060000 +0000" stop="20261207070000 +0000" channel="Vevo Country">
     <title lang="pl">Country Rising</title>
@@ -1067523,6 +1067993,48 @@ Sezon: 2026.</desc>
       <value>TV-14</value>
     </rating>
   </programme>
+  <programme start="20261208170000 +0000" stop="20261208180000 +0000" channel="Vevo Country">
+    <title lang="pl">Feel Good Tunes</title>
+    <desc lang="pl">Videos to boost your mood.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261208180000 +0000" stop="20261208190000 +0000" channel="Vevo Country">
+    <title lang="pl">Country Rising</title>
+    <desc lang="pl">Fresh country videos you need to know about.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261208190000 +0000" stop="20261208210000 +0000" channel="Vevo Country">
+    <title lang="pl">Top Country Hits</title>
+    <desc lang="pl">The hottest country videos.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261208210000 +0000" stop="20261208220000 +0000" channel="Vevo Country">
+    <title lang="pl">New &amp; Approved</title>
+    <desc lang="pl">The latest and greatest in country music.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261208220000 +0000" stop="20261208230000 +0000" channel="Vevo Country">
+    <title lang="pl">Today's Country</title>
+    <desc lang="pl">The most popular country videos of the week.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261208230000 +0000" stop="20261209000000 +0000" channel="Vevo Country">
+    <title lang="pl">Mellow Mix</title>
+    <desc lang="pl">Chill out with the lighter side of country videos.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
   <programme start="20261207060000 +0000" stop="20261207070000 +0000" channel="Vevo Hip-Hop">
     <title lang="pl">100% Soul</title>
     <desc lang="pl">Les nouveaux sons et éternels classiques du R&amp;B et de la soul.</desc>
@@ -1067606,6 +1068118,34 @@ Sezon: 2026.</desc>
   <programme start="20261208110000 +0000" stop="20261208120000 +0000" channel="Vevo Hip-Hop">
     <title lang="pl">Fresh Hits</title>
     <desc lang="pl">Les sons les plus chauds du moment.</desc>
+  </programme>
+  <programme start="20261208170000 +0000" stop="20261208180000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">Fresh Hits</title>
+    <desc lang="pl">Les sons les plus chauds du moment.</desc>
+  </programme>
+  <programme start="20261208180000 +0000" stop="20261208190000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">Essentiels Rap Français</title>
+    <desc lang="pl">Tous les essentiels du rap français.</desc>
+  </programme>
+  <programme start="20261208190000 +0000" stop="20261208200000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">100% Pop Urbaine</title>
+    <desc lang="pl">Le meilleur de la pop urbaine.</desc>
+  </programme>
+  <programme start="20261208200000 +0000" stop="20261208210000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">Afro Hits</title>
+    <desc lang="pl">De l'Afrobeat à l'Afropop, les clips les plus chauds du moment.</desc>
+  </programme>
+  <programme start="20261208210000 +0000" stop="20261208220000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">Rap International</title>
+    <desc lang="pl">Le meilleur du rap à l'international.</desc>
+  </programme>
+  <programme start="20261208220000 +0000" stop="20261208230000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">Love Zone</title>
+    <desc lang="pl">Pic de chaleur, R&amp;B et pop urbaine sont les seuls mots d'ordre.</desc>
+  </programme>
+  <programme start="20261208230000 +0000" stop="20261209000000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">L'âge d'or du Rap Français</title>
+    <desc lang="pl">On revient sur tous les classiques du rap français.</desc>
   </programme>
   <programme start="20261207060000 +0000" stop="20261207080000 +0000" channel="Vevo Pop">
     <title lang="pl">Today's Hits</title>
@@ -1067722,6 +1068262,48 @@ Sezon: 2026.</desc>
   <programme start="20261208110000 +0000" stop="20261208130000 +0000" channel="Vevo Pop">
     <title lang="pl">Coffee &amp; Chill</title>
     <desc lang="pl">The perfect soundtrack to start the day.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261208170000 +0000" stop="20261208180000 +0000" channel="Vevo Pop">
+    <title lang="pl">Viral Hits</title>
+    <desc lang="pl">Videos making noise on social media.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261208180000 +0000" stop="20261208190000 +0000" channel="Vevo Pop">
+    <title lang="pl">Hot New Hits</title>
+    <desc lang="pl">The latest and greatest.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261208190000 +0000" stop="20261208210000 +0000" channel="Vevo Pop">
+    <title lang="pl">Today's Hits</title>
+    <desc lang="pl">All the biggest hits.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261208210000 +0000" stop="20261208220000 +0000" channel="Vevo Pop">
+    <title lang="pl">Love it Live: Pop</title>
+    <desc lang="pl">Your favorite artists, straight from the stage.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261208220000 +0000" stop="20261208230000 +0000" channel="Vevo Pop">
+    <title lang="pl">Pop Replay</title>
+    <desc lang="pl">Throwbacks that stand the test of time.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261208230000 +0000" stop="20261209000000 +0000" channel="Vevo Pop">
+    <title lang="pl">Good Vibes</title>
+    <desc lang="pl">Feel-good music to get you energized.</desc>
     <rating>
       <value>TV-14</value>
     </rating>
@@ -1068041,17 +1068623,18 @@ Sezon: 2026.</desc>
     <category lang="pl">Sport</category>
   </programme>
   <programme start="20261209165000 +0000" stop="20261209195000 +0000" channel="Emocje TV">
-    <title lang="pl">MB Zagłębie Sosnowiec - Lotto MKS Pruszków</title>
-    <desc lang="pl">PGE Basket Liga Kobiet, 11. kolejka
+    <title lang="pl">Handball Stal Mielec - KGHM Chrobry Głogów</title>
+    <desc lang="pl">LOTTO Superliga, 12. kolejka
 
 --- Inne transmisje w tym samym czasie ---
+- 17:50-20:50 MB Zagłębie Sosnowiec - Lotto MKS Pruszków
 - 17:50-20:50 PGE Wisła Kraków - Isands JTEC Wichoś Jelenia Góra
 - 18:20-21:20 1KS Ślęza Wrocław - SKK Polonia Warszawa
 - 18:50-21:50 Enea AZS Politechnika Poznań - Pro-Network Enea AJP Gorzów Wielkopolski
 - 18:50-21:50 Energa Toruń - Widzew Łódź
 - 19:50-22:50 Lotto AZS UMCS Lublin - Artego Bydgoszcz.</desc>
     <category lang="pl">Sport</category>
-    <icon src="https://r.dcs.redcdn.pl/scale/o2/emocjetv/prod/okladki/blk-47-54_26.png?srcx=0&amp;srcy=0&amp;srcw=1920&amp;srch=1080&amp;dstw=1920&amp;dsth=1080&amp;srcmode=0&amp;quality=80&amp;type=1" />
+    <icon src="https://r.dcs.redcdn.pl/scale/o2/emocjetv/prod/okladki/s-30-37_26.png?srcx=0&amp;srcy=0&amp;srcw=1920&amp;srch=1080&amp;dstw=1920&amp;dsth=1080&amp;srcmode=0&amp;quality=80&amp;type=1" />
   </programme>
   <programme start="20261209195000 +0000" stop="20261209202000 +0000" channel="Emocje TV">
     <title lang="pl">1KS Ślęza Wrocław - SKK Polonia Warszawa</title>
@@ -1070507,7 +1071090,20 @@ Sezon: 2026.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261208070500 +0100" stop="20261208073500 +0100" channel="Show TV">
+  <programme start="20261208070500 +0100" stop="20261208071000 +0100" channel="Show TV">
+    <title lang="pl">Gwiazdy o Gwiazdach</title>
+    <sub-title lang="pl">Cleo</sub-title>
+    <desc lang="pl">Astrolog Samanta próbuje wykryć kosmiczne wpływy, które ujawniają się w świecie gwiazd filmu, telewizji oraz popkultury. Poznaje ich tajemnice, zarówno te związane z życiem prywatnym, jak i zawodowym.</desc>
+    <date>2021</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4419712.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E4</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261208071000 +0100" stop="20261208074000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1070519,7 +1071115,7 @@ Sezon: 2026.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261208073500 +0100" stop="20261208080500 +0100" channel="Show TV">
+  <programme start="20261208074000 +0100" stop="20261208081000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1070531,7 +1071127,7 @@ Sezon: 2026.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261208080500 +0100" stop="20261208084000 +0100" channel="Show TV">
+  <programme start="20261208081000 +0100" stop="20261208084500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1070543,7 +1071139,7 @@ Sezon: 2026.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261208084000 +0100" stop="20261208095000 +0100" channel="Show TV">
+  <programme start="20261208084500 +0100" stop="20261208095000 +0100" channel="Show TV">
     <title lang="pl">Karetka 2</title>
     <desc lang="pl">Czescy ratownicy pomagają pacjentom, nierzadko narażając swoje zdrowie i życie. Ponieważ jednak zmieniła się otaczająca ich rzeczywistość, każdy członek ekipy stawia czoło nieco innym problemom.</desc>
     <date>2013</date>
@@ -1070593,7 +1071189,7 @@ Sezon: 2026.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261208120500 +0100" stop="20261208124000 +0100" channel="Show TV">
+  <programme start="20261208120500 +0100" stop="20261208123500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1070605,7 +1071201,7 @@ Sezon: 2026.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261208124000 +0100" stop="20261208131500 +0100" channel="Show TV">
+  <programme start="20261208123500 +0100" stop="20261208131000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1070617,7 +1071213,20 @@ Sezon: 2026.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261208131500 +0100" stop="20261208133000 +0100" channel="Show TV">
+  <programme start="20261208131000 +0100" stop="20261208132500 +0100" channel="Show TV">
+    <title lang="pl">Top 13 - ranking gwiazd</title>
+    <sub-title lang="pl">Najlepsze wystąpienia gwiazd podczas Super Bowl</sub-title>
+    <desc lang="pl">W programie znajdzie się trochę ciekawej wiedzy. Jego idea to: sprawdzanie, prześwietlanie i wybieranie - najlepszych, najgorszych, najbogatszych, najbiedniejszych oraz fascynujących znanych osób.</desc>
+    <date>2021</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4376659.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E55</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261208132500 +0100" stop="20261208134000 +0100" channel="Show TV">
     <title lang="pl">Muzyczny express gold</title>
     <sub-title lang="pl">U2</sub-title>
     <desc lang="pl">W programie pojawią się największe gwiazdy muzyki i klasyczne przeboje. Poświęcony jest również fenomenom w światowej muzyce rozrywkowej.</desc>
@@ -1070630,7 +1071239,7 @@ Sezon: 2026.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261208133000 +0100" stop="20261208134500 +0100" channel="Show TV">
+  <programme start="20261208134000 +0100" stop="20261208135500 +0100" channel="Show TV">
     <title lang="pl">Dziesięć najlepszych</title>
     <sub-title lang="pl">Najbardziej smakowite desery filmowe</sub-title>
     <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
@@ -1070643,7 +1071252,7 @@ Sezon: 2026.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261208134500 +0100" stop="20261208141500 +0100" channel="Show TV">
+  <programme start="20261208135500 +0100" stop="20261208142000 +0100" channel="Show TV">
     <title lang="pl">Moda na sukces 34</title>
     <desc lang="pl">Widzowie poznają losy kolejnych pokoleń rodziny Forresterów, prowadzącej przedsiębiorstwo związane z branżą modową. W ich życiu nie brakuje romansów, intryg ani walk o władzę.</desc>
     <credits>
@@ -1070661,7 +1071270,7 @@ Sezon: 2026.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261208141500 +0100" stop="20261208144500 +0100" channel="Show TV">
+  <programme start="20261208142000 +0100" stop="20261208145000 +0100" channel="Show TV">
     <title lang="pl">Moda na sukces 34</title>
     <desc lang="pl">Widzowie poznają losy kolejnych pokoleń rodziny Forresterów, prowadzącej przedsiębiorstwo związane z branżą modową. W ich życiu nie brakuje romansów, intryg ani walk o władzę.</desc>
     <credits>
@@ -1070679,7 +1071288,7 @@ Sezon: 2026.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261208144500 +0100" stop="20261208151500 +0100" channel="Show TV">
+  <programme start="20261208145000 +0100" stop="20261208152000 +0100" channel="Show TV">
     <title lang="pl">Moda na sukces 34</title>
     <desc lang="pl">Widzowie poznają losy kolejnych pokoleń rodziny Forresterów, prowadzącej przedsiębiorstwo związane z branżą modową. W ich życiu nie brakuje romansów, intryg ani walk o władzę.</desc>
     <credits>
@@ -1070697,7 +1071306,7 @@ Sezon: 2026.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261208151500 +0100" stop="20261208154500 +0100" channel="Show TV">
+  <programme start="20261208152000 +0100" stop="20261208155000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1070709,7 +1071318,7 @@ Sezon: 2026.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261208154500 +0100" stop="20261208161500 +0100" channel="Show TV">
+  <programme start="20261208155000 +0100" stop="20261208162000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1070721,7 +1071330,7 @@ Sezon: 2026.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261208161500 +0100" stop="20261208170000 +0100" channel="Show TV">
+  <programme start="20261208162000 +0100" stop="20261208165500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1070733,10 +1071342,22 @@ Sezon: 2026.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261208170000 +0100" stop="20261208181000 +0100" channel="Show TV">
+  <programme start="20261208165500 +0100" stop="20261208170500 +0100" channel="Show TV">
+    <title lang="pl">Niebezpieczne związki</title>
+    <desc lang="pl">Widzowie poznają bliżej historie najbardziej znanych par w dziejach show-biznesu. Dowiedzą się wszystkiego o najgłośniejszych ślubach, rozstaniach, romansach, skandalach, a wreszcie dramatach gwiazd.</desc>
+    <date>2018</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4286100.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E50</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261208170500 +0100" stop="20261208181500 +0100" channel="Show TV">
     <title lang="pl">Szpital na peryferiach po 20 latach</title>
-    <sub-title lang="pl">Na starcie</sub-title>
-    <desc lang="pl">Prywatyzacja szpitala nabiera tempa. Dyrektorem placówki zostaje Cvach, ordynator Błażej zasiada zaś w zarządzie. Doktor Elżbieta Czeńkova odchodzi ze szpitala i podejmuje pracę opiekunki do dzieci. Vaclav Pieńkava jest załamany po ucieczce nieuczciwego wspólnika. Na dodatek jego pracownicy obwiniają go o to, że nagle zostali bez środków do życia. Eliszka poślubia doktora Hynka Klobouka. Obecni na uroczystości goście są przekonani, że ojcem panny młodej jest profesor Gregory Rzehorz. Matka dziewczyny jest z tego powodu bardzo niezadowolona.</desc>
+    <sub-title lang="pl">Obietnica</sub-title>
+    <desc lang="pl">Dalsze losy lekarzy z czeskiego szpitala. W ich życiu zaszło wiele zmian: przybyło im lat, a sytuacja w kraju jest zupełnie inna.</desc>
     <credits>
       <director>Hynek Bočan</director>
       <actor>dr. Arnoszt Błażej - Josef Abrhám</actor>
@@ -1070749,12 +1071370,12 @@ Sezon: 2026.</desc>
     <category lang="pl">serial obyczajowy, serial</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5960806.jpg" />
     <country lang="pl">"Czechy"</country>
-    <episode-num system="onscreen">E9</episode-num>
+    <episode-num system="onscreen">E13</episode-num>
     <rating>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261208181000 +0100" stop="20261208190500 +0100" channel="Show TV">
+  <programme start="20261208181500 +0100" stop="20261208191000 +0100" channel="Show TV">
     <title lang="pl">Pierwsza dama</title>
     <desc lang="pl">Paloma ma dość biedy i monotonii życia na prowincji. Marzy o tym, by zostać pierwszą damą Kolumbii. Przykre doświadczenie przelewa czarę goryczy. Dziewczyna opuszcza rodzinne strony i rusza do Bogoty.</desc>
     <credits>
@@ -1070780,9 +1071401,10 @@ Sezon: 2026.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261208190500 +0100" stop="20261208200500 +0100" channel="Show TV">
+  <programme start="20261208191000 +0100" stop="20261208200500 +0100" channel="Show TV">
     <title lang="pl">Burza</title>
-    <desc lang="pl">Zawiła historia wiodącej dostatnie życie bizneswoman Mariny (Ximena Navarrete), która na skutek tajemniczego splotu okoliczności trafia do małego nadmorskiego miasteczka, gdzie zostaje menadżerką przetwórni. Tu los stawia na jej drodze Damiana Fabre (William Levy), młodego kapitana rybackiego kutra "Burza". W miasteczku znajdą się jednak osoby, które zrobią wszystko, by ich rozdzielić. Marina będzie musiała zmierzyć się również z prawdą o swojej przeszłości. Nie wie, że tajemnicza Mercedes (Daniela Romo), która zaproponowała jej pracę, jest jej matką. Przed laty kobieta oddała ją do adopcji, by ustrzec córkę przed bezwzględnym gangsterem, który uprowadził i skazał na okrutny los jej siostrę bliźniaczkę - Magdalenę. Z czasem na jaw wychodzą mroczne sekrety nadmorskiego miasteczka, skrywane namiętności i zbrodnie.</desc>
+    <desc lang="pl">Zawiła historia wiodącej dostatnie życie bizneswoman Mariny (Ximena Navarrete), która na skutek tajemniczego splotu okoliczności trafia do małego nadmorskiego miasteczka, gdzie zostaje menadżerką przetwórni. Tu los stawia na jej drodze Damiana Fabre (William Levy), młodego kapitana rybackiego kutra "Burza". W miasteczku znajdą się jednak osoby, które zrobią wszystko, by ich rozdzielić. Marina będzie musiała zmierzyć się również z prawdą o swojej przeszłości. Nie wie, że tajemnicza Mercedes (Daniela Romo), która zaproponowała jej pracę, jest jej matką. Przed laty kobieta oddała ją do adopcji, by ustrzec córkę przed bezwzględnym gangsterem, który uprowadził i skazał na okrutny los jej siostrę bliźniaczkę - Magdalenę. Z czasem na jaw wychodzą mroczne sekrety nadmorskiego miasteczka, skrywane namiętności i zbrodnie
+Damián znajduje na pokładzie statku materiał wybuchowy. Udaje mu się w porę przeciąć kable i uniknąć eksplozji. Gdy zauważa go jeden z ludzi Hernána, strzela do niego harpunem. Mayuya znajduje w łazience nieprzytomną Esthercitę. Dziewczyna ma zakrwawione nadgarstki. Zakochana w Damianie rywalka zostawia ją, nie udzielając jej pomocy. Nieprzytomną córkę znajduje Delfina. Mayuya symuluje atak histerii. Mercedes prosi Sorayę, by pokazała jej miejsce, w którym przetrzymywano porwane dziewczyny. Marina zajmuje się rannym Damianem. Kapitan odzyskuje przytomność. Jest jej wdzięczny za pomoc.</desc>
     <credits>
       <director>Monica Miguel</director>
       <director>Eric Morales</director>
@@ -1070801,7 +1071423,7 @@ Sezon: 2026.</desc>
     <category lang="pl">serial obyczajowy</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5637942.jpg" />
     <country lang="pl">"Meksyk"</country>
-    <episode-num system="onscreen">E2</episode-num>
+    <episode-num system="onscreen">E7</episode-num>
     <rating>
       <value>12</value>
     </rating>
@@ -1070831,7 +1071453,7 @@ Sezon: 2026.</desc>
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261208212000 +0100" stop="20261208233000 +0100" channel="Show TV">
+  <programme start="20261208212000 +0100" stop="20261208232500 +0100" channel="Show TV">
     <title lang="pl">Matka i córka</title>
     <desc lang="pl">II wojna światowa. Młoda wdowa Cesira (Sophia Loren) ucieka wraz 13-letnią córką Rosettą (Eleonora Brown) z bombardowanego przez aliantów Rzymu. Mają zamiar dotrzeć do rodzinnej wioski kobiety, licząc, że tam znajdą bezpieczne schronienie. Matka robi wszystko, by chronić dziewczynkę przed zagrożeniami, które niesie ich samotna podróż. Mimo wielkiej ostrożności nie udaje im się uniknąć tragedii - obie zostają zgwałcone przez żołnierzy ukrywających się w jednym z kościołów. Na skutek dramatycznych wydarzeń energiczna i silna dotąd Cesira załamuje się. Kobietom w końcu udaje się dotrzeć do wioski. Na miejscu wdowa poznaje młodego intelektualistę Michele'a (Jean-Paul Belmondo), który się w niej zakochuje.</desc>
     <credits>
@@ -1070857,7 +1071479,7 @@ Sezon: 2026.</desc>
       <value>7/10</value>
     </star-rating>
   </programme>
-  <programme start="20261208233000 +0100" stop="20261209012500 +0100" channel="Show TV">
+  <programme start="20261208232500 +0100" stop="20261209012000 +0100" channel="Show TV">
     <title lang="pl">Szalony pies Morgan</title>
     <desc lang="pl">Lata 50. XIX wieku. Daniel Morgan (Dennis Hopper) przybywa do Australii, gdzie panuje gorączka złota. Liczy, że i do niego szczęście uśmiechnie się. Aby jednak przetrwać w trudnych warunkach, musi zboczyć na przestępczą ścieżkę. Podczas jednego z napadów zostaje pojmany. Trafia przed sąd, który skazuje go na dwanaście lat ciężkich robót. Życie w niewoli nie jest dla niego łatwe, a on sam staje się ofiarą prześladowań. Po wyjściu na wolność Morgan szuka zemsty na więźniach, którzy zamienili jego życie w piekło.</desc>
     <credits>
@@ -1070875,7 +1071497,7 @@ Sezon: 2026.</desc>
     </credits>
     <date>1976</date>
     <category lang="pl">western</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4777365.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028595.jpg" />
     <country lang="pl">"Australia"</country>
     <rating>
       <value>18</value>
@@ -1070884,7 +1071506,7 @@ Sezon: 2026.</desc>
       <value>6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261209012500 +0100" stop="20261209020000 +0100" channel="Show TV">
+  <programme start="20261209012000 +0100" stop="20261209015500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret A JAK! 2</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1070897,7 +1071519,7 @@ Sezon: 2026.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209020000 +0100" stop="20261209023500 +0100" channel="Show TV">
+  <programme start="20261209015500 +0100" stop="20261209022500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Antoni Gorgoń-Grucha 3</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1070910,7 +1071532,7 @@ Sezon: 2026.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209023500 +0100" stop="20261209031000 +0100" channel="Show TV">
+  <programme start="20261209022500 +0100" stop="20261209030500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1070922,7 +1071544,7 @@ Sezon: 2026.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209031000 +0100" stop="20261209034500 +0100" channel="Show TV">
+  <programme start="20261209030500 +0100" stop="20261209033500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret z Konopi 1</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1070935,7 +1071557,7 @@ Sezon: 2026.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209034500 +0100" stop="20261209042000 +0100" channel="Show TV">
+  <programme start="20261209033500 +0100" stop="20261209041000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1070947,7 +1071569,7 @@ Sezon: 2026.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209042000 +0100" stop="20261209045500 +0100" channel="Show TV">
+  <programme start="20261209041000 +0100" stop="20261209044500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1070959,7 +1071581,7 @@ Sezon: 2026.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209045500 +0100" stop="20261209053500 +0100" channel="Show TV">
+  <programme start="20261209044500 +0100" stop="20261209052000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1070967,6 +1071589,18 @@ Sezon: 2026.</desc>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
     <country lang="pl">"Polska"</country>
     <episode-num system="onscreen">S1E39</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261209052000 +0100" stop="20261209053500 +0100" channel="Show TV">
+    <title lang="pl">Królewski ślub. Exclusive</title>
+    <desc lang="pl">Połączenie relacji z ceremonii oraz informacji o tym, ile kosztuje przygotowanie tego wydarzenia i na co należy zwrócić uwagę podczas jego organizacji. Widzowie dowiedzą się o wpadkach gości.</desc>
+    <date>2021</date>
+    <category lang="pl">reportaż</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028576.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E2</episode-num>
     <rating>
       <value>12</value>
     </rating>
@@ -1072315,7 +1072949,7 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261211162000 +0100" stop="20261211170000 +0100" channel="Show TV">
+  <programme start="20261211162000 +0100" stop="20261211165500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1072327,7 +1072961,7 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261211170000 +0100" stop="20261211181000 +0100" channel="Show TV">
+  <programme start="20261211165500 +0100" stop="20261211181000 +0100" channel="Show TV">
     <title lang="pl">Szpital na peryferiach - nowa generacja</title>
     <sub-title lang="pl">Spotkanie</sub-title>
     <desc lang="pl">Dalsze losy personelu i pacjentów kliniki w Borze. O pracę stara się młody i ekscentryczny dr Pavelka. Szefostwo nie jest nim zachwycone...</desc>
@@ -1072432,34 +1073066,33 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>7/10</value>
     </star-rating>
   </programme>
-  <programme start="20261211230000 +0100" stop="20261212004000 +0100" channel="Show TV">
-    <title lang="pl">Dom śmierci</title>
-    <desc lang="pl">Talmudge ma romans z mężatką. Kiedy wraca do hotelu po jednej ze schadzek, trafia na niewłaściwą ulicę. Pewien starzec zaprasza go do budynku, żeby mógł ochronić się przed deszczem.</desc>
+  <programme start="20261211230000 +0100" stop="20261212004500 +0100" channel="Show TV">
+    <title lang="pl">Dom na skraju parku</title>
+    <desc lang="pl">Alex (David Hess), z zawodu mechanik samochodowy, ma skłonności psychopatyczne. Zdarza mu się napadać na kobiety i wykorzystywać je seksualnie. Jego warsztat odwiedza pewna para. Alex zostaje przez nich zaproszony na imprezę w domu położonym na odludziu i zgadza się przyjść. Idzie na przyjęcie w towarzystwie swojego niepełnosprawnego intelektualnie znajomego. Podczas imprezy obaj zostają skompromitowani przez jej uczestników. Alex wpada we wściekłość. Wraz z kolegą zniewala imprezowiczów i poddaje ich wymyślnym, upokarzającym torturom.</desc>
     <credits>
-      <director>Sharron Miller</director>
-      <actor>Talmudge - John Ericson</actor>
-      <actor>The Mortician - Ivor Francis</actor>
-      <actor>Miss Sibiler - Judith Novgrod</actor>
-      <actor>Growski - Burr DeBenning</actor>
-      <actor>Detective Malcolm Toliver - Charles Aidman</actor>
-      <actor>Inspector McDowal - Bernard Fox</actor>
-      <actor>Cantwell - Richard Gates</actor>
-      <actor>Mrs. Lumquist - Elizabeth MacRae</actor>
-      <actor>Julie - Kathie Gibboney</actor>
-      <actor>Marie - Leslie Paxton</actor>
+      <director>Ruggero Deodato</director>
+      <actor>Alex - David Hess</actor>
+      <actor>Lisa - Annie Belle</actor>
+      <actor>Tom - Christian Borromeo</actor>
+      <actor>Ricky - Giovanni Lombardo Radice</actor>
+      <actor>Glenda - Marie Claude Joseph</actor>
+      <actor>Howard - Gabriele Di Giulio</actor>
+      <actor>Gloria - Lorraine De Selle</actor>
+      <actor>Susan - Karoline Mardeck</actor>
+      <actor>Cindy - Brigitte Petronio</actor>
     </credits>
-    <date>1978</date>
-    <category lang="pl">komedia kryminalna</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028575.jpg" />
-    <country lang="pl">"USA"</country>
+    <date>1980</date>
+    <category lang="pl">horror</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028504.jpg" />
+    <country lang="pl">"Włochy"</country>
     <rating>
       <value>18</value>
     </rating>
     <star-rating>
-      <value>3/10</value>
+      <value>5/10</value>
     </star-rating>
   </programme>
-  <programme start="20261212004000 +0100" stop="20261212011500 +0100" channel="Show TV">
+  <programme start="20261212004500 +0100" stop="20261212011500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret A JAK! 1</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1072570,31 +1073203,7 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261212060000 +0100" stop="20261212063000 +0100" channel="Show TV">
-    <title lang="pl">Everest</title>
-    <desc lang="pl">Młoda kobieta desperacko pragnie zdobyć sympatię i uznanie swojego ojca. Wyrusza na pełną niebezpieczeństw wyprawę, której celem jest zdobycie najwyższego szczytu świata.</desc>
-    <credits>
-      <actor>Anjali - Shamata Anchan</actor>
-      <actor>Arjun Sabharwal - Sahil Salathia</actor>
-      <actor>Aakash Joshi - Rohan Gandotra</actor>
-      <actor>Major Sameer Khanna - Mohan Kapur</actor>
-      <actor>Colonel Arun Abhyankar - Milind Gunaji</actor>
-      <actor>Ramesh Rungta - Rajat Kapoor</actor>
-      <actor>Pashang - Buddya Sunari Magar</actor>
-      <actor>Sarita Rawat - Kishori Shahane</actor>
-      <actor>Brigadier Jagat Singh Rawat - Manish Chaudhari</actor>
-      <actor>Shikha Amma - Suhasini Mulay</actor>
-    </credits>
-    <date>2014</date>
-    <category lang="pl">serial katastroficzny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5808335.jpg" />
-    <country lang="pl">"Indie"</country>
-    <episode-num system="onscreen">S1E18</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261212063000 +0100" stop="20261212065500 +0100" channel="Show TV">
+  <programme start="20261212060000 +0100" stop="20261212063500 +0100" channel="Show TV">
     <title lang="pl">Everest</title>
     <desc lang="pl">Młoda kobieta desperacko pragnie zdobyć sympatię i uznanie swojego ojca. Wyrusza na pełną niebezpieczeństw wyprawę, której celem jest zdobycie najwyższego szczytu świata.</desc>
     <credits>
@@ -1072618,19 +1073227,7 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261212065500 +0100" stop="20261212070500 +0100" channel="Show TV">
-    <title lang="pl">Vidocówka</title>
-    <desc lang="pl">Pasjonujący program, ukazujący zapierające dech w piersiach widoki z perspektywy drona. Widzowie podziwiają piękno przyrody i malownicze krajobrazy.</desc>
-    <date>2024</date>
-    <category lang="pl">magazyn przyrodniczy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5950678.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">E15</episode-num>
-    <rating>
-      <value>7</value>
-    </rating>
-  </programme>
-  <programme start="20261212070500 +0100" stop="20261212073000 +0100" channel="Show TV">
+  <programme start="20261212063500 +0100" stop="20261212070000 +0100" channel="Show TV">
     <title lang="pl">Żyjąca planeta - Portret Ziemi</title>
     <desc lang="pl">Przyrodnik David Attenborough opowiada o mieszkańcach różnych ekosystemów. Pokazuje florę i faunę między innymi mroźnych zakątków globu, iglastych lasów północy, tropików, wysp i oceanów. Dokument jest kontynuacją pionierskiego serialu "Życie na Ziemi". Jego powstanie wiązało się z pokonaniem licznych wyzwań - takich jak kręcenie niedźwiedzi polarnych z niewielkich odległości czy czasochłonnych przygotowań do filmowania lotu gęsi rdzawoszyjej. Twórcy korzystali też z pomocy NASA i przełomowego wyposażenia nurków.</desc>
     <credits>
@@ -1072648,7 +1073245,7 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>9/10</value>
     </star-rating>
   </programme>
-  <programme start="20261212073000 +0100" stop="20261212075000 +0100" channel="Show TV">
+  <programme start="20261212070000 +0100" stop="20261212072000 +0100" channel="Show TV">
     <title lang="pl">Vidocówka</title>
     <desc lang="pl">Pasjonujący program, ukazujący zapierające dech w piersiach widoki z perspektywy drona. Widzowie podziwiają piękno przyrody i malownicze krajobrazy.</desc>
     <date>2024</date>
@@ -1072660,102 +1073257,84 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>7</value>
     </rating>
   </programme>
-  <programme start="20261212075000 +0100" stop="20261212081500 +0100" channel="Show TV">
+  <programme start="20261212072000 +0100" stop="20261212073500 +0100" channel="Show TV">
+    <title lang="pl">Dziesięć najlepszych</title>
+    <sub-title lang="pl">Najlepsze filmy o szkole</sub-title>
+    <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
+    <date>2018</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4104936.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E23</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261212073500 +0100" stop="20261212080000 +0100" channel="Show TV">
     <title lang="pl">Gwiazdy amerykańskiego kina</title>
-    <sub-title lang="pl">Scarlett Johansson</sub-title>
+    <sub-title lang="pl">Meryl Streep</sub-title>
     <date>2024</date>
     <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984440.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984477.jpg" />
     <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">S1E7</episode-num>
+    <episode-num system="onscreen">S1E3</episode-num>
     <rating>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261212081500 +0100" stop="20261212085500 +0100" channel="Show TV">
-    <title lang="pl">Arabela</title>
-    <sub-title lang="pl">Ucieczka Arabeli</sub-title>
-    <desc lang="pl">Córka władcy Krainy Baśni, księżniczka Arabela (Jana Nagyová), jest ścigana przez chytrego i zarozumiałego czarodzieja Rumburaka (Jirzí Lábus). Ucieka przed nim do rzeczywistego świata. Spotyka tu Petra Majera (Vladimír Dlouhý), obywatela Czechosłowacji. Z biegiem czasu zakochuje się w nim. Losy bohaterów tego serialu często zależą od użycia magicznych przedmiotów. Najważniejszym z nich jest pierścień życzeń. Akcja serialu dzieje się w świecie baśniowych postaci, a także w realiach socjalistycznej Czechosłowacji. Fantastycznym elementom towarzyszy humorystyczna krytyka obyczajów czechosłowackich w dobie przełomu lat 70. i 80. XX w.</desc>
-    <credits>
-      <director>Václav Vorlíček</director>
-      <actor>księżniczka Arabela - Jana Nagyová</actor>
-      <actor>Rumburak - Jiří Lábus</actor>
-      <actor>Petr Majer - Vladimír Dlouhý</actor>
-      <actor>Majerová - Stella Zázvorková</actor>
-      <actor>Karel Majer - Vladimír Menšík</actor>
-      <actor>księżniczka Xenia - Dagmar Patrasová</actor>
-      <actor>król Hiacynt - Vlastimil Brodský</actor>
-      <actor>królowa - Jana Brejchová</actor>
-      <actor>Vigo - Jiří Sovák</actor>
-      <actor>Honzík Majer - Ondřej Kepka</actor>
-    </credits>
-    <date>1979</date>
-    <category lang="pl">serial familijny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5949970.jpg" />
-    <country lang="pl">"Czechosłowacja"</country>
-    <episode-num system="onscreen">S1E5</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261212085500 +0100" stop="20261212093500 +0100" channel="Show TV">
-    <title lang="pl">Arabela</title>
-    <sub-title lang="pl">Zniknięcie Piotra</sub-title>
-    <desc lang="pl">Córka władcy Krainy Baśni, księżniczka Arabela (Jana Nagyová), jest ścigana przez chytrego i zarozumiałego czarodzieja Rumburaka (Jirzí Lábus). Ucieka przed nim do rzeczywistego świata. Spotyka tu Petra Majera (Vladimír Dlouhý), obywatela Czechosłowacji. Z biegiem czasu zakochuje się w nim. Losy bohaterów tego serialu często zależą od użycia magicznych przedmiotów. Najważniejszym z nich jest pierścień życzeń. Akcja serialu dzieje się w świecie baśniowych postaci, a także w realiach socjalistycznej Czechosłowacji. Fantastycznym elementom towarzyszy humorystyczna krytyka obyczajów czechosłowackich w dobie przełomu lat 70. i 80. XX w.</desc>
-    <credits>
-      <director>Václav Vorlíček</director>
-      <actor>księżniczka Arabela - Jana Nagyová</actor>
-      <actor>Rumburak - Jiří Lábus</actor>
-      <actor>Petr Majer - Vladimír Dlouhý</actor>
-      <actor>Majerová - Stella Zázvorková</actor>
-      <actor>Karel Majer - Vladimír Menšík</actor>
-      <actor>księżniczka Xenia - Dagmar Patrasová</actor>
-      <actor>król Hiacynt - Vlastimil Brodský</actor>
-      <actor>królowa - Jana Brejchová</actor>
-      <actor>Vigo - Jiří Sovák</actor>
-      <actor>Honzík Majer - Ondřej Kepka</actor>
-    </credits>
-    <date>1979</date>
-    <category lang="pl">serial familijny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5949970.jpg" />
-    <country lang="pl">"Czechosłowacja"</country>
-    <episode-num system="onscreen">S1E6</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261212093500 +0100" stop="20261212100000 +0100" channel="Show TV">
-    <title lang="pl">Vidocówka</title>
-    <desc lang="pl">Pasjonujący program, ukazujący zapierające dech w piersiach widoki z perspektywy drona. Widzowie podziwiają piękno przyrody i malownicze krajobrazy.</desc>
+  <programme start="20261212080000 +0100" stop="20261212084000 +0100" channel="Show TV">
+    <title lang="pl">Kabaret bez granic</title>
+    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
-    <category lang="pl">magazyn przyrodniczy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5950678.jpg" />
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
     <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">E25</episode-num>
+    <episode-num system="onscreen">S1E50</episode-num>
     <rating>
-      <value>7</value>
+      <value>12</value>
     </rating>
   </programme>
-  <programme start="20261212100000 +0100" stop="20261212115000 +0100" channel="Show TV">
-    <title lang="pl">Goliat i grzechy Babilonu</title>
-    <desc lang="pl">Po powrocie do swojej ojczyzny Goliat (Arnaldo Fabrizio) odkrywa, że została ona podbita przez Babilończyków. Dzielny wojownik podejmuje decyzję o zakończeniu rządów terroru. Wybucha rebelia.</desc>
+  <programme start="20261212084000 +0100" stop="20261212103500 +0100" channel="Show TV">
+    <title lang="pl">Herod Wielki</title>
+    <desc lang="pl">Władca Judei, Herod (Edmund Purdom), przebywa w niewoli u Rzymian. Jego oddany porucznik, Aaron (Alberto Lupo), jest przekonany, że monarcha nie żyje. W tej sytuacji musi spełnić obietnicę, którą kiedyś dał swemu panu, i zabić królową. Nie potrafi jednak zamordować kobiety, zamiast tego pomaga jej przejść bezpiecznie przez pustynię, a następnie pozwala odejść. Niebawem wróg zwraca Herodowi wolność. Po powrocie do pałacu dowiaduje się od syna, Antypasa (Corrado Pani), o zdradzie wiernego żołnierza.</desc>
     <credits>
-      <director>Michele Lupo</director>
-      <actor>Maciste - Mark Forest</actor>
-      <actor>Regia - José Greci</actor>
-      <actor>Xandros - Giuliano Gemma</actor>
-      <actor>Morakeb - Erno Crisa</actor>
-      <actor>Alceas - Mimmo Palmara</actor>
-      <actor>Evandro - Livio Lorenzon</actor>
-      <actor>Pergasos - Piero Lulli</actor>
-      <actor>King Rukus - Paul Muller</actor>
-      <actor>Sacrifical Victim - Eleonora Bianchi</actor>
-      <actor>Phoenician Merchant - Jacques Herlin</actor>
+      <director>Viktor Tourjansky</director>
+      <actor>Erode - Edmund Purdom</actor>
+      <actor>Mariam - Sylvia Lopez</actor>
+      <actor>Ottaviano - Massimo Girotti</actor>
+      <actor>Sarah - Sandra Milo</actor>
+      <actor>Alexandra - Elena Zareschi</actor>
+      <actor>Aronne - Alberto Lupo</actor>
+      <actor>Antipatro - Corrado Pani</actor>
+      <actor>Claudio - Renato Baldini</actor>
+      <actor>High Priest - Camillo Pilotto</actor>
+      <actor>Man who saw the Messiah's birth - Carlo D'Angelo</actor>
     </credits>
-    <date>1963</date>
-    <category lang="pl">dramat przygodowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028615.jpg" />
-    <country lang="pl">"Włochy"</country>
+    <date>1959</date>
+    <category lang="pl">dramat historyczny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984495.jpg" />
+    <country lang="pl">"Włochy","Francja"</country>
+    <rating>
+      <value>12</value>
+    </rating>
+    <star-rating>
+      <value>5/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261212103500 +0100" stop="20261212123000 +0100" channel="Show TV">
+    <title lang="pl">Jak wysłać tatę do poprawczaka</title>
+    <desc lang="pl">Anna przyjmuje zaproszenie swojego adoratora Lubosa i wraz ze swoim synem Vaskiem jedzie do domu ojca ukochanego. Ma nadzieję, że dzięki wyjazdowi sprawdzi, czy mężczyzna naprawdę darzy ją uczuciem.</desc>
+    <credits>
+      <director>Marie Poledňáková</director>
+      <actor>mama Anna - Jana Preissová</actor>
+      <actor>Vasek - Tomáš Holý</actor>
+      <actor>Lubos - František Němec</actor>
+      <actor>dziadek Josef - Josef Karlík</actor>
+    </credits>
+    <date>1978</date>
+    <category lang="pl">film familijny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028591.jpg" />
+    <country lang="pl">"Czechosłowacja"</country>
     <rating>
       <value>12</value>
     </rating>
@@ -1072763,21 +1073342,61 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261212115000 +0100" stop="20261212125500 +0100" channel="Show TV">
-    <title lang="pl">Sekret kodu Mojżesza</title>
-    <desc lang="pl">Twórcy zagłębiają tajemnice starożytnych zwojów Mojżesza. Analizują kodowane informacje ukryte w tekstach biblijnych. Spoglądają na cywilizacje Bliskiego Wschodu z nowej perspektywy.</desc>
+  <programme start="20261212123000 +0100" stop="20261212144000 +0100" channel="Show TV">
+    <title lang="pl">Pan Johnson</title>
+    <desc lang="pl">Lata 20. XX wieku. Niewielka osada Fada w Nigerii na granicy z Saharą. Młody i wykształcony Afrykańczyk (Maynard Eziashi) każe mówić do siebie Mr Johnson. Jego pracodawcą jest brytyjski administrator Harry Rudbeck (Pierce Brosnan), do którego Johnson bardzo chciałby się upodobnić. Ubiera się i zachowuje jak Europejczyk. Podkreśla swoje chrześcijaństwo i oddaje cześć monarchii. Chcąc zaskarbić sobie zaufanie i sympatię pracodawcy, pokazuje Rudbeckowi, w jaki sposób fałszować księgi, żeby zyskać pieniądze. Gdy oszustwo Johnsona wychodzi na jaw, brytyjski szef pozostaje bezkarny. Afrykańczyk traci pracę i przywileje.</desc>
     <credits>
-      <director>James Twyman</director>
+      <director>Bruce Beresford</director>
+      <actor>Mister Johnson - Maynard Eziashi</actor>
+      <actor>Harry Rudbeck - Pierce Brosnan</actor>
+      <actor>Sargy Gollup - Edward Woodward</actor>
+      <actor>Celia Rudbeck - Beatie Edney</actor>
+      <actor>Bamu - Bella Enahoro</actor>
+      <actor>Bulteen - Denis Quilley</actor>
+      <actor>Tring - Nick Reding</actor>
+      <actor>Waziri - Femi Fatoba</actor>
+      <actor>Benjamin - Kwabena Manso</actor>
+      <actor>Brimah - Chief Hubert Ogunde</actor>
     </credits>
-    <date>2009</date>
-    <category lang="pl">film dokumentalny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4419736.jpg" />
+    <date>1990</date>
+    <category lang="pl">dramat obyczajowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa60757.jpg" />
     <country lang="pl">"USA"</country>
     <rating>
       <value>12</value>
     </rating>
+    <star-rating>
+      <value>6/10</value>
+    </star-rating>
   </programme>
-  <programme start="20261212125500 +0100" stop="20261212144000 +0100" channel="Show TV">
+  <programme start="20261212144000 +0100" stop="20261212183500 +0100" channel="Show TV">
+    <title lang="pl">Spartakus</title>
+    <desc lang="pl">Ostatnie stulecie przed naszą erą. Rzymski kupiec Batiatus (Peter Ustinov) wybiera się do Libii po niewolników. Tymczasem pochodzący z Tracji Spartakus (Kirk Douglas) zostaje przeznaczony do szkoły gladiatorów w Kapui. Tam marzący o wolności mężczyzna spotyka niewolnicę Warinię (Jean Simmons). Oboje zakochują się w sobie. Gdy trening gladiatorów dobiega końca, do szkoły przybywa z wizytą rzymski wódz Krassus (Laurence Olivier) ze swoim protegowanym, Glabrusem (John Dall). Gość organizuje przyjęcie, podczas którego ma się odbyć walka gladiatorów z udziałem Spartakusa. Zostaje pokonany, lecz jego przeciwnik wpada w szał i atakuje zabranych, aż w końcu Krassus go zabija. Niebawem w szkole wybucha bunt, na którego czele staje Spartakus. Gladiatorzy pokonują straże i uciekają. Ich bunt przeradza się w powstanie niewolników. Spartakusowi towarzyszy Warinia oraz były sługa Krassusa, Antoniusz (Tony Curtis). Scenariusz tego widowiskowego dzieła powstał na podstawie powieści Howarda Fasta. Film zdobył 4 Oscary - za zdjęcia, scenografię, kostiumy i kreację Petera Ustinova. Był również nominowany do statuetki za muzykę i montaż.</desc>
+    <credits>
+      <director>Stanley Kubrick</director>
+      <actor>Spartakus - Kirk Douglas</actor>
+      <actor>Marcus Licinius Crassus - Laurence Olivier</actor>
+      <actor>Warinia - Jean Simmons</actor>
+      <actor>Sempronius Gracchus - Charles Laughton</actor>
+      <actor>Lentulus Batiatus - Peter Ustinov</actor>
+      <actor>Antoninusz - Tony Curtis</actor>
+      <actor>Juliusz Cezar - John Gavin</actor>
+      <actor>Helena Glabrus - Nina Foch</actor>
+      <actor>Crixus - John Ireland</actor>
+      <actor>Tigranes Levantus - Herbert Lom</actor>
+    </credits>
+    <date>1960</date>
+    <category lang="pl">dramat historyczny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3399461.jpg" />
+    <country lang="pl">"USA"</country>
+    <rating>
+      <value>12</value>
+    </rating>
+    <star-rating>
+      <value>9/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261212183500 +0100" stop="20261212203000 +0100" channel="Show TV">
     <title lang="pl">Kasia Ballou</title>
     <desc lang="pl">Kasia Ballou (Jane Fonda) zatrudnia byłego rewolwerowca, Kida Shelleena (Lee Marvin), by ochraniał jej ojca. Mężczyzna okazuje się alkoholikiem, cieniem dawnego Kida. Nasłany morderca, Tim Strawn (Lee Marvin), zabija ojca dziewczyny. Wówczas Kid, chcąc pomścić jego śmierć, z powrotem zmienia się w rewolwerowca, jakim niegdyś był. Tymczasem Kasia organizuje bandę, by dopaść mocodawców mordercy. Należy do niej m.in. złodziej bydła Clay Boone (Michael Callan) oraz Jed (Dwayne Hickman). Lee Marvin za popisową podwójną rolę został uhonorowany Oscarem.</desc>
     <credits>
@@ -1072804,155 +1073423,52 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261212144000 +0100" stop="20261212152500 +0100" channel="Show TV">
-    <title lang="pl">Dzieci Diuny</title>
-    <desc lang="pl">Na planecie Diuna nadszedł czas zmian. Wskutek nawadniania i sadzenia roślinności zmniejsza się obszar pustynny. Giną czerwie i "przyprawa" - poszukiwany w całym galaktycznym imperium narkotyk. Arrakin, stolica Diuny, to dom imperatora - Paula Atrydy Muad'Diba (Alec Newman). Dzięki jego proroczym wizjom dokonano wielu podbojów na innych planetach. Teraz wyrusza on na pustynię, pozostawiając władzę w rękach opętanej siostry Alii (Daniela Amavia). Rządzi ona w imieniu dzieci Paula - bliźniąt, które kiedy dorosną, zmienią na zawsze oblicze Diuny i wszechświata. Pomoże im w tym zakon Bene Gesserit.</desc>
+  <programme start="20261212203000 +0100" stop="20261212224000 +0100" channel="Show TV">
+    <title lang="pl">Konwój</title>
+    <desc lang="pl">Na drodze w Arizonie policjant zatrzymuje jadącą z nadmierną prędkością ciężarówkę Martina Penwalda, zwanego Gumową Kaczką. Kierowca odmawia zapłacenia mandatu. To nie pierwszy jego konflikt z funkcjonariuszami, którzy jego zdaniem tylko czyhają na łapówki. W pobliskim zajeździe dochodzi do bójki z ludźmi szeryfa Wallace'a. O zajściu dowiadują się inni kierowcy i dołączają do Penwalda, formując konwój protestacyjny. Konflikt ze znienawidzoną drogówką i Gwardią Narodową przynosi im nieoczekiwaną sławę. Dodatkowo media nagłaśniają sprawę. W drodze Gumowa Kaczka poznaje piękną fotoreporterkę Melissę, która od dawna poluje na sensacyjny temat. Dziennikarka decyduje się podróżować ciężarówką Penwalda. Scenariusz został zainspirowany tekstem przeboju country C.W. McCalla "Convoy". Jedną z ról zagrał Kris Kristofferson, nagrodzony Złotym Globem za udział w "Narodzinach gwiazdy".</desc>
     <credits>
-      <director>Greg Yaitanes</director>
-      <actor>Muad'Dib - Alec Newman</actor>
-      <actor>Leto Atreides II - James McAvoy</actor>
-      <actor>Ghanima Atreides - Jessica Brooks</actor>
-      <actor>Irulan Corrino-Atreides - Julie Cox</actor>
-      <actor>Duncan Idaho - Edward Atterton</actor>
-      <actor>Baron Vladimir Harkonnen - Ian McNeice</actor>
-      <actor>Chani - Barbora Kodetová</actor>
-      <actor>Stilgar - Steven Berkoff</actor>
-      <actor>Guerney Halleck - P.H. Moriarty</actor>
-      <actor>Alia Atreides - Daniela Amavia</actor>
+      <director>Sam Peckinpah</director>
+      <actor>Martin 'Rubber Duck' Penwald - Kris Kristofferson</actor>
+      <actor>Melissa - Ali MacGraw</actor>
+      <actor>szeryf Lyle Wallace aka Cottonmouth - Ernest Borgnine</actor>
+      <actor>Pig Pen/Love Machine - Burt Young</actor>
+      <actor>Widow Woman - Madge Sinclair</actor>
+      <actor>Spider Mike - Franklyn Ajaye</actor>
+      <actor>Chuck Arnoldi - Brian Davies</actor>
+      <actor>Governer Jerry Haskins - Seymour Cassel</actor>
+      <actor>Violet - Cassie Yates</actor>
+      <actor>Federal Agent Hamilton - Walter Kelley</actor>
     </credits>
-    <date>2003</date>
-    <category lang="pl">film fantasy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4777402.jpg" />
-    <country lang="pl">"Niemcy","USA"</country>
-    <episode-num system="onscreen">E1</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-    <star-rating>
-      <value>5/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261212152500 +0100" stop="20261212160000 +0100" channel="Show TV">
-    <title lang="pl">Everest</title>
-    <desc lang="pl">Młoda kobieta desperacko pragnie zdobyć sympatię i uznanie swojego ojca. Wyrusza na pełną niebezpieczeństw wyprawę, której celem jest zdobycie najwyższego szczytu świata.</desc>
-    <credits>
-      <actor>Anjali - Shamata Anchan</actor>
-      <actor>Arjun Sabharwal - Sahil Salathia</actor>
-      <actor>Aakash Joshi - Rohan Gandotra</actor>
-      <actor>Major Sameer Khanna - Mohan Kapur</actor>
-      <actor>Colonel Arun Abhyankar - Milind Gunaji</actor>
-      <actor>Ramesh Rungta - Rajat Kapoor</actor>
-      <actor>Pashang - Buddya Sunari Magar</actor>
-      <actor>Sarita Rawat - Kishori Shahane</actor>
-      <actor>Brigadier Jagat Singh Rawat - Manish Chaudhari</actor>
-      <actor>Shikha Amma - Suhasini Mulay</actor>
-    </credits>
-    <date>2014</date>
-    <category lang="pl">serial katastroficzny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5808335.jpg" />
-    <country lang="pl">"Indie"</country>
-    <episode-num system="onscreen">S1E20</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261212160000 +0100" stop="20261212163000 +0100" channel="Show TV">
-    <title lang="pl">Everest</title>
-    <desc lang="pl">Młoda kobieta desperacko pragnie zdobyć sympatię i uznanie swojego ojca. Wyrusza na pełną niebezpieczeństw wyprawę, której celem jest zdobycie najwyższego szczytu świata.</desc>
-    <credits>
-      <actor>Anjali - Shamata Anchan</actor>
-      <actor>Arjun Sabharwal - Sahil Salathia</actor>
-      <actor>Aakash Joshi - Rohan Gandotra</actor>
-      <actor>Major Sameer Khanna - Mohan Kapur</actor>
-      <actor>Colonel Arun Abhyankar - Milind Gunaji</actor>
-      <actor>Ramesh Rungta - Rajat Kapoor</actor>
-      <actor>Pashang - Buddya Sunari Magar</actor>
-      <actor>Sarita Rawat - Kishori Shahane</actor>
-      <actor>Brigadier Jagat Singh Rawat - Manish Chaudhari</actor>
-      <actor>Shikha Amma - Suhasini Mulay</actor>
-    </credits>
-    <date>2014</date>
-    <category lang="pl">serial katastroficzny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5808335.jpg" />
-    <country lang="pl">"Indie"</country>
-    <episode-num system="onscreen">S1E21</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261212163000 +0100" stop="20261212204500 +0100" channel="Show TV">
-    <title lang="pl">Ben Hur</title>
-    <desc lang="pl">W 30 roku naszej ery przyjeżdża do Judei trybun Messala (Stephen Boyd) w celu objęcia dowództwa nad rzymskimi legionami. Nieoczekiwanie spotyka przyjaciela z lat dziecinnych - dumnego żydowskiego księcia Ben Hura (Charlton Heston). Przybysz bardzo życzliwie zostaje przyjęty przez jego rodzinę, a książę ofiarowuje mu wspaniałego wierzchowca. Nie chcąc pozostać dłużnym, Messala obiecuje pozyskać dla Ben Hura życzliwość cesarza Tyberiusza (George Relph), ale najpierw prosi go o pomoc w stłumieniu żydowskiej rebelii. Ten kategorycznie odmawia. Tymczasem w Jerozolimie wybuchają krwawe zamieszki. Znakomitą okazją do zemsty na dawnych przyjaciołach staje się wypadek, kiedy dachówka spadająca z dachu domu Ben Hura przypadkowo rani przejeżdżającego gubernatora Gratiusa. Gospodarze zostają oskarżeni o zamach na życie dostojnika. Chociaż Messala wie, że był to tylko przypadek, wysyła Ben Hura na galery, a jego matkę (Martha Scott) i siostrę (Cathy O'Donnel) osadza w więzieniu. Ben Hur przyrzeka zemstę... Ekranizacja historycznej powieści Lewisa Wallace'a, nagrodzona jedenastoma Oscarami.</desc>
-    <credits>
-      <director>William Wyler</director>
-      <actor>Judah Ben-Hur - Charlton Heston</actor>
-      <actor>Quintus Arrius - Jack Hawkins</actor>
-      <actor>Esther - Haya Harareet</actor>
-      <actor>Messala - Stephen Boyd</actor>
-      <actor>Sheik Ilderim - Hugh Griffith</actor>
-      <actor>Pontiusz Piłat - Frank Thring</actor>
-      <actor>Tirzah - Cathy O'Donnell</actor>
-      <actor>Simonides - Sam Jaffe</actor>
-      <actor>Miriam - Martha Scott</actor>
-      <actor>Balthasar - Finlay Currie</actor>
-    </credits>
-    <date>1959</date>
-    <category lang="pl">dramat historyczny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa17373.jpg" />
-    <country lang="pl">"USA"</country>
-    <rating>
-      <value>12</value>
-    </rating>
-    <star-rating>
-      <value>8/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261212204500 +0100" stop="20261212224000 +0100" channel="Show TV">
-    <title lang="pl">Mistrz kierownicy ucieka</title>
-    <desc lang="pl">Zawodowy kierowca, zwany Bandziorem (Burt Reynolds), przyjmuje propozycję ekscentrycznego teksańskiego milionera. Za godziwą opłatą zgadza się w rekordowo krótkim czasie 28 godzin przeszmuglować 400 kartonów piwa "Coors" z miasteczka Texarkana w stanie Teksas do Atlanty w Georgii, gdzie panuje prohibicja. Wielką ciężarówkę poprowadzi doświadczony kierowca, Cledus Snow (Jerry Reed). Jego pilotem jest właśnie Bandzior, który ma ostrzegać przyjaciela o wszystkich drogowych i policyjnych pułapkach na trasie i odwracać od niego uwagę stróżów prawa. Po drodze Bandzior zabiera autostopowiczkę Carrie (Sally Field), która chwilę wcześniej porzuciła przed ołtarzem syna miejscowego szeryfa, niezdarnego Juniora (Mike Henry). Ojciec pana młodego, Buford T. Justice (Jackie Gleason), postanawia zrobić wszystko, by schwytać pirata drogowego i jego towarzyszkę.</desc>
-    <credits>
-      <director>Hal Needham</director>
-      <actor>'Bandit'/Bo Darville - Burt Reynolds</actor>
-      <actor>Carrie/'Frog' - Sally Field</actor>
-      <actor>Cledus Snow/'Snowman' - Jerry Reed</actor>
-      <actor>Sheriff Buford T. Justice - Jackie Gleason</actor>
-      <actor>Junior Justice - Mike Henry</actor>
-      <actor>Little Enos Burdette - Paul Williams</actor>
-      <actor>Big Enos Burdette - Pat McCormick</actor>
-      <actor>Sheriff George Branford - George Reynolds</actor>
-      <actor>Mr. B, Tanker Truck Driver - Macon McCalman</actor>
-      <actor>Waynette Snow - Linda McClure</actor>
-    </credits>
-    <date>1977</date>
-    <category lang="pl">komedia sensacyjna</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3659873.jpg" />
+    <date>1978</date>
+    <category lang="pl">film sensacyjny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa617029.jpg" />
     <country lang="pl">"USA"</country>
     <rating>
       <value>16</value>
     </rating>
     <star-rating>
-      <value>6/10</value>
+      <value>7/10</value>
     </star-rating>
   </programme>
-  <programme start="20261212224000 +0100" stop="20261213003500 +0100" channel="Show TV">
-    <title lang="pl">Francuski łącznik</title>
-    <desc lang="pl">Dwóch policjantów stara się przechwycić namierzony wcześniej gigantyczny transport heroiny, który ma przypłynąć z Francji do USA. Jimmy Doyle zwany Popeyem (Gene Hackman), mimo że jest alkoholikiem, człowiekiem impulsywnym i agresywnym, jest jednocześnie świetnym detektywem i cenionym policjantem. Jego partnerem jest Buddy Russo (Roy Scheider). Toczą oni walkę z Alainem Charnierem, pozornie dżentelmenem i przykładnym obywatelem, w rzeczywistości kryminalistą i największym dilerem heroiny w USA. Film opisuje prawdziwą akcję dwóch nowojorskich policjantów, którzy nie tylko byli konsultantami filmu, ale zagrali również w nim epizodyczne role. Otrzymał Oscary w kategoriach: najlepszy aktor pierwszoplanowy, najlepsza reżyseria, najlepszy film roku, zdjęcia, montaż i scenariusz.</desc>
+  <programme start="20261212224000 +0100" stop="20261213005500 +0100" channel="Show TV">
+    <title lang="pl">Ostatni seans filmowy</title>
+    <desc lang="pl">Akcja filmu rozgrywa się w 1951 roku w teksańskim miasteczku, na krótko przed wybuchem wojny koreańskiej. Dwóch młokosów - Sonny (Timothy Bottoms) i Duane (Jeff Bridges) - kończy swój ostatni rok nauki w szkole średniej, co oznacza dla nich również pożegnanie z beztroską młodością, iluzjami i kinem. Swój wolny czas spędzają w salonie gier bilardowych starego Sama (Ben Johnson), rozmawiając o dziewczętach i snując plany na przyszłość. W czasie pożegnalnego wieczoru, poprzedzającego wyjazd Duane'a do Korei, dwaj przyjaciele udają się na ostatni seans w ich miasteczkowym kinie - "Rzekę Czerwoną" Howarda Hawksa... Peter Bogdanovich kręci swój drugi film fabularny na czarno-białej taśmie, aby w ten sposób podkreślić wszechobecną w nim atmosferę smutku. Zafascynowanie dawnym kinem i melancholia przemijającego czasu dominują w filmie niepodzielnie, przewijają się także w tematach, nastrojach i stylu następnych jego utworów. Obraz wysoko oceniony przez krytykę zdobywa dwie statuetki Oscara. Dwadzieścia lat później, w filmie "Texasville", Bogdanovich przedstawia dalszy ciąg tej historii. Film otrzymał 8 nominacji do Oscara i zdobył dwie statuetki.</desc>
     <credits>
-      <director>William Friedkin</director>
-      <actor>Det. Jimmy 'Popeye' Doyle - Gene Hackman</actor>
-      <actor>Det. Buddy 'Cloudy' Russo - Roy Scheider</actor>
-      <actor>Alain Charnier - Fernando Rey</actor>
-      <actor>Pierre Nicoli, Hit Man - Marcel Bozzuffi</actor>
-      <actor>Salvatore 'Sal' Boca - Tony Lo Bianco</actor>
-      <actor>Henri Devereaux - Frédéric de Pasquale</actor>
-      <actor>Bill Mulderig - Bill Hickman</actor>
-      <actor>Mrs. Marie Charnier - Ann Rebbot</actor>
-      <actor>Joel Weinstock - Harold Gary</actor>
-      <actor>Angie Boca - Arlene Farber</actor>
+      <director>Peter Bogdanovich</director>
+      <actor>Sonny Crawford - Timothy Bottoms</actor>
+      <actor>Duane Jackson - Jeff Bridges</actor>
+      <actor>Jacy Farrow - Cybill Shepherd</actor>
+      <actor>Sam the Lion - Ben Johnson</actor>
+      <actor>Lois Farrow - Ellen Burstyn</actor>
+      <actor>Ruth Popper - Cloris Leachman</actor>
+      <actor>Genevieve - Eileen Brennan</actor>
+      <actor>Abilene - Clu Gulager</actor>
+      <actor>Billy - Sam Bottoms</actor>
+      <actor>Charlene Duggs  - Sharon Ullrick</actor>
     </credits>
     <date>1971</date>
-    <category lang="pl">film sensacyjny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa18675.jpg" />
+    <category lang="pl">film obyczajowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4734270.jpg" />
     <country lang="pl">"USA"</country>
     <rating>
       <value>16</value>
@@ -1073723,7 +1074239,20 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261208070500 +0000" stop="20261208073500 +0000" channel="Red Carpet">
+  <programme start="20261208070500 +0000" stop="20261208071000 +0000" channel="Red Carpet">
+    <title lang="pl">Gwiazdy o Gwiazdach</title>
+    <sub-title lang="pl">Cleo</sub-title>
+    <desc lang="pl">Astrolog Samanta próbuje wykryć kosmiczne wpływy, które ujawniają się w świecie gwiazd filmu, telewizji oraz popkultury. Poznaje ich tajemnice, zarówno te związane z życiem prywatnym, jak i zawodowym.</desc>
+    <date>2021</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4419712.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E4</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261208071000 +0000" stop="20261208074000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1073735,7 +1074264,7 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261208073500 +0000" stop="20261208080500 +0000" channel="Red Carpet">
+  <programme start="20261208074000 +0000" stop="20261208081000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1073747,7 +1074276,7 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261208080500 +0000" stop="20261208084000 +0000" channel="Red Carpet">
+  <programme start="20261208081000 +0000" stop="20261208084500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1073759,7 +1074288,7 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261208084000 +0000" stop="20261208095000 +0000" channel="Red Carpet">
+  <programme start="20261208084500 +0000" stop="20261208095000 +0000" channel="Red Carpet">
     <title lang="pl">Karetka 2</title>
     <desc lang="pl">Czescy ratownicy pomagają pacjentom, nierzadko narażając swoje zdrowie i życie. Ponieważ jednak zmieniła się otaczająca ich rzeczywistość, każdy członek ekipy stawia czoło nieco innym problemom.</desc>
     <date>2013</date>
@@ -1073809,7 +1074338,7 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261208120500 +0000" stop="20261208124000 +0000" channel="Red Carpet">
+  <programme start="20261208120500 +0000" stop="20261208123500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1073821,7 +1074350,7 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261208124000 +0000" stop="20261208131500 +0000" channel="Red Carpet">
+  <programme start="20261208123500 +0000" stop="20261208131000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1073833,7 +1074362,20 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261208131500 +0000" stop="20261208133000 +0000" channel="Red Carpet">
+  <programme start="20261208131000 +0000" stop="20261208132500 +0000" channel="Red Carpet">
+    <title lang="pl">Top 13 - ranking gwiazd</title>
+    <sub-title lang="pl">Najlepsze wystąpienia gwiazd podczas Super Bowl</sub-title>
+    <desc lang="pl">W programie znajdzie się trochę ciekawej wiedzy. Jego idea to: sprawdzanie, prześwietlanie i wybieranie - najlepszych, najgorszych, najbogatszych, najbiedniejszych oraz fascynujących znanych osób.</desc>
+    <date>2021</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4376659.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E55</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261208132500 +0000" stop="20261208134000 +0000" channel="Red Carpet">
     <title lang="pl">Muzyczny express gold</title>
     <sub-title lang="pl">U2</sub-title>
     <desc lang="pl">W programie pojawią się największe gwiazdy muzyki i klasyczne przeboje. Poświęcony jest również fenomenom w światowej muzyce rozrywkowej.</desc>
@@ -1073846,7 +1074388,7 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261208133000 +0000" stop="20261208134500 +0000" channel="Red Carpet">
+  <programme start="20261208134000 +0000" stop="20261208135500 +0000" channel="Red Carpet">
     <title lang="pl">Dziesięć najlepszych</title>
     <sub-title lang="pl">Najbardziej smakowite desery filmowe</sub-title>
     <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
@@ -1073859,7 +1074401,7 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261208134500 +0000" stop="20261208141500 +0000" channel="Red Carpet">
+  <programme start="20261208135500 +0000" stop="20261208142000 +0000" channel="Red Carpet">
     <title lang="pl">Moda na sukces 34</title>
     <desc lang="pl">Widzowie poznają losy kolejnych pokoleń rodziny Forresterów, prowadzącej przedsiębiorstwo związane z branżą modową. W ich życiu nie brakuje romansów, intryg ani walk o władzę.</desc>
     <credits>
@@ -1073877,7 +1074419,7 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261208141500 +0000" stop="20261208144500 +0000" channel="Red Carpet">
+  <programme start="20261208142000 +0000" stop="20261208145000 +0000" channel="Red Carpet">
     <title lang="pl">Moda na sukces 34</title>
     <desc lang="pl">Widzowie poznają losy kolejnych pokoleń rodziny Forresterów, prowadzącej przedsiębiorstwo związane z branżą modową. W ich życiu nie brakuje romansów, intryg ani walk o władzę.</desc>
     <credits>
@@ -1073895,7 +1074437,7 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261208144500 +0000" stop="20261208151500 +0000" channel="Red Carpet">
+  <programme start="20261208145000 +0000" stop="20261208152000 +0000" channel="Red Carpet">
     <title lang="pl">Moda na sukces 34</title>
     <desc lang="pl">Widzowie poznają losy kolejnych pokoleń rodziny Forresterów, prowadzącej przedsiębiorstwo związane z branżą modową. W ich życiu nie brakuje romansów, intryg ani walk o władzę.</desc>
     <credits>
@@ -1073913,7 +1074455,7 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261208151500 +0000" stop="20261208154500 +0000" channel="Red Carpet">
+  <programme start="20261208152000 +0000" stop="20261208155000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1073925,7 +1074467,7 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261208154500 +0000" stop="20261208161500 +0000" channel="Red Carpet">
+  <programme start="20261208155000 +0000" stop="20261208162000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1073937,7 +1074479,7 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261208161500 +0000" stop="20261208170000 +0000" channel="Red Carpet">
+  <programme start="20261208162000 +0000" stop="20261208165500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1073949,10 +1074491,22 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261208170000 +0000" stop="20261208181000 +0000" channel="Red Carpet">
+  <programme start="20261208165500 +0000" stop="20261208170500 +0000" channel="Red Carpet">
+    <title lang="pl">Niebezpieczne związki</title>
+    <desc lang="pl">Widzowie poznają bliżej historie najbardziej znanych par w dziejach show-biznesu. Dowiedzą się wszystkiego o najgłośniejszych ślubach, rozstaniach, romansach, skandalach, a wreszcie dramatach gwiazd.</desc>
+    <date>2018</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4286100.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E50</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261208170500 +0000" stop="20261208181500 +0000" channel="Red Carpet">
     <title lang="pl">Szpital na peryferiach po 20 latach</title>
-    <sub-title lang="pl">Na starcie</sub-title>
-    <desc lang="pl">Prywatyzacja szpitala nabiera tempa. Dyrektorem placówki zostaje Cvach, ordynator Błażej zasiada zaś w zarządzie. Doktor Elżbieta Czeńkova odchodzi ze szpitala i podejmuje pracę opiekunki do dzieci. Vaclav Pieńkava jest załamany po ucieczce nieuczciwego wspólnika. Na dodatek jego pracownicy obwiniają go o to, że nagle zostali bez środków do życia. Eliszka poślubia doktora Hynka Klobouka. Obecni na uroczystości goście są przekonani, że ojcem panny młodej jest profesor Gregory Rzehorz. Matka dziewczyny jest z tego powodu bardzo niezadowolona.</desc>
+    <sub-title lang="pl">Obietnica</sub-title>
+    <desc lang="pl">Dalsze losy lekarzy z czeskiego szpitala. W ich życiu zaszło wiele zmian: przybyło im lat, a sytuacja w kraju jest zupełnie inna.</desc>
     <credits>
       <director>Hynek Bočan</director>
       <actor>dr. Arnoszt Błażej - Josef Abrhám</actor>
@@ -1073965,12 +1074519,12 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
     <category lang="pl">serial obyczajowy, serial</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5960806.jpg" />
     <country lang="pl">"Czechy"</country>
-    <episode-num system="onscreen">E9</episode-num>
+    <episode-num system="onscreen">E13</episode-num>
     <rating>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261208181000 +0000" stop="20261208190500 +0000" channel="Red Carpet">
+  <programme start="20261208181500 +0000" stop="20261208191000 +0000" channel="Red Carpet">
     <title lang="pl">Pierwsza dama</title>
     <desc lang="pl">Paloma ma dość biedy i monotonii życia na prowincji. Marzy o tym, by zostać pierwszą damą Kolumbii. Przykre doświadczenie przelewa czarę goryczy. Dziewczyna opuszcza rodzinne strony i rusza do Bogoty.</desc>
     <credits>
@@ -1073996,9 +1074550,10 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261208190500 +0000" stop="20261208200500 +0000" channel="Red Carpet">
+  <programme start="20261208191000 +0000" stop="20261208200500 +0000" channel="Red Carpet">
     <title lang="pl">Burza</title>
-    <desc lang="pl">Zawiła historia wiodącej dostatnie życie bizneswoman Mariny (Ximena Navarrete), która na skutek tajemniczego splotu okoliczności trafia do małego nadmorskiego miasteczka, gdzie zostaje menadżerką przetwórni. Tu los stawia na jej drodze Damiana Fabre (William Levy), młodego kapitana rybackiego kutra "Burza". W miasteczku znajdą się jednak osoby, które zrobią wszystko, by ich rozdzielić. Marina będzie musiała zmierzyć się również z prawdą o swojej przeszłości. Nie wie, że tajemnicza Mercedes (Daniela Romo), która zaproponowała jej pracę, jest jej matką. Przed laty kobieta oddała ją do adopcji, by ustrzec córkę przed bezwzględnym gangsterem, który uprowadził i skazał na okrutny los jej siostrę bliźniaczkę - Magdalenę. Z czasem na jaw wychodzą mroczne sekrety nadmorskiego miasteczka, skrywane namiętności i zbrodnie.</desc>
+    <desc lang="pl">Zawiła historia wiodącej dostatnie życie bizneswoman Mariny (Ximena Navarrete), która na skutek tajemniczego splotu okoliczności trafia do małego nadmorskiego miasteczka, gdzie zostaje menadżerką przetwórni. Tu los stawia na jej drodze Damiana Fabre (William Levy), młodego kapitana rybackiego kutra "Burza". W miasteczku znajdą się jednak osoby, które zrobią wszystko, by ich rozdzielić. Marina będzie musiała zmierzyć się również z prawdą o swojej przeszłości. Nie wie, że tajemnicza Mercedes (Daniela Romo), która zaproponowała jej pracę, jest jej matką. Przed laty kobieta oddała ją do adopcji, by ustrzec córkę przed bezwzględnym gangsterem, który uprowadził i skazał na okrutny los jej siostrę bliźniaczkę - Magdalenę. Z czasem na jaw wychodzą mroczne sekrety nadmorskiego miasteczka, skrywane namiętności i zbrodnie
+Damián znajduje na pokładzie statku materiał wybuchowy. Udaje mu się w porę przeciąć kable i uniknąć eksplozji. Gdy zauważa go jeden z ludzi Hernána, strzela do niego harpunem. Mayuya znajduje w łazience nieprzytomną Esthercitę. Dziewczyna ma zakrwawione nadgarstki. Zakochana w Damianie rywalka zostawia ją, nie udzielając jej pomocy. Nieprzytomną córkę znajduje Delfina. Mayuya symuluje atak histerii. Mercedes prosi Sorayę, by pokazała jej miejsce, w którym przetrzymywano porwane dziewczyny. Marina zajmuje się rannym Damianem. Kapitan odzyskuje przytomność. Jest jej wdzięczny za pomoc.</desc>
     <credits>
       <director>Monica Miguel</director>
       <director>Eric Morales</director>
@@ -1074017,7 +1074572,7 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
     <category lang="pl">serial obyczajowy</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5637942.jpg" />
     <country lang="pl">"Meksyk"</country>
-    <episode-num system="onscreen">E2</episode-num>
+    <episode-num system="onscreen">E7</episode-num>
     <rating>
       <value>12</value>
     </rating>
@@ -1074047,7 +1074602,7 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261208212000 +0000" stop="20261208233000 +0000" channel="Red Carpet">
+  <programme start="20261208212000 +0000" stop="20261208232500 +0000" channel="Red Carpet">
     <title lang="pl">Matka i córka</title>
     <desc lang="pl">II wojna światowa. Młoda wdowa Cesira (Sophia Loren) ucieka wraz 13-letnią córką Rosettą (Eleonora Brown) z bombardowanego przez aliantów Rzymu. Mają zamiar dotrzeć do rodzinnej wioski kobiety, licząc, że tam znajdą bezpieczne schronienie. Matka robi wszystko, by chronić dziewczynkę przed zagrożeniami, które niesie ich samotna podróż. Mimo wielkiej ostrożności nie udaje im się uniknąć tragedii - obie zostają zgwałcone przez żołnierzy ukrywających się w jednym z kościołów. Na skutek dramatycznych wydarzeń energiczna i silna dotąd Cesira załamuje się. Kobietom w końcu udaje się dotrzeć do wioski. Na miejscu wdowa poznaje młodego intelektualistę Michele'a (Jean-Paul Belmondo), który się w niej zakochuje.</desc>
     <credits>
@@ -1074073,7 +1074628,7 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>7/10</value>
     </star-rating>
   </programme>
-  <programme start="20261208233000 +0000" stop="20261209012500 +0000" channel="Red Carpet">
+  <programme start="20261208232500 +0000" stop="20261209012000 +0000" channel="Red Carpet">
     <title lang="pl">Szalony pies Morgan</title>
     <desc lang="pl">Lata 50. XIX wieku. Daniel Morgan (Dennis Hopper) przybywa do Australii, gdzie panuje gorączka złota. Liczy, że i do niego szczęście uśmiechnie się. Aby jednak przetrwać w trudnych warunkach, musi zboczyć na przestępczą ścieżkę. Podczas jednego z napadów zostaje pojmany. Trafia przed sąd, który skazuje go na dwanaście lat ciężkich robót. Życie w niewoli nie jest dla niego łatwe, a on sam staje się ofiarą prześladowań. Po wyjściu na wolność Morgan szuka zemsty na więźniach, którzy zamienili jego życie w piekło.</desc>
     <credits>
@@ -1074091,7 +1074646,7 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
     </credits>
     <date>1976</date>
     <category lang="pl">western</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4777365.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028595.jpg" />
     <country lang="pl">"Australia"</country>
     <rating>
       <value>18</value>
@@ -1074100,7 +1074655,7 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261209012500 +0000" stop="20261209020000 +0000" channel="Red Carpet">
+  <programme start="20261209012000 +0000" stop="20261209015500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret A JAK! 2</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1074113,7 +1074668,7 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209020000 +0000" stop="20261209023500 +0000" channel="Red Carpet">
+  <programme start="20261209015500 +0000" stop="20261209022500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Antoni Gorgoń-Grucha 3</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1074126,7 +1074681,7 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209023500 +0000" stop="20261209031000 +0000" channel="Red Carpet">
+  <programme start="20261209022500 +0000" stop="20261209030500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1074138,7 +1074693,7 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209031000 +0000" stop="20261209034500 +0000" channel="Red Carpet">
+  <programme start="20261209030500 +0000" stop="20261209033500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret z Konopi 1</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1074151,7 +1074706,7 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209034500 +0000" stop="20261209042000 +0000" channel="Red Carpet">
+  <programme start="20261209033500 +0000" stop="20261209041000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1074163,7 +1074718,7 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209042000 +0000" stop="20261209045500 +0000" channel="Red Carpet">
+  <programme start="20261209041000 +0000" stop="20261209044500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1074175,7 +1074730,7 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209045500 +0000" stop="20261209053500 +0000" channel="Red Carpet">
+  <programme start="20261209044500 +0000" stop="20261209052000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1074183,6 +1074738,18 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
     <country lang="pl">"Polska"</country>
     <episode-num system="onscreen">S1E39</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261209052000 +0000" stop="20261209053500 +0000" channel="Red Carpet">
+    <title lang="pl">Królewski ślub. Exclusive</title>
+    <desc lang="pl">Połączenie relacji z ceremonii oraz informacji o tym, ile kosztuje przygotowanie tego wydarzenia i na co należy zwrócić uwagę podczas jego organizacji. Widzowie dowiedzą się o wpadkach gości.</desc>
+    <date>2021</date>
+    <category lang="pl">reportaż</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028576.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E2</episode-num>
     <rating>
       <value>12</value>
     </rating>
@@ -1075531,7 +1076098,7 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261211162000 +0000" stop="20261211170000 +0000" channel="Red Carpet">
+  <programme start="20261211162000 +0000" stop="20261211165500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1075543,7 +1076110,7 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261211170000 +0000" stop="20261211181000 +0000" channel="Red Carpet">
+  <programme start="20261211165500 +0000" stop="20261211181000 +0000" channel="Red Carpet">
     <title lang="pl">Szpital na peryferiach - nowa generacja</title>
     <sub-title lang="pl">Spotkanie</sub-title>
     <desc lang="pl">Dalsze losy personelu i pacjentów kliniki w Borze. O pracę stara się młody i ekscentryczny dr Pavelka. Szefostwo nie jest nim zachwycone...</desc>
@@ -1075648,34 +1076215,33 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>7/10</value>
     </star-rating>
   </programme>
-  <programme start="20261211230000 +0000" stop="20261212004000 +0000" channel="Red Carpet">
-    <title lang="pl">Dom śmierci</title>
-    <desc lang="pl">Talmudge ma romans z mężatką. Kiedy wraca do hotelu po jednej ze schadzek, trafia na niewłaściwą ulicę. Pewien starzec zaprasza go do budynku, żeby mógł ochronić się przed deszczem.</desc>
+  <programme start="20261211230000 +0000" stop="20261212004500 +0000" channel="Red Carpet">
+    <title lang="pl">Dom na skraju parku</title>
+    <desc lang="pl">Alex (David Hess), z zawodu mechanik samochodowy, ma skłonności psychopatyczne. Zdarza mu się napadać na kobiety i wykorzystywać je seksualnie. Jego warsztat odwiedza pewna para. Alex zostaje przez nich zaproszony na imprezę w domu położonym na odludziu i zgadza się przyjść. Idzie na przyjęcie w towarzystwie swojego niepełnosprawnego intelektualnie znajomego. Podczas imprezy obaj zostają skompromitowani przez jej uczestników. Alex wpada we wściekłość. Wraz z kolegą zniewala imprezowiczów i poddaje ich wymyślnym, upokarzającym torturom.</desc>
     <credits>
-      <director>Sharron Miller</director>
-      <actor>Talmudge - John Ericson</actor>
-      <actor>The Mortician - Ivor Francis</actor>
-      <actor>Miss Sibiler - Judith Novgrod</actor>
-      <actor>Growski - Burr DeBenning</actor>
-      <actor>Detective Malcolm Toliver - Charles Aidman</actor>
-      <actor>Inspector McDowal - Bernard Fox</actor>
-      <actor>Cantwell - Richard Gates</actor>
-      <actor>Mrs. Lumquist - Elizabeth MacRae</actor>
-      <actor>Julie - Kathie Gibboney</actor>
-      <actor>Marie - Leslie Paxton</actor>
+      <director>Ruggero Deodato</director>
+      <actor>Alex - David Hess</actor>
+      <actor>Lisa - Annie Belle</actor>
+      <actor>Tom - Christian Borromeo</actor>
+      <actor>Ricky - Giovanni Lombardo Radice</actor>
+      <actor>Glenda - Marie Claude Joseph</actor>
+      <actor>Howard - Gabriele Di Giulio</actor>
+      <actor>Gloria - Lorraine De Selle</actor>
+      <actor>Susan - Karoline Mardeck</actor>
+      <actor>Cindy - Brigitte Petronio</actor>
     </credits>
-    <date>1978</date>
-    <category lang="pl">komedia kryminalna</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028575.jpg" />
-    <country lang="pl">"USA"</country>
+    <date>1980</date>
+    <category lang="pl">horror</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028504.jpg" />
+    <country lang="pl">"Włochy"</country>
     <rating>
       <value>18</value>
     </rating>
     <star-rating>
-      <value>3/10</value>
+      <value>5/10</value>
     </star-rating>
   </programme>
-  <programme start="20261212004000 +0000" stop="20261212011500 +0000" channel="Red Carpet">
+  <programme start="20261212004500 +0000" stop="20261212011500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret A JAK! 1</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1075786,31 +1076352,7 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261212060000 +0000" stop="20261212063000 +0000" channel="Red Carpet">
-    <title lang="pl">Everest</title>
-    <desc lang="pl">Młoda kobieta desperacko pragnie zdobyć sympatię i uznanie swojego ojca. Wyrusza na pełną niebezpieczeństw wyprawę, której celem jest zdobycie najwyższego szczytu świata.</desc>
-    <credits>
-      <actor>Anjali - Shamata Anchan</actor>
-      <actor>Arjun Sabharwal - Sahil Salathia</actor>
-      <actor>Aakash Joshi - Rohan Gandotra</actor>
-      <actor>Major Sameer Khanna - Mohan Kapur</actor>
-      <actor>Colonel Arun Abhyankar - Milind Gunaji</actor>
-      <actor>Ramesh Rungta - Rajat Kapoor</actor>
-      <actor>Pashang - Buddya Sunari Magar</actor>
-      <actor>Sarita Rawat - Kishori Shahane</actor>
-      <actor>Brigadier Jagat Singh Rawat - Manish Chaudhari</actor>
-      <actor>Shikha Amma - Suhasini Mulay</actor>
-    </credits>
-    <date>2014</date>
-    <category lang="pl">serial katastroficzny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5808335.jpg" />
-    <country lang="pl">"Indie"</country>
-    <episode-num system="onscreen">S1E18</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261212063000 +0000" stop="20261212065500 +0000" channel="Red Carpet">
+  <programme start="20261212060000 +0000" stop="20261212063500 +0000" channel="Red Carpet">
     <title lang="pl">Everest</title>
     <desc lang="pl">Młoda kobieta desperacko pragnie zdobyć sympatię i uznanie swojego ojca. Wyrusza na pełną niebezpieczeństw wyprawę, której celem jest zdobycie najwyższego szczytu świata.</desc>
     <credits>
@@ -1075834,19 +1076376,7 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261212065500 +0000" stop="20261212070500 +0000" channel="Red Carpet">
-    <title lang="pl">Vidocówka</title>
-    <desc lang="pl">Pasjonujący program, ukazujący zapierające dech w piersiach widoki z perspektywy drona. Widzowie podziwiają piękno przyrody i malownicze krajobrazy.</desc>
-    <date>2024</date>
-    <category lang="pl">magazyn przyrodniczy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5950678.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">E15</episode-num>
-    <rating>
-      <value>7</value>
-    </rating>
-  </programme>
-  <programme start="20261212070500 +0000" stop="20261212073000 +0000" channel="Red Carpet">
+  <programme start="20261212063500 +0000" stop="20261212070000 +0000" channel="Red Carpet">
     <title lang="pl">Żyjąca planeta - Portret Ziemi</title>
     <desc lang="pl">Przyrodnik David Attenborough opowiada o mieszkańcach różnych ekosystemów. Pokazuje florę i faunę między innymi mroźnych zakątków globu, iglastych lasów północy, tropików, wysp i oceanów. Dokument jest kontynuacją pionierskiego serialu "Życie na Ziemi". Jego powstanie wiązało się z pokonaniem licznych wyzwań - takich jak kręcenie niedźwiedzi polarnych z niewielkich odległości czy czasochłonnych przygotowań do filmowania lotu gęsi rdzawoszyjej. Twórcy korzystali też z pomocy NASA i przełomowego wyposażenia nurków.</desc>
     <credits>
@@ -1075864,7 +1076394,7 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>9/10</value>
     </star-rating>
   </programme>
-  <programme start="20261212073000 +0000" stop="20261212075000 +0000" channel="Red Carpet">
+  <programme start="20261212070000 +0000" stop="20261212072000 +0000" channel="Red Carpet">
     <title lang="pl">Vidocówka</title>
     <desc lang="pl">Pasjonujący program, ukazujący zapierające dech w piersiach widoki z perspektywy drona. Widzowie podziwiają piękno przyrody i malownicze krajobrazy.</desc>
     <date>2024</date>
@@ -1075876,102 +1076406,84 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>7</value>
     </rating>
   </programme>
-  <programme start="20261212075000 +0000" stop="20261212081500 +0000" channel="Red Carpet">
+  <programme start="20261212072000 +0000" stop="20261212073500 +0000" channel="Red Carpet">
+    <title lang="pl">Dziesięć najlepszych</title>
+    <sub-title lang="pl">Najlepsze filmy o szkole</sub-title>
+    <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
+    <date>2018</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4104936.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E23</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261212073500 +0000" stop="20261212080000 +0000" channel="Red Carpet">
     <title lang="pl">Gwiazdy amerykańskiego kina</title>
-    <sub-title lang="pl">Scarlett Johansson</sub-title>
+    <sub-title lang="pl">Meryl Streep</sub-title>
     <date>2024</date>
     <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984440.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984477.jpg" />
     <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">S1E7</episode-num>
+    <episode-num system="onscreen">S1E3</episode-num>
     <rating>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261212081500 +0000" stop="20261212085500 +0000" channel="Red Carpet">
-    <title lang="pl">Arabela</title>
-    <sub-title lang="pl">Ucieczka Arabeli</sub-title>
-    <desc lang="pl">Córka władcy Krainy Baśni, księżniczka Arabela (Jana Nagyová), jest ścigana przez chytrego i zarozumiałego czarodzieja Rumburaka (Jirzí Lábus). Ucieka przed nim do rzeczywistego świata. Spotyka tu Petra Majera (Vladimír Dlouhý), obywatela Czechosłowacji. Z biegiem czasu zakochuje się w nim. Losy bohaterów tego serialu często zależą od użycia magicznych przedmiotów. Najważniejszym z nich jest pierścień życzeń. Akcja serialu dzieje się w świecie baśniowych postaci, a także w realiach socjalistycznej Czechosłowacji. Fantastycznym elementom towarzyszy humorystyczna krytyka obyczajów czechosłowackich w dobie przełomu lat 70. i 80. XX w.</desc>
-    <credits>
-      <director>Václav Vorlíček</director>
-      <actor>księżniczka Arabela - Jana Nagyová</actor>
-      <actor>Rumburak - Jiří Lábus</actor>
-      <actor>Petr Majer - Vladimír Dlouhý</actor>
-      <actor>Majerová - Stella Zázvorková</actor>
-      <actor>Karel Majer - Vladimír Menšík</actor>
-      <actor>księżniczka Xenia - Dagmar Patrasová</actor>
-      <actor>król Hiacynt - Vlastimil Brodský</actor>
-      <actor>królowa - Jana Brejchová</actor>
-      <actor>Vigo - Jiří Sovák</actor>
-      <actor>Honzík Majer - Ondřej Kepka</actor>
-    </credits>
-    <date>1979</date>
-    <category lang="pl">serial familijny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5949970.jpg" />
-    <country lang="pl">"Czechosłowacja"</country>
-    <episode-num system="onscreen">S1E5</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261212085500 +0000" stop="20261212093500 +0000" channel="Red Carpet">
-    <title lang="pl">Arabela</title>
-    <sub-title lang="pl">Zniknięcie Piotra</sub-title>
-    <desc lang="pl">Córka władcy Krainy Baśni, księżniczka Arabela (Jana Nagyová), jest ścigana przez chytrego i zarozumiałego czarodzieja Rumburaka (Jirzí Lábus). Ucieka przed nim do rzeczywistego świata. Spotyka tu Petra Majera (Vladimír Dlouhý), obywatela Czechosłowacji. Z biegiem czasu zakochuje się w nim. Losy bohaterów tego serialu często zależą od użycia magicznych przedmiotów. Najważniejszym z nich jest pierścień życzeń. Akcja serialu dzieje się w świecie baśniowych postaci, a także w realiach socjalistycznej Czechosłowacji. Fantastycznym elementom towarzyszy humorystyczna krytyka obyczajów czechosłowackich w dobie przełomu lat 70. i 80. XX w.</desc>
-    <credits>
-      <director>Václav Vorlíček</director>
-      <actor>księżniczka Arabela - Jana Nagyová</actor>
-      <actor>Rumburak - Jiří Lábus</actor>
-      <actor>Petr Majer - Vladimír Dlouhý</actor>
-      <actor>Majerová - Stella Zázvorková</actor>
-      <actor>Karel Majer - Vladimír Menšík</actor>
-      <actor>księżniczka Xenia - Dagmar Patrasová</actor>
-      <actor>król Hiacynt - Vlastimil Brodský</actor>
-      <actor>królowa - Jana Brejchová</actor>
-      <actor>Vigo - Jiří Sovák</actor>
-      <actor>Honzík Majer - Ondřej Kepka</actor>
-    </credits>
-    <date>1979</date>
-    <category lang="pl">serial familijny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5949970.jpg" />
-    <country lang="pl">"Czechosłowacja"</country>
-    <episode-num system="onscreen">S1E6</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261212093500 +0000" stop="20261212100000 +0000" channel="Red Carpet">
-    <title lang="pl">Vidocówka</title>
-    <desc lang="pl">Pasjonujący program, ukazujący zapierające dech w piersiach widoki z perspektywy drona. Widzowie podziwiają piękno przyrody i malownicze krajobrazy.</desc>
+  <programme start="20261212080000 +0000" stop="20261212084000 +0000" channel="Red Carpet">
+    <title lang="pl">Kabaret bez granic</title>
+    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
-    <category lang="pl">magazyn przyrodniczy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5950678.jpg" />
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
     <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">E25</episode-num>
+    <episode-num system="onscreen">S1E50</episode-num>
     <rating>
-      <value>7</value>
+      <value>12</value>
     </rating>
   </programme>
-  <programme start="20261212100000 +0000" stop="20261212115000 +0000" channel="Red Carpet">
-    <title lang="pl">Goliat i grzechy Babilonu</title>
-    <desc lang="pl">Po powrocie do swojej ojczyzny Goliat (Arnaldo Fabrizio) odkrywa, że została ona podbita przez Babilończyków. Dzielny wojownik podejmuje decyzję o zakończeniu rządów terroru. Wybucha rebelia.</desc>
+  <programme start="20261212084000 +0000" stop="20261212103500 +0000" channel="Red Carpet">
+    <title lang="pl">Herod Wielki</title>
+    <desc lang="pl">Władca Judei, Herod (Edmund Purdom), przebywa w niewoli u Rzymian. Jego oddany porucznik, Aaron (Alberto Lupo), jest przekonany, że monarcha nie żyje. W tej sytuacji musi spełnić obietnicę, którą kiedyś dał swemu panu, i zabić królową. Nie potrafi jednak zamordować kobiety, zamiast tego pomaga jej przejść bezpiecznie przez pustynię, a następnie pozwala odejść. Niebawem wróg zwraca Herodowi wolność. Po powrocie do pałacu dowiaduje się od syna, Antypasa (Corrado Pani), o zdradzie wiernego żołnierza.</desc>
     <credits>
-      <director>Michele Lupo</director>
-      <actor>Maciste - Mark Forest</actor>
-      <actor>Regia - José Greci</actor>
-      <actor>Xandros - Giuliano Gemma</actor>
-      <actor>Morakeb - Erno Crisa</actor>
-      <actor>Alceas - Mimmo Palmara</actor>
-      <actor>Evandro - Livio Lorenzon</actor>
-      <actor>Pergasos - Piero Lulli</actor>
-      <actor>King Rukus - Paul Muller</actor>
-      <actor>Sacrifical Victim - Eleonora Bianchi</actor>
-      <actor>Phoenician Merchant - Jacques Herlin</actor>
+      <director>Viktor Tourjansky</director>
+      <actor>Erode - Edmund Purdom</actor>
+      <actor>Mariam - Sylvia Lopez</actor>
+      <actor>Ottaviano - Massimo Girotti</actor>
+      <actor>Sarah - Sandra Milo</actor>
+      <actor>Alexandra - Elena Zareschi</actor>
+      <actor>Aronne - Alberto Lupo</actor>
+      <actor>Antipatro - Corrado Pani</actor>
+      <actor>Claudio - Renato Baldini</actor>
+      <actor>High Priest - Camillo Pilotto</actor>
+      <actor>Man who saw the Messiah's birth - Carlo D'Angelo</actor>
     </credits>
-    <date>1963</date>
-    <category lang="pl">dramat przygodowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028615.jpg" />
-    <country lang="pl">"Włochy"</country>
+    <date>1959</date>
+    <category lang="pl">dramat historyczny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984495.jpg" />
+    <country lang="pl">"Włochy","Francja"</country>
+    <rating>
+      <value>12</value>
+    </rating>
+    <star-rating>
+      <value>5/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261212103500 +0000" stop="20261212123000 +0000" channel="Red Carpet">
+    <title lang="pl">Jak wysłać tatę do poprawczaka</title>
+    <desc lang="pl">Anna przyjmuje zaproszenie swojego adoratora Lubosa i wraz ze swoim synem Vaskiem jedzie do domu ojca ukochanego. Ma nadzieję, że dzięki wyjazdowi sprawdzi, czy mężczyzna naprawdę darzy ją uczuciem.</desc>
+    <credits>
+      <director>Marie Poledňáková</director>
+      <actor>mama Anna - Jana Preissová</actor>
+      <actor>Vasek - Tomáš Holý</actor>
+      <actor>Lubos - František Němec</actor>
+      <actor>dziadek Josef - Josef Karlík</actor>
+    </credits>
+    <date>1978</date>
+    <category lang="pl">film familijny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028591.jpg" />
+    <country lang="pl">"Czechosłowacja"</country>
     <rating>
       <value>12</value>
     </rating>
@@ -1075979,21 +1076491,61 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261212115000 +0000" stop="20261212125500 +0000" channel="Red Carpet">
-    <title lang="pl">Sekret kodu Mojżesza</title>
-    <desc lang="pl">Twórcy zagłębiają tajemnice starożytnych zwojów Mojżesza. Analizują kodowane informacje ukryte w tekstach biblijnych. Spoglądają na cywilizacje Bliskiego Wschodu z nowej perspektywy.</desc>
+  <programme start="20261212123000 +0000" stop="20261212144000 +0000" channel="Red Carpet">
+    <title lang="pl">Pan Johnson</title>
+    <desc lang="pl">Lata 20. XX wieku. Niewielka osada Fada w Nigerii na granicy z Saharą. Młody i wykształcony Afrykańczyk (Maynard Eziashi) każe mówić do siebie Mr Johnson. Jego pracodawcą jest brytyjski administrator Harry Rudbeck (Pierce Brosnan), do którego Johnson bardzo chciałby się upodobnić. Ubiera się i zachowuje jak Europejczyk. Podkreśla swoje chrześcijaństwo i oddaje cześć monarchii. Chcąc zaskarbić sobie zaufanie i sympatię pracodawcy, pokazuje Rudbeckowi, w jaki sposób fałszować księgi, żeby zyskać pieniądze. Gdy oszustwo Johnsona wychodzi na jaw, brytyjski szef pozostaje bezkarny. Afrykańczyk traci pracę i przywileje.</desc>
     <credits>
-      <director>James Twyman</director>
+      <director>Bruce Beresford</director>
+      <actor>Mister Johnson - Maynard Eziashi</actor>
+      <actor>Harry Rudbeck - Pierce Brosnan</actor>
+      <actor>Sargy Gollup - Edward Woodward</actor>
+      <actor>Celia Rudbeck - Beatie Edney</actor>
+      <actor>Bamu - Bella Enahoro</actor>
+      <actor>Bulteen - Denis Quilley</actor>
+      <actor>Tring - Nick Reding</actor>
+      <actor>Waziri - Femi Fatoba</actor>
+      <actor>Benjamin - Kwabena Manso</actor>
+      <actor>Brimah - Chief Hubert Ogunde</actor>
     </credits>
-    <date>2009</date>
-    <category lang="pl">film dokumentalny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4419736.jpg" />
+    <date>1990</date>
+    <category lang="pl">dramat obyczajowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa60757.jpg" />
     <country lang="pl">"USA"</country>
     <rating>
       <value>12</value>
     </rating>
+    <star-rating>
+      <value>6/10</value>
+    </star-rating>
   </programme>
-  <programme start="20261212125500 +0000" stop="20261212144000 +0000" channel="Red Carpet">
+  <programme start="20261212144000 +0000" stop="20261212183500 +0000" channel="Red Carpet">
+    <title lang="pl">Spartakus</title>
+    <desc lang="pl">Ostatnie stulecie przed naszą erą. Rzymski kupiec Batiatus (Peter Ustinov) wybiera się do Libii po niewolników. Tymczasem pochodzący z Tracji Spartakus (Kirk Douglas) zostaje przeznaczony do szkoły gladiatorów w Kapui. Tam marzący o wolności mężczyzna spotyka niewolnicę Warinię (Jean Simmons). Oboje zakochują się w sobie. Gdy trening gladiatorów dobiega końca, do szkoły przybywa z wizytą rzymski wódz Krassus (Laurence Olivier) ze swoim protegowanym, Glabrusem (John Dall). Gość organizuje przyjęcie, podczas którego ma się odbyć walka gladiatorów z udziałem Spartakusa. Zostaje pokonany, lecz jego przeciwnik wpada w szał i atakuje zabranych, aż w końcu Krassus go zabija. Niebawem w szkole wybucha bunt, na którego czele staje Spartakus. Gladiatorzy pokonują straże i uciekają. Ich bunt przeradza się w powstanie niewolników. Spartakusowi towarzyszy Warinia oraz były sługa Krassusa, Antoniusz (Tony Curtis). Scenariusz tego widowiskowego dzieła powstał na podstawie powieści Howarda Fasta. Film zdobył 4 Oscary - za zdjęcia, scenografię, kostiumy i kreację Petera Ustinova. Był również nominowany do statuetki za muzykę i montaż.</desc>
+    <credits>
+      <director>Stanley Kubrick</director>
+      <actor>Spartakus - Kirk Douglas</actor>
+      <actor>Marcus Licinius Crassus - Laurence Olivier</actor>
+      <actor>Warinia - Jean Simmons</actor>
+      <actor>Sempronius Gracchus - Charles Laughton</actor>
+      <actor>Lentulus Batiatus - Peter Ustinov</actor>
+      <actor>Antoninusz - Tony Curtis</actor>
+      <actor>Juliusz Cezar - John Gavin</actor>
+      <actor>Helena Glabrus - Nina Foch</actor>
+      <actor>Crixus - John Ireland</actor>
+      <actor>Tigranes Levantus - Herbert Lom</actor>
+    </credits>
+    <date>1960</date>
+    <category lang="pl">dramat historyczny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3399461.jpg" />
+    <country lang="pl">"USA"</country>
+    <rating>
+      <value>12</value>
+    </rating>
+    <star-rating>
+      <value>9/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261212183500 +0000" stop="20261212203000 +0000" channel="Red Carpet">
     <title lang="pl">Kasia Ballou</title>
     <desc lang="pl">Kasia Ballou (Jane Fonda) zatrudnia byłego rewolwerowca, Kida Shelleena (Lee Marvin), by ochraniał jej ojca. Mężczyzna okazuje się alkoholikiem, cieniem dawnego Kida. Nasłany morderca, Tim Strawn (Lee Marvin), zabija ojca dziewczyny. Wówczas Kid, chcąc pomścić jego śmierć, z powrotem zmienia się w rewolwerowca, jakim niegdyś był. Tymczasem Kasia organizuje bandę, by dopaść mocodawców mordercy. Należy do niej m.in. złodziej bydła Clay Boone (Michael Callan) oraz Jed (Dwayne Hickman). Lee Marvin za popisową podwójną rolę został uhonorowany Oscarem.</desc>
     <credits>
@@ -1076020,155 +1076572,52 @@ Esthercita przyznaje się Marinie, że nie została zgwałcona. Kobieta odwiedza
       <value>8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261212144000 +0000" stop="20261212152500 +0000" channel="Red Carpet">
-    <title lang="pl">Dzieci Diuny</title>
-    <desc lang="pl">Na planecie Diuna nadszedł czas zmian. Wskutek nawadniania i sadzenia roślinności zmniejsza się obszar pustynny. Giną czerwie i "przyprawa" - poszukiwany w całym galaktycznym imperium narkotyk. Arrakin, stolica Diuny, to dom imperatora - Paula Atrydy Muad'Diba (Alec Newman). Dzięki jego proroczym wizjom dokonano wielu podbojów na innych planetach. Teraz wyrusza on na pustynię, pozostawiając władzę w rękach opętanej siostry Alii (Daniela Amavia). Rządzi ona w imieniu dzieci Paula - bliźniąt, które kiedy dorosną, zmienią na zawsze oblicze Diuny i wszechświata. Pomoże im w tym zakon Bene Gesserit.</desc>
+  <programme start="20261212203000 +0000" stop="20261212224000 +0000" channel="Red Carpet">
+    <title lang="pl">Konwój</title>
+    <desc lang="pl">Na drodze w Arizonie policjant zatrzymuje jadącą z nadmierną prędkością ciężarówkę Martina Penwalda, zwanego Gumową Kaczką. Kierowca odmawia zapłacenia mandatu. To nie pierwszy jego konflikt z funkcjonariuszami, którzy jego zdaniem tylko czyhają na łapówki. W pobliskim zajeździe dochodzi do bójki z ludźmi szeryfa Wallace'a. O zajściu dowiadują się inni kierowcy i dołączają do Penwalda, formując konwój protestacyjny. Konflikt ze znienawidzoną drogówką i Gwardią Narodową przynosi im nieoczekiwaną sławę. Dodatkowo media nagłaśniają sprawę. W drodze Gumowa Kaczka poznaje piękną fotoreporterkę Melissę, która od dawna poluje na sensacyjny temat. Dziennikarka decyduje się podróżować ciężarówką Penwalda. Scenariusz został zainspirowany tekstem przeboju country C.W. McCalla "Convoy". Jedną z ról zagrał Kris Kristofferson, nagrodzony Złotym Globem za udział w "Narodzinach gwiazdy".</desc>
     <credits>
-      <director>Greg Yaitanes</director>
-      <actor>Muad'Dib - Alec Newman</actor>
-      <actor>Leto Atreides II - James McAvoy</actor>
-      <actor>Ghanima Atreides - Jessica Brooks</actor>
-      <actor>Irulan Corrino-Atreides - Julie Cox</actor>
-      <actor>Duncan Idaho - Edward Atterton</actor>
-      <actor>Baron Vladimir Harkonnen - Ian McNeice</actor>
-      <actor>Chani - Barbora Kodetová</actor>
-      <actor>Stilgar - Steven Berkoff</actor>
-      <actor>Guerney Halleck - P.H. Moriarty</actor>
-      <actor>Alia Atreides - Daniela Amavia</actor>
+      <director>Sam Peckinpah</director>
+      <actor>Martin 'Rubber Duck' Penwald - Kris Kristofferson</actor>
+      <actor>Melissa - Ali MacGraw</actor>
+      <actor>szeryf Lyle Wallace aka Cottonmouth - Ernest Borgnine</actor>
+      <actor>Pig Pen/Love Machine - Burt Young</actor>
+      <actor>Widow Woman - Madge Sinclair</actor>
+      <actor>Spider Mike - Franklyn Ajaye</actor>
+      <actor>Chuck Arnoldi - Brian Davies</actor>
+      <actor>Governer Jerry Haskins - Seymour Cassel</actor>
+      <actor>Violet - Cassie Yates</actor>
+      <actor>Federal Agent Hamilton - Walter Kelley</actor>
     </credits>
-    <date>2003</date>
-    <category lang="pl">film fantasy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4777402.jpg" />
-    <country lang="pl">"Niemcy","USA"</country>
-    <episode-num system="onscreen">E1</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-    <star-rating>
-      <value>5/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261212152500 +0000" stop="20261212160000 +0000" channel="Red Carpet">
-    <title lang="pl">Everest</title>
-    <desc lang="pl">Młoda kobieta desperacko pragnie zdobyć sympatię i uznanie swojego ojca. Wyrusza na pełną niebezpieczeństw wyprawę, której celem jest zdobycie najwyższego szczytu świata.</desc>
-    <credits>
-      <actor>Anjali - Shamata Anchan</actor>
-      <actor>Arjun Sabharwal - Sahil Salathia</actor>
-      <actor>Aakash Joshi - Rohan Gandotra</actor>
-      <actor>Major Sameer Khanna - Mohan Kapur</actor>
-      <actor>Colonel Arun Abhyankar - Milind Gunaji</actor>
-      <actor>Ramesh Rungta - Rajat Kapoor</actor>
-      <actor>Pashang - Buddya Sunari Magar</actor>
-      <actor>Sarita Rawat - Kishori Shahane</actor>
-      <actor>Brigadier Jagat Singh Rawat - Manish Chaudhari</actor>
-      <actor>Shikha Amma - Suhasini Mulay</actor>
-    </credits>
-    <date>2014</date>
-    <category lang="pl">serial katastroficzny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5808335.jpg" />
-    <country lang="pl">"Indie"</country>
-    <episode-num system="onscreen">S1E20</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261212160000 +0000" stop="20261212163000 +0000" channel="Red Carpet">
-    <title lang="pl">Everest</title>
-    <desc lang="pl">Młoda kobieta desperacko pragnie zdobyć sympatię i uznanie swojego ojca. Wyrusza na pełną niebezpieczeństw wyprawę, której celem jest zdobycie najwyższego szczytu świata.</desc>
-    <credits>
-      <actor>Anjali - Shamata Anchan</actor>
-      <actor>Arjun Sabharwal - Sahil Salathia</actor>
-      <actor>Aakash Joshi - Rohan Gandotra</actor>
-      <actor>Major Sameer Khanna - Mohan Kapur</actor>
-      <actor>Colonel Arun Abhyankar - Milind Gunaji</actor>
-      <actor>Ramesh Rungta - Rajat Kapoor</actor>
-      <actor>Pashang - Buddya Sunari Magar</actor>
-      <actor>Sarita Rawat - Kishori Shahane</actor>
-      <actor>Brigadier Jagat Singh Rawat - Manish Chaudhari</actor>
-      <actor>Shikha Amma - Suhasini Mulay</actor>
-    </credits>
-    <date>2014</date>
-    <category lang="pl">serial katastroficzny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5808335.jpg" />
-    <country lang="pl">"Indie"</country>
-    <episode-num system="onscreen">S1E21</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261212163000 +0000" stop="20261212204500 +0000" channel="Red Carpet">
-    <title lang="pl">Ben Hur</title>
-    <desc lang="pl">W 30 roku naszej ery przyjeżdża do Judei trybun Messala (Stephen Boyd) w celu objęcia dowództwa nad rzymskimi legionami. Nieoczekiwanie spotyka przyjaciela z lat dziecinnych - dumnego żydowskiego księcia Ben Hura (Charlton Heston). Przybysz bardzo życzliwie zostaje przyjęty przez jego rodzinę, a książę ofiarowuje mu wspaniałego wierzchowca. Nie chcąc pozostać dłużnym, Messala obiecuje pozyskać dla Ben Hura życzliwość cesarza Tyberiusza (George Relph), ale najpierw prosi go o pomoc w stłumieniu żydowskiej rebelii. Ten kategorycznie odmawia. Tymczasem w Jerozolimie wybuchają krwawe zamieszki. Znakomitą okazją do zemsty na dawnych przyjaciołach staje się wypadek, kiedy dachówka spadająca z dachu domu Ben Hura przypadkowo rani przejeżdżającego gubernatora Gratiusa. Gospodarze zostają oskarżeni o zamach na życie dostojnika. Chociaż Messala wie, że był to tylko przypadek, wysyła Ben Hura na galery, a jego matkę (Martha Scott) i siostrę (Cathy O'Donnel) osadza w więzieniu. Ben Hur przyrzeka zemstę... Ekranizacja historycznej powieści Lewisa Wallace'a, nagrodzona jedenastoma Oscarami.</desc>
-    <credits>
-      <director>William Wyler</director>
-      <actor>Judah Ben-Hur - Charlton Heston</actor>
-      <actor>Quintus Arrius - Jack Hawkins</actor>
-      <actor>Esther - Haya Harareet</actor>
-      <actor>Messala - Stephen Boyd</actor>
-      <actor>Sheik Ilderim - Hugh Griffith</actor>
-      <actor>Pontiusz Piłat - Frank Thring</actor>
-      <actor>Tirzah - Cathy O'Donnell</actor>
-      <actor>Simonides - Sam Jaffe</actor>
-      <actor>Miriam - Martha Scott</actor>
-      <actor>Balthasar - Finlay Currie</actor>
-    </credits>
-    <date>1959</date>
-    <category lang="pl">dramat historyczny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa17373.jpg" />
-    <country lang="pl">"USA"</country>
-    <rating>
-      <value>12</value>
-    </rating>
-    <star-rating>
-      <value>8/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261212204500 +0000" stop="20261212224000 +0000" channel="Red Carpet">
-    <title lang="pl">Mistrz kierownicy ucieka</title>
-    <desc lang="pl">Zawodowy kierowca, zwany Bandziorem (Burt Reynolds), przyjmuje propozycję ekscentrycznego teksańskiego milionera. Za godziwą opłatą zgadza się w rekordowo krótkim czasie 28 godzin przeszmuglować 400 kartonów piwa "Coors" z miasteczka Texarkana w stanie Teksas do Atlanty w Georgii, gdzie panuje prohibicja. Wielką ciężarówkę poprowadzi doświadczony kierowca, Cledus Snow (Jerry Reed). Jego pilotem jest właśnie Bandzior, który ma ostrzegać przyjaciela o wszystkich drogowych i policyjnych pułapkach na trasie i odwracać od niego uwagę stróżów prawa. Po drodze Bandzior zabiera autostopowiczkę Carrie (Sally Field), która chwilę wcześniej porzuciła przed ołtarzem syna miejscowego szeryfa, niezdarnego Juniora (Mike Henry). Ojciec pana młodego, Buford T. Justice (Jackie Gleason), postanawia zrobić wszystko, by schwytać pirata drogowego i jego towarzyszkę.</desc>
-    <credits>
-      <director>Hal Needham</director>
-      <actor>'Bandit'/Bo Darville - Burt Reynolds</actor>
-      <actor>Carrie/'Frog' - Sally Field</actor>
-      <actor>Cledus Snow/'Snowman' - Jerry Reed</actor>
-      <actor>Sheriff Buford T. Justice - Jackie Gleason</actor>
-      <actor>Junior Justice - Mike Henry</actor>
-      <actor>Little Enos Burdette - Paul Williams</actor>
-      <actor>Big Enos Burdette - Pat McCormick</actor>
-      <actor>Sheriff George Branford - George Reynolds</actor>
-      <actor>Mr. B, Tanker Truck Driver - Macon McCalman</actor>
-      <actor>Waynette Snow - Linda McClure</actor>
-    </credits>
-    <date>1977</date>
-    <category lang="pl">komedia sensacyjna</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3659873.jpg" />
+    <date>1978</date>
+    <category lang="pl">film sensacyjny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa617029.jpg" />
     <country lang="pl">"USA"</country>
     <rating>
       <value>16</value>
     </rating>
     <star-rating>
-      <value>6/10</value>
+      <value>7/10</value>
     </star-rating>
   </programme>
-  <programme start="20261212224000 +0000" stop="20261213003500 +0000" channel="Red Carpet">
-    <title lang="pl">Francuski łącznik</title>
-    <desc lang="pl">Dwóch policjantów stara się przechwycić namierzony wcześniej gigantyczny transport heroiny, który ma przypłynąć z Francji do USA. Jimmy Doyle zwany Popeyem (Gene Hackman), mimo że jest alkoholikiem, człowiekiem impulsywnym i agresywnym, jest jednocześnie świetnym detektywem i cenionym policjantem. Jego partnerem jest Buddy Russo (Roy Scheider). Toczą oni walkę z Alainem Charnierem, pozornie dżentelmenem i przykładnym obywatelem, w rzeczywistości kryminalistą i największym dilerem heroiny w USA. Film opisuje prawdziwą akcję dwóch nowojorskich policjantów, którzy nie tylko byli konsultantami filmu, ale zagrali również w nim epizodyczne role. Otrzymał Oscary w kategoriach: najlepszy aktor pierwszoplanowy, najlepsza reżyseria, najlepszy film roku, zdjęcia, montaż i scenariusz.</desc>
+  <programme start="20261212224000 +0000" stop="20261213005500 +0000" channel="Red Carpet">
+    <title lang="pl">Ostatni seans filmowy</title>
+    <desc lang="pl">Akcja filmu rozgrywa się w 1951 roku w teksańskim miasteczku, na krótko przed wybuchem wojny koreańskiej. Dwóch młokosów - Sonny (Timothy Bottoms) i Duane (Jeff Bridges) - kończy swój ostatni rok nauki w szkole średniej, co oznacza dla nich również pożegnanie z beztroską młodością, iluzjami i kinem. Swój wolny czas spędzają w salonie gier bilardowych starego Sama (Ben Johnson), rozmawiając o dziewczętach i snując plany na przyszłość. W czasie pożegnalnego wieczoru, poprzedzającego wyjazd Duane'a do Korei, dwaj przyjaciele udają się na ostatni seans w ich miasteczkowym kinie - "Rzekę Czerwoną" Howarda Hawksa... Peter Bogdanovich kręci swój drugi film fabularny na czarno-białej taśmie, aby w ten sposób podkreślić wszechobecną w nim atmosferę smutku. Zafascynowanie dawnym kinem i melancholia przemijającego czasu dominują w filmie niepodzielnie, przewijają się także w tematach, nastrojach i stylu następnych jego utworów. Obraz wysoko oceniony przez krytykę zdobywa dwie statuetki Oscara. Dwadzieścia lat później, w filmie "Texasville", Bogdanovich przedstawia dalszy ciąg tej historii. Film otrzymał 8 nominacji do Oscara i zdobył dwie statuetki.</desc>
     <credits>
-      <director>William Friedkin</director>
-      <actor>Det. Jimmy 'Popeye' Doyle - Gene Hackman</actor>
-      <actor>Det. Buddy 'Cloudy' Russo - Roy Scheider</actor>
-      <actor>Alain Charnier - Fernando Rey</actor>
-      <actor>Pierre Nicoli, Hit Man - Marcel Bozzuffi</actor>
-      <actor>Salvatore 'Sal' Boca - Tony Lo Bianco</actor>
-      <actor>Henri Devereaux - Frédéric de Pasquale</actor>
-      <actor>Bill Mulderig - Bill Hickman</actor>
-      <actor>Mrs. Marie Charnier - Ann Rebbot</actor>
-      <actor>Joel Weinstock - Harold Gary</actor>
-      <actor>Angie Boca - Arlene Farber</actor>
+      <director>Peter Bogdanovich</director>
+      <actor>Sonny Crawford - Timothy Bottoms</actor>
+      <actor>Duane Jackson - Jeff Bridges</actor>
+      <actor>Jacy Farrow - Cybill Shepherd</actor>
+      <actor>Sam the Lion - Ben Johnson</actor>
+      <actor>Lois Farrow - Ellen Burstyn</actor>
+      <actor>Ruth Popper - Cloris Leachman</actor>
+      <actor>Genevieve - Eileen Brennan</actor>
+      <actor>Abilene - Clu Gulager</actor>
+      <actor>Billy - Sam Bottoms</actor>
+      <actor>Charlene Duggs  - Sharon Ullrick</actor>
     </credits>
     <date>1971</date>
-    <category lang="pl">film sensacyjny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa18675.jpg" />
+    <category lang="pl">film obyczajowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4734270.jpg" />
     <country lang="pl">"USA"</country>
     <rating>
       <value>16</value>
