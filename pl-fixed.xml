@@ -1072652,9 +1072652,8 @@ Sezon: 2026.</desc>
     <desc lang="pl">Ola Budka.</desc>
     <category lang="pl">Radio</category>
   </programme>
-  <programme start="20261209110100 +0000" stop="20261209120000 +0000" channel="Radio 357">
-    <title lang="pl">Co Państwo na to?</title>
-    <desc lang="pl">Kuba Strzyczkowski.</desc>
+  <programme start="20261209110100 +0000" stop="20261209120100 +0000" channel="Radio 357">
+    <title lang="pl">LIVE - 12:00 - Co Państwo na to? - Kuba Strzyczkowski</title>
     <category lang="pl">Radio</category>
   </programme>
   <programme start="20261209120100 +0000" stop="20261209150000 +0000" channel="Radio 357">
@@ -1072925,9 +1072924,8 @@ Sezon: 2026.</desc>
     <desc lang="pl">Maria Zamachowska.</desc>
     <category lang="pl">Radio</category>
   </programme>
-  <programme start="20261209100100 +0000" stop="20261209130000 +0000" channel="Radio Nowy Swiat">
-    <title lang="pl">W środku dnia</title>
-    <desc lang="pl">Jan Niebudek... Dalej &gt;&gt; | Artur Jerzy Filip: 20. Biennale Architektury „Najdroższa działka świata” HISTORIA JEDNEJ POTRAWY - Kacper Siedlecki: Tunis cake MATERIAŁ POCHODZENIA ZWIERZĘCEGO - Wiktoria Wichrowska: nużeńce Piotr Rogucki: Płyta Rogucki &amp; Normalni Ludzie “TRANSMUTACJE.</desc>
+  <programme start="20261209100100 +0000" stop="20261209130100 +0000" channel="Radio Nowy Swiat">
+    <title lang="pl">LIVE - 11:00 - W środku dnia</title>
     <category lang="pl">Radio</category>
   </programme>
   <programme start="20261209130100 +0000" stop="20261209150000 +0000" channel="Radio Nowy Swiat">
@@ -1075501,94 +1075499,144 @@ Sezon: 2026.</desc>
     <date>2026</date>
     <episode-num system="onscreen">S2</episode-num>
   </programme>
-  <programme start="20261209113000 +0100" stop="20261209125000 +0100" channel="Super Express">
+  <programme start="20261209113000 +0100" stop="20261209125500 +0100" channel="Super Express">
+    <title lang="pl">EXPRESS BIEDRZYCKIEJ</title>
+    <desc lang="pl">Express Biedrzyckiej to serwis publicystyczno - informacyjny przedstawiający najważniejsze wydarzenia polityczne w kraju i za granicą.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S3</episode-num>
+  </programme>
+  <programme start="20261209125500 +0100" stop="20261209133500 +0100" channel="Super Express">
+    <title lang="pl">NAJSZTUB PYTA</title>
+    <desc lang="pl">Piotr Najsztub co tydzień zapraszać będzie swoich gości na pogłębioną rozmowę o polityce, wyzwaniach współczesności i czekającej nas przyszłości.</desc>
+    <date>2025</date>
+    <episode-num system="onscreen">E53</episode-num>
+  </programme>
+  <programme start="20261209133500 +0100" stop="20261209145500 +0100" channel="Super Express">
     <title lang="pl">Komentarze</title>
     <desc lang="pl">Karolina Pajączkowska zaprasza swoich gości do rozmowy na temat bieżących wydarzeń sceny politycznej.</desc>
     <date>2025</date>
     <episode-num system="onscreen">S1</episode-num>
   </programme>
-  <programme start="20261209125000 +0100" stop="20261209142000 +0100" channel="Super Express">
-    <title lang="pl">EXPRESS BIEDRZYCKIEJ</title>
-    <desc lang="pl">Express Biedrzyckiej to serwis publicystyczno - informacyjny przedstawiający najważniejsze wydarzenia polityczne w kraju i za granicą.</desc>
-    <date>2026</date>
-    <episode-num system="onscreen">S3</episode-num>
-  </programme>
-  <programme start="20261209142000 +0100" stop="20261209152500 +0100" channel="Super Express">
+  <programme start="20261209145500 +0100" stop="20261209160000 +0100" channel="Super Express">
     <title lang="pl">RISERCZ</title>
     <desc lang="pl">Znani publicyści - Joanna Miziołek i Łukasz Warzecha co tydzień podsumują najważniejsze i najgorętsze wydarzenia społeczno-polityczne. Bezkompromisowo, krytycznie i ironicznie będą też recenzować postaci życia publicznego, tworząc autorską Ligę Porażek.</desc>
     <date>2026</date>
     <episode-num system="onscreen">S2</episode-num>
   </programme>
-  <programme start="20261209152500 +0100" stop="20261209160500 +0100" channel="Super Express">
+  <programme start="20261209160000 +0100" stop="20261209171500 +0100" channel="Super Express">
+    <title lang="pl">SUPER RING</title>
+    <desc lang="pl">Artur Jarząbek zaprasza do studia ekspertów oraz gości, by wspólnie przeanalizować najnowsze informacje wpływające na codzienne życie widzów.</desc>
+    <date>2026</date>
+  </programme>
+  <programme start="20261209171500 +0100" stop="20261209175500 +0100" channel="Super Express">
     <title lang="pl">NAJSZTUB PYTA</title>
     <desc lang="pl">Piotr Najsztub co tydzień zapraszać będzie swoich gości na pogłębioną rozmowę o polityce, wyzwaniach współczesności i czekającej nas przyszłości.</desc>
     <date>2025</date>
     <episode-num system="onscreen">E53</episode-num>
   </programme>
-  <programme start="20261209160500 +0100" stop="20261209171500 +0100" channel="Super Express">
+  <programme start="20261209175500 +0100" stop="20261209185000 +0100" channel="Super Express">
     <title lang="pl">SUPER RING</title>
     <desc lang="pl">Artur Jarząbek zaprasza do studia ekspertów oraz gości, by wspólnie przeanalizować najnowsze informacje wpływające na codzienne życie widzów.</desc>
     <date>2026</date>
   </programme>
-  <programme start="20261209171500 +0100" stop="20261209173000 +0100" channel="Super Express">
-    <title lang="pl">KOMMENTERY</title>
-    <desc lang="pl">Doświadczony dziennikarz Adam Feder pyta przechodniów o aktualne tematy polityczne, społeczne i kulturowe.</desc>
-    <date>2026</date>
-  </programme>
-  <programme start="20261209173000 +0100" stop="20261209181000 +0100" channel="Super Express">
-    <title lang="pl">NAJSZTUB PYTA</title>
-    <desc lang="pl">Piotr Najsztub co tydzień zapraszać będzie swoich gości na pogłębioną rozmowę o polityce, wyzwaniach współczesności i czekającej nas przyszłości.</desc>
-    <date>2025</date>
-    <episode-num system="onscreen">E53</episode-num>
-  </programme>
-  <programme start="20261209181000 +0100" stop="20261209190500 +0100" channel="Super Express">
-    <title lang="pl">SUPER RING</title>
-    <desc lang="pl">Artur Jarząbek zaprasza do studia ekspertów oraz gości, by wspólnie przeanalizować najnowsze informacje wpływające na codzienne życie widzów.</desc>
-    <date>2026</date>
-  </programme>
-  <programme start="20261209190500 +0100" stop="20261209205000 +0100" channel="Super Express">
+  <programme start="20261209185000 +0100" stop="20261209203000 +0100" channel="Super Express">
     <title lang="pl">NOCNA ZMIANA</title>
     <desc lang="pl">Co tydzień autorzy komentują bieżące wydarzenia polityczne, analizują zachodzące zmiany i dzielą się opiniami na najważniejsze tematy.</desc>
     <date>2026</date>
   </programme>
-  <programme start="20261209205000 +0100" stop="20261209222000 +0100" channel="Super Express">
+  <programme start="20261209203000 +0100" stop="20261209215500 +0100" channel="Super Express">
     <title lang="pl">EXPRESS BIEDRZYCKIEJ</title>
     <desc lang="pl">Express Biedrzyckiej to serwis publicystyczno - informacyjny przedstawiający najważniejsze wydarzenia polityczne w kraju i za granicą.</desc>
     <date>2026</date>
     <episode-num system="onscreen">S3</episode-num>
   </programme>
-  <programme start="20261209222000 +0100" stop="20261209232000 +0100" channel="Super Express">
+  <programme start="20261209215500 +0100" stop="20261209230000 +0100" channel="Super Express">
     <title lang="pl">PORANNY RING</title>
     <date>2026</date>
     <episode-num system="onscreen">S2</episode-num>
   </programme>
-  <programme start="20261209232000 +0100" stop="20261210000000 +0100" channel="Super Express">
+  <programme start="20261209230000 +0100" stop="20261209234000 +0100" channel="Super Express">
     <title lang="pl">NAJSZTUB PYTA</title>
     <desc lang="pl">Piotr Najsztub co tydzień zapraszać będzie swoich gości na pogłębioną rozmowę o polityce, wyzwaniach współczesności i czekającej nas przyszłości.</desc>
     <date>2025</date>
     <episode-num system="onscreen">E53</episode-num>
   </programme>
-  <programme start="20261210000000 +0100" stop="20261210014500 +0100" channel="Super Express">
+  <programme start="20261209234000 +0100" stop="20261210012500 +0100" channel="Super Express">
     <title lang="pl">NOCNA ZMIANA</title>
     <desc lang="pl">Co tydzień autorzy komentują bieżące wydarzenia polityczne, analizują zachodzące zmiany i dzielą się opiniami na najważniejsze tematy.</desc>
     <date>2026</date>
   </programme>
-  <programme start="20261210014500 +0100" stop="20261210024000 +0100" channel="Super Express">
+  <programme start="20261210012500 +0100" stop="20261210022000 +0100" channel="Super Express">
     <title lang="pl">SUPER RING</title>
     <desc lang="pl">Artur Jarząbek zaprasza do studia ekspertów oraz gości, by wspólnie przeanalizować najnowsze informacje wpływające na codzienne życie widzów.</desc>
     <date>2026</date>
   </programme>
-  <programme start="20261210024000 +0100" stop="20261210041000 +0100" channel="Super Express">
+  <programme start="20261210022000 +0100" stop="20261210023000 +0100" channel="Super Express">
+    <title lang="pl">POKÓJ ZBRODNI</title>
+    <desc lang="pl">Bartosz Wojsa przedstawia wstrząsające sprawy kryminalne z Polski w programie Pokój zbrodni.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20261210023000 +0100" stop="20261210035000 +0100" channel="Super Express">
     <title lang="pl">EXPRESS BIEDRZYCKIEJ</title>
     <desc lang="pl">Express Biedrzyckiej to serwis publicystyczno - informacyjny przedstawiający najważniejsze wydarzenia polityczne w kraju i za granicą.</desc>
     <date>2026</date>
     <episode-num system="onscreen">S3</episode-num>
   </programme>
-  <programme start="20261210051000 +0100" stop="20261210055000 +0100" channel="Super Express">
+  <programme start="20261210040000 +0100" stop="20261210050500 +0100" channel="Super Express">
+    <title lang="pl">PORANNY RING</title>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20261210050500 +0100" stop="20261210055000 +0100" channel="Super Express">
     <title lang="pl">NAJSZTUB PYTA</title>
     <desc lang="pl">Piotr Najsztub co tydzień zapraszać będzie swoich gości na pogłębioną rozmowę o polityce, wyzwaniach współczesności i czekającej nas przyszłości.</desc>
     <date>2025</date>
     <episode-num system="onscreen">E53</episode-num>
+  </programme>
+  <programme start="20261210055000 +0100" stop="20261210064000 +0100" channel="Super Express">
+    <title lang="pl">SUPER RING</title>
+    <desc lang="pl">Artur Jarząbek zaprasza do studia ekspertów oraz gości, by wspólnie przeanalizować najnowsze informacje wpływające na codzienne życie widzów.</desc>
+    <date>2026</date>
+  </programme>
+  <programme start="20261210064000 +0100" stop="20261210074500 +0100" channel="Super Express">
+    <title lang="pl">RISERCZ</title>
+    <desc lang="pl">Wiktor Świetlik i Rafał Ziemkiewicz komentują najważniejsze wydarzenia polityczne na całym świecie.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S3</episode-num>
+  </programme>
+  <programme start="20261210074500 +0100" stop="20261210091000 +0100" channel="Super Express">
+    <title lang="pl">EXPRESS BIEDRZYCKIEJ</title>
+    <desc lang="pl">Express Biedrzyckiej to serwis publicystyczno - informacyjny przedstawiający najważniejsze wydarzenia polityczne w kraju i za granicą.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S3</episode-num>
+  </programme>
+  <programme start="20261210091000 +0100" stop="20261210100500 +0100" channel="Super Express">
+    <title lang="pl">SUPER RING</title>
+    <desc lang="pl">Artur Jarząbek zaprasza do studia ekspertów oraz gości, by wspólnie przeanalizować najnowsze informacje wpływające na codzienne życie widzów.</desc>
+    <date>2026</date>
+  </programme>
+  <programme start="20261210100500 +0100" stop="20261210103500 +0100" channel="Super Express">
+    <title lang="pl">ALFABET MILLERA NA ŻYWO</title>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20261210103500 +0100" stop="20261210114000 +0100" channel="Super Express">
+    <title lang="pl">PORANNY RING</title>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20261210114000 +0100" stop="20261210131000 +0100" channel="Super Express">
+    <title lang="pl">EXPRESS BIEDRZYCKIEJ</title>
+    <desc lang="pl">Express Biedrzyckiej to serwis publicystyczno - informacyjny przedstawiający najważniejsze wydarzenia polityczne w kraju i za granicą.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S3</episode-num>
+  </programme>
+  <programme start="20261210131000 +0100" stop="20261210141500 +0100" channel="Super Express">
+    <title lang="pl">RISERCZ</title>
+    <desc lang="pl">Znani publicyści - Joanna Miziołek i Łukasz Warzecha co tydzień podsumują najważniejsze i najgorętsze wydarzenia społeczno-polityczne. Bezkompromisowo, krytycznie i ironicznie będą też recenzować postaci życia publicznego, tworząc autorską Ligę Porażek.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
   </programme>
   <programme start="20261208000000 +0000" stop="20261208010000 +0000" channel="Pogoda24 TV">
     <title lang="pl">77 TV 4: Przypadki (nie)artystyczne</title>
@@ -1076232,6 +1076280,34 @@ Sezon: 2026.</desc>
     <title lang="pl">Autumn Throwback</title>
     <desc lang="pl">Get in the mood for the season of falling leaves.</desc>
   </programme>
+  <programme start="20261209140000 +0000" stop="20261209150000 +0000" channel="Vevo 80s">
+    <title lang="pl">Rock Gods</title>
+    <desc lang="pl">Punk, Power Pop, Prog and everything in between.</desc>
+  </programme>
+  <programme start="20261209150000 +0000" stop="20261209160000 +0000" channel="Vevo 80s">
+    <title lang="pl">Sounds of the Seventies</title>
+    <desc lang="pl">From funk to punk, the Me Decade had a song for everyone.</desc>
+  </programme>
+  <programme start="20261209160000 +0000" stop="20261209170000 +0000" channel="Vevo 80s">
+    <title lang="pl">Soul City</title>
+    <desc lang="pl">Artists that had everyone movin' and groovin' in the '70s &amp; '80s.</desc>
+  </programme>
+  <programme start="20261209170000 +0000" stop="20261209180000 +0000" channel="Vevo 80s">
+    <title lang="pl">Classic Divas</title>
+    <desc lang="pl">Channel your inner diva with those icons from the 70s &amp; 80s.</desc>
+  </programme>
+  <programme start="20261209180000 +0000" stop="20261209190000 +0000" channel="Vevo 80s">
+    <title lang="pl">Love it Live: '70s &amp; '80s</title>
+    <desc lang="pl">Watch legendary artists on stage during their hottest moment.</desc>
+  </programme>
+  <programme start="20261209190000 +0000" stop="20261209200000 +0000" channel="Vevo 80s">
+    <title lang="pl">Ultimate Hits</title>
+    <desc lang="pl">Unforgettable hits from the '70s &amp; '80s.</desc>
+  </programme>
+  <programme start="20261209200000 +0000" stop="20261209210000 +0000" channel="Vevo 80s">
+    <title lang="pl">British Legends</title>
+    <desc lang="pl">The most influential music icons of the '70s &amp; '80s.</desc>
+  </programme>
   <programme start="20261208050000 +0000" stop="20261208060000 +0000" channel="Vevo 90s">
     <title lang="pl">'90s Love Songs</title>
     <desc lang="pl">Romantic classics from the '90s.</desc>
@@ -1076315,6 +1076391,34 @@ Sezon: 2026.</desc>
   <programme start="20261209120000 +0000" stop="20261209130000 +0000" channel="Vevo 90s">
     <title lang="pl">Live from the '90s</title>
     <desc lang="pl">Performances from one-hit wonders to the biggest superstars of the decade.</desc>
+  </programme>
+  <programme start="20261209140000 +0000" stop="20261209150000 +0000" channel="Vevo 90s">
+    <title lang="pl">Boy vs Girl Bands</title>
+    <desc lang="pl">We're going toe-to-toe with the top boy &amp; girl bands of both decades.</desc>
+  </programme>
+  <programme start="20261209150000 +0000" stop="20261209160000 +0000" channel="Vevo 90s">
+    <title lang="pl">Feel Good Favourites</title>
+    <desc lang="pl">Let the good vibes flow with these feel good classics.</desc>
+  </programme>
+  <programme start="20261209160000 +0000" stop="20261209170000 +0000" channel="Vevo 90s">
+    <title lang="pl">R&amp;B Throwback</title>
+    <desc lang="pl">Your finest R&amp;B videos.</desc>
+  </programme>
+  <programme start="20261209170000 +0000" stop="20261209180000 +0000" channel="Vevo 90s">
+    <title lang="pl">'90s UK Number Ones</title>
+    <desc lang="pl">Every UK Number 1 from the '90s.</desc>
+  </programme>
+  <programme start="20261209180000 +0000" stop="20261209190000 +0000" channel="Vevo 90s">
+    <title lang="pl">'00s UK Number Ones</title>
+    <desc lang="pl">Every UK Number 1 from the '00s.</desc>
+  </programme>
+  <programme start="20261209190000 +0000" stop="20261209200000 +0000" channel="Vevo 90s">
+    <title lang="pl">Non-Stop Hits</title>
+    <desc lang="pl">Biggest hits from both decades.</desc>
+  </programme>
+  <programme start="20261209200000 +0000" stop="20261209210000 +0000" channel="Vevo 90s">
+    <title lang="pl">Y2K Party Essentials</title>
+    <desc lang="pl">Party to the biggest hits of the 2000s.</desc>
   </programme>
   <programme start="20261208050000 +0000" stop="20261208060000 +0000" channel="Vevo Country">
     <title lang="pl">Country Rewind</title>
@@ -1076428,6 +1076532,41 @@ Sezon: 2026.</desc>
       <value>TV-14</value>
     </rating>
   </programme>
+  <programme start="20261209140000 +0000" stop="20261209160000 +0000" channel="Vevo Country">
+    <title lang="pl">Top Country Hits</title>
+    <desc lang="pl">The hottest country videos.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261209160000 +0000" stop="20261209170000 +0000" channel="Vevo Country">
+    <title lang="pl">DSCVR Country</title>
+    <desc lang="pl">Videos from new artists that you need to know about now.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261209170000 +0000" stop="20261209180000 +0000" channel="Vevo Country">
+    <title lang="pl">Feel Good Tunes</title>
+    <desc lang="pl">Videos to boost your mood.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261209180000 +0000" stop="20261209190000 +0000" channel="Vevo Country">
+    <title lang="pl">Country Rising</title>
+    <desc lang="pl">Fresh country videos you need to know about.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261209190000 +0000" stop="20261209210000 +0000" channel="Vevo Country">
+    <title lang="pl">Top Country Hits</title>
+    <desc lang="pl">The hottest country videos.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
   <programme start="20261208050000 +0000" stop="20261208060000 +0000" channel="Vevo Hip-Hop">
     <title lang="pl">Fréquence R&amp;B</title>
     <desc lang="pl">Des plus grands classiques aux dernières nouveautés R&amp;B.</desc>
@@ -1076511,6 +1076650,34 @@ Sezon: 2026.</desc>
   <programme start="20261209120000 +0000" stop="20261209130000 +0000" channel="Vevo Hip-Hop">
     <title lang="pl">100% Rap Français</title>
     <desc lang="pl">Le meilleur du rap français.</desc>
+  </programme>
+  <programme start="20261209140000 +0000" stop="20261209150000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">DSCVR New Music</title>
+    <desc lang="pl">Découvrez tous les nouveaux talents de la scène Hip-Hop &amp; R&amp;B francophone.</desc>
+  </programme>
+  <programme start="20261209150000 +0000" stop="20261209160000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">CTRL sessions</title>
+    <desc lang="pl">Ctrl, c'est la série live de Vevo qui met en lumière les meilleurs talents issus de l'univers Rap, Trap, Drill, Jersey, Afrobeats, et bien d'autres encore.</desc>
+  </programme>
+  <programme start="20261209160000 +0000" stop="20261209170000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">100% Hits</title>
+    <desc lang="pl">Les hits incontournables des années 2000 et 2010.</desc>
+  </programme>
+  <programme start="20261209170000 +0000" stop="20261209180000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">Fresh Hits</title>
+    <desc lang="pl">Les sons les plus chauds du moment.</desc>
+  </programme>
+  <programme start="20261209180000 +0000" stop="20261209190000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">Essentiels Rap Français</title>
+    <desc lang="pl">Tous les essentiels du rap français.</desc>
+  </programme>
+  <programme start="20261209190000 +0000" stop="20261209200000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">100% Pop Urbaine</title>
+    <desc lang="pl">Le meilleur de la pop urbaine.</desc>
+  </programme>
+  <programme start="20261209200000 +0000" stop="20261209210000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">Afro Hits</title>
+    <desc lang="pl">De l'Afrobeat à l'Afropop, les clips les plus chauds du moment.</desc>
   </programme>
   <programme start="20261208050000 +0000" stop="20261208060000 +0000" channel="Vevo Pop">
     <title lang="pl">Rhythmic Pop</title>
@@ -1076627,6 +1076794,41 @@ Sezon: 2026.</desc>
   <programme start="20261209110000 +0000" stop="20261209130000 +0000" channel="Vevo Pop">
     <title lang="pl">Coffee &amp; Chill</title>
     <desc lang="pl">The perfect soundtrack to start the day.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261209140000 +0000" stop="20261209160000 +0000" channel="Vevo Pop">
+    <title lang="pl">Today's Hits</title>
+    <desc lang="pl">All the biggest hits.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261209160000 +0000" stop="20261209170000 +0000" channel="Vevo Pop">
+    <title lang="pl">DSCVR Artists To Watch 2027</title>
+    <desc lang="pl">Presenting Vevo's DSCVR Artists To Watch for 2027.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261209170000 +0000" stop="20261209180000 +0000" channel="Vevo Pop">
+    <title lang="pl">Viral Hits</title>
+    <desc lang="pl">Videos making noise on social media.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261209180000 +0000" stop="20261209190000 +0000" channel="Vevo Pop">
+    <title lang="pl">Hot New Hits</title>
+    <desc lang="pl">The latest and greatest.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261209190000 +0000" stop="20261209210000 +0000" channel="Vevo Pop">
+    <title lang="pl">Today's Hits</title>
+    <desc lang="pl">All the biggest hits.</desc>
     <rating>
       <value>TV-14</value>
     </rating>
@@ -1079391,7 +1079593,7 @@ Damián znajduje na pokładzie statku materiał wybuchowy. Udaje mu się w porę
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209084000 +0100" stop="20261209095000 +0100" channel="Show TV">
+  <programme start="20261209084000 +0100" stop="20261209094500 +0100" channel="Show TV">
     <title lang="pl">Karetka 2</title>
     <desc lang="pl">Czescy ratownicy pomagają pacjentom, nierzadko narażając swoje zdrowie i życie. Ponieważ jednak zmieniła się otaczająca ich rzeczywistość, każdy członek ekipy stawia czoło nieco innym problemom.</desc>
     <date>2013</date>
@@ -1079403,7 +1079605,7 @@ Damián znajduje na pokładzie statku materiał wybuchowy. Udaje mu się w porę
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209095000 +0100" stop="20261209110000 +0100" channel="Show TV">
+  <programme start="20261209094500 +0100" stop="20261209105500 +0100" channel="Show TV">
     <title lang="pl">Karetka 2</title>
     <desc lang="pl">Czescy ratownicy pomagają pacjentom, nierzadko narażając swoje zdrowie i życie. Ponieważ jednak zmieniła się otaczająca ich rzeczywistość, każdy członek ekipy stawia czoło nieco innym problemom.</desc>
     <date>2013</date>
@@ -1079415,7 +1079617,20 @@ Damián znajduje na pokładzie statku materiał wybuchowy. Udaje mu się w porę
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209110000 +0100" stop="20261209120000 +0100" channel="Show TV">
+  <programme start="20261209105500 +0100" stop="20261209110500 +0100" channel="Show TV">
+    <title lang="pl">Ikony</title>
+    <sub-title lang="pl">Woody Allen</sub-title>
+    <desc lang="pl">Biografie najwybitniejszych przedstawicieli świata kultury i sztuki. W kolejnych odcinkach znajdą się życiorysy aktorów, muzyków, pisarzy, twórców, artystów oraz znanych postaci z mediów.</desc>
+    <date>2018</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3897319.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E6</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261209110500 +0100" stop="20261209120500 +0100" channel="Show TV">
     <title lang="pl">Cyrk Humberto</title>
     <sub-title lang="pl">Carlo się żegna</sub-title>
     <desc lang="pl">Dzieje familii Humberto od czasów założenia trupy cyrkowej w XIX wieku aż po czasy międzywojenne i początki ekspansji hitleryzmu. Dla niektórych członków rodziny kariera cyrkowa okazała się ciężarem.</desc>
@@ -1079441,7 +1079656,7 @@ Damián znajduje na pokładzie statku materiał wybuchowy. Udaje mu się w porę
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209120000 +0100" stop="20261209123000 +0100" channel="Show TV">
+  <programme start="20261209120500 +0100" stop="20261209123500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1079453,7 +1079668,7 @@ Damián znajduje na pokładzie statku materiał wybuchowy. Udaje mu się w porę
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209123000 +0100" stop="20261209130000 +0100" channel="Show TV">
+  <programme start="20261209123500 +0100" stop="20261209130500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1079465,7 +1079680,7 @@ Damián znajduje na pokładzie statku materiał wybuchowy. Udaje mu się w porę
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209130000 +0100" stop="20261209133000 +0100" channel="Show TV">
+  <programme start="20261209130500 +0100" stop="20261209133500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1079477,7 +1079692,7 @@ Damián znajduje na pokładzie statku materiał wybuchowy. Udaje mu się w porę
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209133000 +0100" stop="20261209135000 +0100" channel="Show TV">
+  <programme start="20261209133500 +0100" stop="20261209135000 +0100" channel="Show TV">
     <title lang="pl">Dziesięć najlepszych</title>
     <sub-title lang="pl">Niezapomniane kobiece przyjaźnie wielkiego ekranu</sub-title>
     <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
@@ -1079508,7 +1079723,7 @@ Damián znajduje na pokładzie statku materiał wybuchowy. Udaje mu się w porę
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209142000 +0100" stop="20261209144500 +0100" channel="Show TV">
+  <programme start="20261209142000 +0100" stop="20261209145000 +0100" channel="Show TV">
     <title lang="pl">Moda na sukces 34</title>
     <desc lang="pl">Widzowie poznają losy kolejnych pokoleń rodziny Forresterów, prowadzącej przedsiębiorstwo związane z branżą modową. W ich życiu nie brakuje romansów, intryg ani walk o władzę.</desc>
     <credits>
@@ -1079521,12 +1079736,12 @@ Damián znajduje na pokładzie statku materiał wybuchowy. Udaje mu się w porę
     <category lang="pl">serial obyczajowy</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5624043.jpg" />
     <country lang="pl">"USA"</country>
-    <episode-num system="onscreen">S34E8776</episode-num>
+    <episode-num system="onscreen">S34E8784</episode-num>
     <rating>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209144500 +0100" stop="20261209152000 +0100" channel="Show TV">
+  <programme start="20261209145000 +0100" stop="20261209152000 +0100" channel="Show TV">
     <title lang="pl">Moda na sukces 34</title>
     <desc lang="pl">Widzowie poznają losy kolejnych pokoleń rodziny Forresterów, prowadzącej przedsiębiorstwo związane z branżą modową. W ich życiu nie brakuje romansów, intryg ani walk o władzę.</desc>
     <credits>
@@ -1079539,7 +1079754,7 @@ Damián znajduje na pokładzie statku materiał wybuchowy. Udaje mu się w porę
     <category lang="pl">serial obyczajowy</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5624043.jpg" />
     <country lang="pl">"USA"</country>
-    <episode-num system="onscreen">S34E8777</episode-num>
+    <episode-num system="onscreen">S34E8785</episode-num>
     <rating>
       <value>12</value>
     </rating>
@@ -1079568,7 +1079783,7 @@ Damián znajduje na pokładzie statku materiał wybuchowy. Udaje mu się w porę
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209162000 +0100" stop="20261209170000 +0100" channel="Show TV">
+  <programme start="20261209162000 +0100" stop="20261209165000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1079580,7 +1079795,20 @@ Damián znajduje na pokładzie statku materiał wybuchowy. Udaje mu się w porę
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209170000 +0100" stop="20261209181000 +0100" channel="Show TV">
+  <programme start="20261209165000 +0100" stop="20261209170500 +0100" channel="Show TV">
+    <title lang="pl">Dziesięć najlepszych</title>
+    <sub-title lang="pl">Niezapomniane psy na wielkim ekranie</sub-title>
+    <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
+    <date>2018</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4104936.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E57</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261209170500 +0100" stop="20261209181500 +0100" channel="Show TV">
     <title lang="pl">Szpital na peryferiach - nowa generacja</title>
     <sub-title lang="pl">Wyrok</sub-title>
     <desc lang="pl">Zbliżają się obchody 50. rocznicy powstania szpitala. W trakcie uroczystości ordynator ortopedii, doktor Elżbieta Czeńková (Eliszka Balzerová), informuje kolegów, że niebawem zostaną do nich przywiezione ofiary wypadku drogowego. Lekarze z Boru bez zwłoki ruszają do pracy. Niektórzy z pacjentów są w złym stanie. Tymczasem doktor Pavelka (Richard Krajčo) chce zostać przyjęty na oddział. Długowłosy i ekscentryczny specjalista nie budzi zaufania Czeńkovej ani dyrektora Blażeja. Oboje są zdecydowani odrzucić jego kandydaturę.</desc>
@@ -1079606,7 +1079834,7 @@ Damián znajduje na pokładzie statku materiał wybuchowy. Udaje mu się w porę
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209181000 +0100" stop="20261209190500 +0100" channel="Show TV">
+  <programme start="20261209181500 +0100" stop="20261209191000 +0100" channel="Show TV">
     <title lang="pl">Pierwsza dama</title>
     <desc lang="pl">Paloma ma dość biedy i monotonii życia na prowincji. Marzy o tym, by zostać pierwszą damą Kolumbii. Przykre doświadczenie przelewa czarę goryczy. Dziewczyna opuszcza rodzinne strony i rusza do Bogoty.</desc>
     <credits>
@@ -1079632,10 +1079860,9 @@ Damián znajduje na pokładzie statku materiał wybuchowy. Udaje mu się w porę
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209190500 +0100" stop="20261209200500 +0100" channel="Show TV">
+  <programme start="20261209191000 +0100" stop="20261209200000 +0100" channel="Show TV">
     <title lang="pl">Burza</title>
-    <desc lang="pl">Zawiła historia wiodącej dostatnie życie bizneswoman Mariny (Ximena Navarrete), która na skutek tajemniczego splotu okoliczności trafia do małego nadmorskiego miasteczka, gdzie zostaje menadżerką przetwórni. Tu los stawia na jej drodze Damiana Fabre (William Levy), młodego kapitana rybackiego kutra "Burza". W miasteczku znajdą się jednak osoby, które zrobią wszystko, by ich rozdzielić. Marina będzie musiała zmierzyć się również z prawdą o swojej przeszłości. Nie wie, że tajemnicza Mercedes (Daniela Romo), która zaproponowała jej pracę, jest jej matką. Przed laty kobieta oddała ją do adopcji, by ustrzec córkę przed bezwzględnym gangsterem, który uprowadził i skazał na okrutny los jej siostrę bliźniaczkę - Magdalenę. Z czasem na jaw wychodzą mroczne sekrety nadmorskiego miasteczka, skrywane namiętności i zbrodnie
-Fulgencio każe Hernánowi pozbyć się Damiana. Marina informuje pracowników fabryki o udogodnieniach, które postanowiła wprowadzić. Jako przedstawiciel robotników występuje Damian. Pokazuje szefowej nowy kontrakt. Marina drze dokument na oczach kapitana i prosi go, by odszedł z wytwórni. Esthercita podczas kłótni z ojcem przyznaje, że kocha Damiana. Fulgencio jest wściekły. Pomimo zapewnień córki zamierza oskarżyć mężczyznę o gwałt. Hernán obiecuje Fulgenciowi, że zajmie się nową kierowniczką przetwórni, a samą firmę doprowadzi do bankructwa.</desc>
+    <desc lang="pl">Zawiła historia wiodącej dostatnie życie bizneswoman Mariny (Ximena Navarrete), która na skutek tajemniczego splotu okoliczności trafia do małego nadmorskiego miasteczka, gdzie zostaje menadżerką przetwórni. Tu los stawia na jej drodze Damiana Fabre (William Levy), młodego kapitana rybackiego kutra "Burza". W miasteczku znajdą się jednak osoby, które zrobią wszystko, by ich rozdzielić. Marina będzie musiała zmierzyć się również z prawdą o swojej przeszłości. Nie wie, że tajemnicza Mercedes (Daniela Romo), która zaproponowała jej pracę, jest jej matką. Przed laty kobieta oddała ją do adopcji, by ustrzec córkę przed bezwzględnym gangsterem, który uprowadził i skazał na okrutny los jej siostrę bliźniaczkę - Magdalenę. Z czasem na jaw wychodzą mroczne sekrety nadmorskiego miasteczka, skrywane namiętności i zbrodnie.</desc>
     <credits>
       <director>Monica Miguel</director>
       <director>Eric Morales</director>
@@ -1079654,12 +1079881,12 @@ Fulgencio każe Hernánowi pozbyć się Damiana. Marina informuje pracowników f
     <category lang="pl">serial obyczajowy</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5637942.jpg" />
     <country lang="pl">"Meksyk"</country>
-    <episode-num system="onscreen">E3</episode-num>
+    <episode-num system="onscreen">E8</episode-num>
     <rating>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209200500 +0100" stop="20261209214500 +0100" channel="Show TV">
+  <programme start="20261209200000 +0100" stop="20261209214000 +0100" channel="Show TV">
     <title lang="pl">Tajny agent</title>
     <desc lang="pl">Karl Anton Verloc (Oskar Homolka), właściciel małego kina, wydaje się żonie (Sylvia Sidney) i otoczeniu zupełnie przeciętnym człowiekiem. Okazuje się jednak, że współpracuje on z tajną organizacją. Mimo że policja depcze mu po piętach, organizuje zamach. Wysyła Steve'a (Desmond Tester), brata żony, z paczką, w której jest bomba. Jednak autobus, którym chłopak jedzie, utyka w korku ulicznym. Ładunek wybucha podczas jazdy. Steve ginie. Gdy dowiaduje się o tym siostra zabitego, posuwa się do desperackiego czynu..</desc>
     <credits>
@@ -1079681,7 +1079908,7 @@ Fulgencio każe Hernánowi pozbyć się Damiana. Marina informuje pracowników f
       <value>6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261209214500 +0100" stop="20261209221500 +0100" channel="Show TV">
+  <programme start="20261209214000 +0100" stop="20261209221000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1079693,7 +1079920,7 @@ Fulgencio każe Hernánowi pozbyć się Damiana. Marina informuje pracowników f
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209221500 +0100" stop="20261209230000 +0100" channel="Show TV">
+  <programme start="20261209221000 +0100" stop="20261209222500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1079705,7 +1079932,19 @@ Fulgencio każe Hernánowi pozbyć się Damiana. Marina informuje pracowników f
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209230000 +0100" stop="20261210005000 +0100" channel="Show TV">
+  <programme start="20261209222500 +0100" stop="20261209230000 +0100" channel="Show TV">
+    <title lang="pl">Kabaret bez granic</title>
+    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
+    <date>2024</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">S1E49</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261209230000 +0100" stop="20261210004500 +0100" channel="Show TV">
     <title lang="pl">Szał krwi</title>
     <desc lang="pl">Święto Dziękczynienia, lata 80. Todd (Mark Soper) morduje jednego z widzów w kinie. Winą obarcza brata bliźniaka, Terry'ego, który w konsekwencji trafia do szpitala psychiatrycznego.</desc>
     <credits>
@@ -1079723,7 +1079962,7 @@ Fulgencio każe Hernánowi pozbyć się Damiana. Marina informuje pracowników f
     </credits>
     <date>1987</date>
     <category lang="pl">horror</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028504.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028567.jpg" />
     <country lang="pl">"USA"</country>
     <rating>
       <value>18</value>
@@ -1079732,7 +1079971,7 @@ Fulgencio każe Hernánowi pozbyć się Damiana. Marina informuje pracowników f
       <value>4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261210005000 +0100" stop="20261210012500 +0100" channel="Show TV">
+  <programme start="20261210004500 +0100" stop="20261210012000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret Trzecia Strona Medalu 2</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1079745,7 +1079984,7 @@ Fulgencio każe Hernánowi pozbyć się Damiana. Marina informuje pracowników f
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261210012500 +0100" stop="20261210020000 +0100" channel="Show TV">
+  <programme start="20261210012000 +0100" stop="20261210015500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret Trzecia Strona Medalu 2</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1079758,7 +1079997,7 @@ Fulgencio każe Hernánowi pozbyć się Damiana. Marina informuje pracowników f
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261210020000 +0100" stop="20261210023500 +0100" channel="Show TV">
+  <programme start="20261210015500 +0100" stop="20261210022500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret z Konopi 2</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1079771,7 +1080010,7 @@ Fulgencio każe Hernánowi pozbyć się Damiana. Marina informuje pracowników f
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261210023500 +0100" stop="20261210031500 +0100" channel="Show TV">
+  <programme start="20261210022500 +0100" stop="20261210030500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret z Konopi 2</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1079784,7 +1080023,7 @@ Fulgencio każe Hernánowi pozbyć się Damiana. Marina informuje pracowników f
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261210031500 +0100" stop="20261210035000 +0100" channel="Show TV">
+  <programme start="20261210030500 +0100" stop="20261210033500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1079796,7 +1080035,7 @@ Fulgencio każe Hernánowi pozbyć się Damiana. Marina informuje pracowników f
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261210035000 +0100" stop="20261210042500 +0100" channel="Show TV">
+  <programme start="20261210033500 +0100" stop="20261210041000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1079808,7 +1080047,7 @@ Fulgencio każe Hernánowi pozbyć się Damiana. Marina informuje pracowników f
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261210042500 +0100" stop="20261210050000 +0100" channel="Show TV">
+  <programme start="20261210041000 +0100" stop="20261210044500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1079820,19 +1080059,19 @@ Fulgencio każe Hernánowi pozbyć się Damiana. Marina informuje pracowników f
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261210050000 +0100" stop="20261210052500 +0100" channel="Show TV">
+  <programme start="20261210044500 +0100" stop="20261210050500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
     <category lang="pl">program rozrywkowy</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
     <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">S1E35</episode-num>
+    <episode-num system="onscreen">S1E49</episode-num>
     <rating>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261210052500 +0100" stop="20261210054000 +0100" channel="Show TV">
+  <programme start="20261210050500 +0100" stop="20261210052000 +0100" channel="Show TV">
     <title lang="pl">FilmoNewsy</title>
     <desc lang="pl">Omówienie fenomenów popkultury, a także przybliżenie anegdot, dzięki którym widzowie poznają na nowo bogactwo historii kina. Program pełen jest fascynujących, zaskakujących i poruszających opowieści.</desc>
     <date>2018</date>
@@ -1079844,7 +1080083,7 @@ Fulgencio każe Hernánowi pozbyć się Damiana. Marina informuje pracowników f
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261210054000 +0100" stop="20261210060000 +0100" channel="Show TV">
+  <programme start="20261210052000 +0100" stop="20261210053500 +0100" channel="Show TV">
     <title lang="pl">Wenecja 2024 - festiwal filmowy</title>
     <desc lang="pl">Autorzy prezentują relację z corocznego święta filmu we włoskiej Wenecji. Widzowie zobaczą m.in. gwiazdy światowego formatu, najnowsze produkcje filmowe i wywiady z twórcami.</desc>
     <date>2024</date>
@@ -1079852,6 +1080091,34 @@ Fulgencio każe Hernánowi pozbyć się Damiana. Marina informuje pracowników f
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5950691.jpg" />
     <country lang="pl">"Polska"</country>
     <episode-num system="onscreen">S1E6</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261210053500 +0100" stop="20261210055000 +0100" channel="Show TV">
+    <title lang="pl">Tu i teraz</title>
+    <sub-title lang="pl">Warsztat kulinarny</sub-title>
+    <desc lang="pl">Premierowy cykl programów poświęcony najbardziej aktualnym wydarzeniom ze świata pop-kultury i showbiznesu.</desc>
+    <date>2021</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5961120.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E56</episode-num>
+    <rating>
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261210055000 +0100" stop="20261210060000 +0100" channel="Show TV">
+    <title lang="pl">Ale lapsus</title>
+    <desc lang="pl">Willy Tischer prezentuje wpadki z planów filmowych, które przez nieuwagę trafiły do gotowych produkcji. Autorzy przypominają zarówno historyczne anachronizmy, jak i techniczne niedociągnięcia.</desc>
+    <credits>
+      <director>Willy Tischer</director>
+    </credits>
+    <date>2024</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5960804.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">S1E11</episode-num>
     <rating>
       <value>12</value>
     </rating>
@@ -1082367,7 +1082634,7 @@ Damián znajduje na pokładzie statku materiał wybuchowy. Udaje mu się w porę
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209084000 +0000" stop="20261209095000 +0000" channel="Red Carpet">
+  <programme start="20261209084000 +0000" stop="20261209094500 +0000" channel="Red Carpet">
     <title lang="pl">Karetka 2</title>
     <desc lang="pl">Czescy ratownicy pomagają pacjentom, nierzadko narażając swoje zdrowie i życie. Ponieważ jednak zmieniła się otaczająca ich rzeczywistość, każdy członek ekipy stawia czoło nieco innym problemom.</desc>
     <date>2013</date>
@@ -1082379,7 +1082646,7 @@ Damián znajduje na pokładzie statku materiał wybuchowy. Udaje mu się w porę
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209095000 +0000" stop="20261209110000 +0000" channel="Red Carpet">
+  <programme start="20261209094500 +0000" stop="20261209105500 +0000" channel="Red Carpet">
     <title lang="pl">Karetka 2</title>
     <desc lang="pl">Czescy ratownicy pomagają pacjentom, nierzadko narażając swoje zdrowie i życie. Ponieważ jednak zmieniła się otaczająca ich rzeczywistość, każdy członek ekipy stawia czoło nieco innym problemom.</desc>
     <date>2013</date>
@@ -1082391,7 +1082658,20 @@ Damián znajduje na pokładzie statku materiał wybuchowy. Udaje mu się w porę
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209110000 +0000" stop="20261209120000 +0000" channel="Red Carpet">
+  <programme start="20261209105500 +0000" stop="20261209110500 +0000" channel="Red Carpet">
+    <title lang="pl">Ikony</title>
+    <sub-title lang="pl">Woody Allen</sub-title>
+    <desc lang="pl">Biografie najwybitniejszych przedstawicieli świata kultury i sztuki. W kolejnych odcinkach znajdą się życiorysy aktorów, muzyków, pisarzy, twórców, artystów oraz znanych postaci z mediów.</desc>
+    <date>2018</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3897319.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E6</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261209110500 +0000" stop="20261209120500 +0000" channel="Red Carpet">
     <title lang="pl">Cyrk Humberto</title>
     <sub-title lang="pl">Carlo się żegna</sub-title>
     <desc lang="pl">Dzieje familii Humberto od czasów założenia trupy cyrkowej w XIX wieku aż po czasy międzywojenne i początki ekspansji hitleryzmu. Dla niektórych członków rodziny kariera cyrkowa okazała się ciężarem.</desc>
@@ -1082417,7 +1082697,7 @@ Damián znajduje na pokładzie statku materiał wybuchowy. Udaje mu się w porę
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209120000 +0000" stop="20261209123000 +0000" channel="Red Carpet">
+  <programme start="20261209120500 +0000" stop="20261209123500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1082429,7 +1082709,7 @@ Damián znajduje na pokładzie statku materiał wybuchowy. Udaje mu się w porę
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209123000 +0000" stop="20261209130000 +0000" channel="Red Carpet">
+  <programme start="20261209123500 +0000" stop="20261209130500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1082441,7 +1082721,7 @@ Damián znajduje na pokładzie statku materiał wybuchowy. Udaje mu się w porę
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209130000 +0000" stop="20261209133000 +0000" channel="Red Carpet">
+  <programme start="20261209130500 +0000" stop="20261209133500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1082453,7 +1082733,7 @@ Damián znajduje na pokładzie statku materiał wybuchowy. Udaje mu się w porę
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209133000 +0000" stop="20261209135000 +0000" channel="Red Carpet">
+  <programme start="20261209133500 +0000" stop="20261209135000 +0000" channel="Red Carpet">
     <title lang="pl">Dziesięć najlepszych</title>
     <sub-title lang="pl">Niezapomniane kobiece przyjaźnie wielkiego ekranu</sub-title>
     <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
@@ -1082484,7 +1082764,7 @@ Damián znajduje na pokładzie statku materiał wybuchowy. Udaje mu się w porę
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209142000 +0000" stop="20261209144500 +0000" channel="Red Carpet">
+  <programme start="20261209142000 +0000" stop="20261209145000 +0000" channel="Red Carpet">
     <title lang="pl">Moda na sukces 34</title>
     <desc lang="pl">Widzowie poznają losy kolejnych pokoleń rodziny Forresterów, prowadzącej przedsiębiorstwo związane z branżą modową. W ich życiu nie brakuje romansów, intryg ani walk o władzę.</desc>
     <credits>
@@ -1082497,12 +1082777,12 @@ Damián znajduje na pokładzie statku materiał wybuchowy. Udaje mu się w porę
     <category lang="pl">serial obyczajowy</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5624043.jpg" />
     <country lang="pl">"USA"</country>
-    <episode-num system="onscreen">S34E8776</episode-num>
+    <episode-num system="onscreen">S34E8784</episode-num>
     <rating>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209144500 +0000" stop="20261209152000 +0000" channel="Red Carpet">
+  <programme start="20261209145000 +0000" stop="20261209152000 +0000" channel="Red Carpet">
     <title lang="pl">Moda na sukces 34</title>
     <desc lang="pl">Widzowie poznają losy kolejnych pokoleń rodziny Forresterów, prowadzącej przedsiębiorstwo związane z branżą modową. W ich życiu nie brakuje romansów, intryg ani walk o władzę.</desc>
     <credits>
@@ -1082515,7 +1082795,7 @@ Damián znajduje na pokładzie statku materiał wybuchowy. Udaje mu się w porę
     <category lang="pl">serial obyczajowy</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5624043.jpg" />
     <country lang="pl">"USA"</country>
-    <episode-num system="onscreen">S34E8777</episode-num>
+    <episode-num system="onscreen">S34E8785</episode-num>
     <rating>
       <value>12</value>
     </rating>
@@ -1082544,7 +1082824,7 @@ Damián znajduje na pokładzie statku materiał wybuchowy. Udaje mu się w porę
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209162000 +0000" stop="20261209170000 +0000" channel="Red Carpet">
+  <programme start="20261209162000 +0000" stop="20261209165000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1082556,7 +1082836,20 @@ Damián znajduje na pokładzie statku materiał wybuchowy. Udaje mu się w porę
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209170000 +0000" stop="20261209181000 +0000" channel="Red Carpet">
+  <programme start="20261209165000 +0000" stop="20261209170500 +0000" channel="Red Carpet">
+    <title lang="pl">Dziesięć najlepszych</title>
+    <sub-title lang="pl">Niezapomniane psy na wielkim ekranie</sub-title>
+    <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
+    <date>2018</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4104936.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E57</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261209170500 +0000" stop="20261209181500 +0000" channel="Red Carpet">
     <title lang="pl">Szpital na peryferiach - nowa generacja</title>
     <sub-title lang="pl">Wyrok</sub-title>
     <desc lang="pl">Zbliżają się obchody 50. rocznicy powstania szpitala. W trakcie uroczystości ordynator ortopedii, doktor Elżbieta Czeńková (Eliszka Balzerová), informuje kolegów, że niebawem zostaną do nich przywiezione ofiary wypadku drogowego. Lekarze z Boru bez zwłoki ruszają do pracy. Niektórzy z pacjentów są w złym stanie. Tymczasem doktor Pavelka (Richard Krajčo) chce zostać przyjęty na oddział. Długowłosy i ekscentryczny specjalista nie budzi zaufania Czeńkovej ani dyrektora Blażeja. Oboje są zdecydowani odrzucić jego kandydaturę.</desc>
@@ -1082582,7 +1082875,7 @@ Damián znajduje na pokładzie statku materiał wybuchowy. Udaje mu się w porę
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209181000 +0000" stop="20261209190500 +0000" channel="Red Carpet">
+  <programme start="20261209181500 +0000" stop="20261209191000 +0000" channel="Red Carpet">
     <title lang="pl">Pierwsza dama</title>
     <desc lang="pl">Paloma ma dość biedy i monotonii życia na prowincji. Marzy o tym, by zostać pierwszą damą Kolumbii. Przykre doświadczenie przelewa czarę goryczy. Dziewczyna opuszcza rodzinne strony i rusza do Bogoty.</desc>
     <credits>
@@ -1082608,10 +1082901,9 @@ Damián znajduje na pokładzie statku materiał wybuchowy. Udaje mu się w porę
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209190500 +0000" stop="20261209200500 +0000" channel="Red Carpet">
+  <programme start="20261209191000 +0000" stop="20261209200000 +0000" channel="Red Carpet">
     <title lang="pl">Burza</title>
-    <desc lang="pl">Zawiła historia wiodącej dostatnie życie bizneswoman Mariny (Ximena Navarrete), która na skutek tajemniczego splotu okoliczności trafia do małego nadmorskiego miasteczka, gdzie zostaje menadżerką przetwórni. Tu los stawia na jej drodze Damiana Fabre (William Levy), młodego kapitana rybackiego kutra "Burza". W miasteczku znajdą się jednak osoby, które zrobią wszystko, by ich rozdzielić. Marina będzie musiała zmierzyć się również z prawdą o swojej przeszłości. Nie wie, że tajemnicza Mercedes (Daniela Romo), która zaproponowała jej pracę, jest jej matką. Przed laty kobieta oddała ją do adopcji, by ustrzec córkę przed bezwzględnym gangsterem, który uprowadził i skazał na okrutny los jej siostrę bliźniaczkę - Magdalenę. Z czasem na jaw wychodzą mroczne sekrety nadmorskiego miasteczka, skrywane namiętności i zbrodnie
-Fulgencio każe Hernánowi pozbyć się Damiana. Marina informuje pracowników fabryki o udogodnieniach, które postanowiła wprowadzić. Jako przedstawiciel robotników występuje Damian. Pokazuje szefowej nowy kontrakt. Marina drze dokument na oczach kapitana i prosi go, by odszedł z wytwórni. Esthercita podczas kłótni z ojcem przyznaje, że kocha Damiana. Fulgencio jest wściekły. Pomimo zapewnień córki zamierza oskarżyć mężczyznę o gwałt. Hernán obiecuje Fulgenciowi, że zajmie się nową kierowniczką przetwórni, a samą firmę doprowadzi do bankructwa.</desc>
+    <desc lang="pl">Zawiła historia wiodącej dostatnie życie bizneswoman Mariny (Ximena Navarrete), która na skutek tajemniczego splotu okoliczności trafia do małego nadmorskiego miasteczka, gdzie zostaje menadżerką przetwórni. Tu los stawia na jej drodze Damiana Fabre (William Levy), młodego kapitana rybackiego kutra "Burza". W miasteczku znajdą się jednak osoby, które zrobią wszystko, by ich rozdzielić. Marina będzie musiała zmierzyć się również z prawdą o swojej przeszłości. Nie wie, że tajemnicza Mercedes (Daniela Romo), która zaproponowała jej pracę, jest jej matką. Przed laty kobieta oddała ją do adopcji, by ustrzec córkę przed bezwzględnym gangsterem, który uprowadził i skazał na okrutny los jej siostrę bliźniaczkę - Magdalenę. Z czasem na jaw wychodzą mroczne sekrety nadmorskiego miasteczka, skrywane namiętności i zbrodnie.</desc>
     <credits>
       <director>Monica Miguel</director>
       <director>Eric Morales</director>
@@ -1082630,12 +1082922,12 @@ Fulgencio każe Hernánowi pozbyć się Damiana. Marina informuje pracowników f
     <category lang="pl">serial obyczajowy</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5637942.jpg" />
     <country lang="pl">"Meksyk"</country>
-    <episode-num system="onscreen">E3</episode-num>
+    <episode-num system="onscreen">E8</episode-num>
     <rating>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209200500 +0000" stop="20261209214500 +0000" channel="Red Carpet">
+  <programme start="20261209200000 +0000" stop="20261209214000 +0000" channel="Red Carpet">
     <title lang="pl">Tajny agent</title>
     <desc lang="pl">Karl Anton Verloc (Oskar Homolka), właściciel małego kina, wydaje się żonie (Sylvia Sidney) i otoczeniu zupełnie przeciętnym człowiekiem. Okazuje się jednak, że współpracuje on z tajną organizacją. Mimo że policja depcze mu po piętach, organizuje zamach. Wysyła Steve'a (Desmond Tester), brata żony, z paczką, w której jest bomba. Jednak autobus, którym chłopak jedzie, utyka w korku ulicznym. Ładunek wybucha podczas jazdy. Steve ginie. Gdy dowiaduje się o tym siostra zabitego, posuwa się do desperackiego czynu..</desc>
     <credits>
@@ -1082657,7 +1082949,7 @@ Fulgencio każe Hernánowi pozbyć się Damiana. Marina informuje pracowników f
       <value>6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261209214500 +0000" stop="20261209221500 +0000" channel="Red Carpet">
+  <programme start="20261209214000 +0000" stop="20261209221000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1082669,7 +1082961,7 @@ Fulgencio każe Hernánowi pozbyć się Damiana. Marina informuje pracowników f
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209221500 +0000" stop="20261209230000 +0000" channel="Red Carpet">
+  <programme start="20261209221000 +0000" stop="20261209222500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1082681,7 +1082973,19 @@ Fulgencio każe Hernánowi pozbyć się Damiana. Marina informuje pracowników f
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261209230000 +0000" stop="20261210005000 +0000" channel="Red Carpet">
+  <programme start="20261209222500 +0000" stop="20261209230000 +0000" channel="Red Carpet">
+    <title lang="pl">Kabaret bez granic</title>
+    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
+    <date>2024</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">S1E49</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261209230000 +0000" stop="20261210004500 +0000" channel="Red Carpet">
     <title lang="pl">Szał krwi</title>
     <desc lang="pl">Święto Dziękczynienia, lata 80. Todd (Mark Soper) morduje jednego z widzów w kinie. Winą obarcza brata bliźniaka, Terry'ego, który w konsekwencji trafia do szpitala psychiatrycznego.</desc>
     <credits>
@@ -1082699,7 +1083003,7 @@ Fulgencio każe Hernánowi pozbyć się Damiana. Marina informuje pracowników f
     </credits>
     <date>1987</date>
     <category lang="pl">horror</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028504.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028567.jpg" />
     <country lang="pl">"USA"</country>
     <rating>
       <value>18</value>
@@ -1082708,7 +1083012,7 @@ Fulgencio każe Hernánowi pozbyć się Damiana. Marina informuje pracowników f
       <value>4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261210005000 +0000" stop="20261210012500 +0000" channel="Red Carpet">
+  <programme start="20261210004500 +0000" stop="20261210012000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret Trzecia Strona Medalu 2</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1082721,7 +1083025,7 @@ Fulgencio każe Hernánowi pozbyć się Damiana. Marina informuje pracowników f
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261210012500 +0000" stop="20261210020000 +0000" channel="Red Carpet">
+  <programme start="20261210012000 +0000" stop="20261210015500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret Trzecia Strona Medalu 2</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1082734,7 +1083038,7 @@ Fulgencio każe Hernánowi pozbyć się Damiana. Marina informuje pracowników f
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261210020000 +0000" stop="20261210023500 +0000" channel="Red Carpet">
+  <programme start="20261210015500 +0000" stop="20261210022500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret z Konopi 2</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1082747,7 +1083051,7 @@ Fulgencio każe Hernánowi pozbyć się Damiana. Marina informuje pracowników f
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261210023500 +0000" stop="20261210031500 +0000" channel="Red Carpet">
+  <programme start="20261210022500 +0000" stop="20261210030500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret z Konopi 2</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1082760,7 +1083064,7 @@ Fulgencio każe Hernánowi pozbyć się Damiana. Marina informuje pracowników f
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261210031500 +0000" stop="20261210035000 +0000" channel="Red Carpet">
+  <programme start="20261210030500 +0000" stop="20261210033500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1082772,7 +1083076,7 @@ Fulgencio każe Hernánowi pozbyć się Damiana. Marina informuje pracowników f
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261210035000 +0000" stop="20261210042500 +0000" channel="Red Carpet">
+  <programme start="20261210033500 +0000" stop="20261210041000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1082784,7 +1083088,7 @@ Fulgencio każe Hernánowi pozbyć się Damiana. Marina informuje pracowników f
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261210042500 +0000" stop="20261210050000 +0000" channel="Red Carpet">
+  <programme start="20261210041000 +0000" stop="20261210044500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1082796,19 +1083100,19 @@ Fulgencio każe Hernánowi pozbyć się Damiana. Marina informuje pracowników f
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261210050000 +0000" stop="20261210052500 +0000" channel="Red Carpet">
+  <programme start="20261210044500 +0000" stop="20261210050500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
     <category lang="pl">program rozrywkowy</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
     <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">S1E35</episode-num>
+    <episode-num system="onscreen">S1E49</episode-num>
     <rating>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261210052500 +0000" stop="20261210054000 +0000" channel="Red Carpet">
+  <programme start="20261210050500 +0000" stop="20261210052000 +0000" channel="Red Carpet">
     <title lang="pl">FilmoNewsy</title>
     <desc lang="pl">Omówienie fenomenów popkultury, a także przybliżenie anegdot, dzięki którym widzowie poznają na nowo bogactwo historii kina. Program pełen jest fascynujących, zaskakujących i poruszających opowieści.</desc>
     <date>2018</date>
@@ -1082820,7 +1083124,7 @@ Fulgencio każe Hernánowi pozbyć się Damiana. Marina informuje pracowników f
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261210054000 +0000" stop="20261210060000 +0000" channel="Red Carpet">
+  <programme start="20261210052000 +0000" stop="20261210053500 +0000" channel="Red Carpet">
     <title lang="pl">Wenecja 2024 - festiwal filmowy</title>
     <desc lang="pl">Autorzy prezentują relację z corocznego święta filmu we włoskiej Wenecji. Widzowie zobaczą m.in. gwiazdy światowego formatu, najnowsze produkcje filmowe i wywiady z twórcami.</desc>
     <date>2024</date>
@@ -1082828,6 +1083132,34 @@ Fulgencio każe Hernánowi pozbyć się Damiana. Marina informuje pracowników f
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5950691.jpg" />
     <country lang="pl">"Polska"</country>
     <episode-num system="onscreen">S1E6</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261210053500 +0000" stop="20261210055000 +0000" channel="Red Carpet">
+    <title lang="pl">Tu i teraz</title>
+    <sub-title lang="pl">Warsztat kulinarny</sub-title>
+    <desc lang="pl">Premierowy cykl programów poświęcony najbardziej aktualnym wydarzeniom ze świata pop-kultury i showbiznesu.</desc>
+    <date>2021</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5961120.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E56</episode-num>
+    <rating>
+      <value>7</value>
+    </rating>
+  </programme>
+  <programme start="20261210055000 +0000" stop="20261210060000 +0000" channel="Red Carpet">
+    <title lang="pl">Ale lapsus</title>
+    <desc lang="pl">Willy Tischer prezentuje wpadki z planów filmowych, które przez nieuwagę trafiły do gotowych produkcji. Autorzy przypominają zarówno historyczne anachronizmy, jak i techniczne niedociągnięcia.</desc>
+    <credits>
+      <director>Willy Tischer</director>
+    </credits>
+    <date>2024</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5960804.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">S1E11</episode-num>
     <rating>
       <value>12</value>
     </rating>
