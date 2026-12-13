@@ -1086925,6 +1086925,45 @@ Sezon: 2026.</desc>
     <date>2026</date>
     <episode-num system="onscreen">S3</episode-num>
   </programme>
+  <programme start="20261214070500 +0100" stop="20261214074500 +0100" channel="Super Express">
+    <title lang="pl">ALFABET MILLERA NA ŻYWO</title>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20261214074500 +0100" stop="20261214092500 +0100" channel="Super Express">
+    <title lang="pl">EXPRESS BIEDRZYCKIEJ</title>
+    <desc lang="pl">Express Biedrzyckiej to serwis publicystyczno - informacyjny przedstawiający najważniejsze wydarzenia polityczne w kraju i za granicą.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S3</episode-num>
+  </programme>
+  <programme start="20261214092500 +0100" stop="20261214104500 +0100" channel="Super Express">
+    <title lang="pl">Komentarze</title>
+    <desc lang="pl">Karolina Pajączkowska zaprasza swoich gości do rozmowy na temat bieżących wydarzeń sceny politycznej.</desc>
+    <date>2025</date>
+    <episode-num system="onscreen">S1</episode-num>
+  </programme>
+  <programme start="20261214104500 +0100" stop="20261214114500 +0100" channel="Super Express">
+    <title lang="pl">PORANNY RING</title>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20261214114500 +0100" stop="20261214131500 +0100" channel="Super Express">
+    <title lang="pl">EXPRESS BIEDRZYCKIEJ</title>
+    <desc lang="pl">Express Biedrzyckiej to serwis publicystyczno - informacyjny przedstawiający najważniejsze wydarzenia polityczne w kraju i za granicą.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S3</episode-num>
+  </programme>
+  <programme start="20261214131500 +0100" stop="20261214140000 +0100" channel="Super Express">
+    <title lang="pl">ALFABET MILLERA NA ŻYWO</title>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20261214140000 +0100" stop="20261214150500 +0100" channel="Super Express">
+    <title lang="pl">DUDEK O POLITYCE</title>
+    <desc lang="pl">Antoni Dudek analizuje najważniejsze wydarzenia polityczne w Polsce i na świecie, przybliżając widzom mechanizmy decyzyjne oraz wpływ polityki na codzienne życie.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
   <programme start="20261213000500 +0000" stop="20261213010500 +0000" channel="Pogoda24 TV">
     <title lang="pl">77 TV 5: Przypadki zakręconych biznesów</title>
   </programme>
@@ -1087361,6 +1087400,34 @@ Sezon: 2026.</desc>
     <title lang="pl">Feel-Good Classics</title>
     <desc lang="pl">Uplifting anthems to brighten your day.</desc>
   </programme>
+  <programme start="20261213140000 +0000" stop="20261213150000 +0000" channel="Vevo 80s">
+    <title lang="pl">Rock Gods</title>
+    <desc lang="pl">Punk, Power Pop, Prog and everything in between.</desc>
+  </programme>
+  <programme start="20261213150000 +0000" stop="20261213160000 +0000" channel="Vevo 80s">
+    <title lang="pl">Sounds of the Seventies</title>
+    <desc lang="pl">From funk to punk, the Me Decade had a song for everyone.</desc>
+  </programme>
+  <programme start="20261213160000 +0000" stop="20261213170000 +0000" channel="Vevo 80s">
+    <title lang="pl">Soul City</title>
+    <desc lang="pl">Artists that had everyone movin' and groovin' in the '70s &amp; '80s.</desc>
+  </programme>
+  <programme start="20261213170000 +0000" stop="20261213180000 +0000" channel="Vevo 80s">
+    <title lang="pl">Classic Divas</title>
+    <desc lang="pl">Channel your inner diva with those icons from the 70s &amp; 80s.</desc>
+  </programme>
+  <programme start="20261213180000 +0000" stop="20261213190000 +0000" channel="Vevo 80s">
+    <title lang="pl">Love it Live: '70s &amp; '80s</title>
+    <desc lang="pl">Watch legendary artists on stage during their hottest moment.</desc>
+  </programme>
+  <programme start="20261213190000 +0000" stop="20261213200000 +0000" channel="Vevo 80s">
+    <title lang="pl">Ultimate Hits</title>
+    <desc lang="pl">Unforgettable hits from the '70s &amp; '80s.</desc>
+  </programme>
+  <programme start="20261213200000 +0000" stop="20261213210000 +0000" channel="Vevo 80s">
+    <title lang="pl">British Legends</title>
+    <desc lang="pl">The most influential music icons of the '70s &amp; '80s.</desc>
+  </programme>
   <programme start="20261213060000 +0000" stop="20261213070000 +0000" channel="Vevo 90s">
     <title lang="pl">Slow Jams</title>
     <desc lang="pl">Nuthin' but slow jams.</desc>
@@ -1087388,6 +1087455,34 @@ Sezon: 2026.</desc>
   <programme start="20261213120000 +0000" stop="20261213130000 +0000" channel="Vevo 90s">
     <title lang="pl">Live from the '90s</title>
     <desc lang="pl">Performances from one-hit wonders to the biggest superstars of the decade.</desc>
+  </programme>
+  <programme start="20261213140000 +0000" stop="20261213150000 +0000" channel="Vevo 90s">
+    <title lang="pl">Boy vs Girl Bands</title>
+    <desc lang="pl">We're going toe-to-toe with the top boy &amp; girl bands of both decades.</desc>
+  </programme>
+  <programme start="20261213150000 +0000" stop="20261213160000 +0000" channel="Vevo 90s">
+    <title lang="pl">Feel Good Favourites</title>
+    <desc lang="pl">Let the good vibes flow with these feel good classics.</desc>
+  </programme>
+  <programme start="20261213160000 +0000" stop="20261213170000 +0000" channel="Vevo 90s">
+    <title lang="pl">R&amp;B Throwback</title>
+    <desc lang="pl">Your finest R&amp;B videos.</desc>
+  </programme>
+  <programme start="20261213170000 +0000" stop="20261213180000 +0000" channel="Vevo 90s">
+    <title lang="pl">'90s UK Number Ones</title>
+    <desc lang="pl">Every UK Number 1 from the '90s.</desc>
+  </programme>
+  <programme start="20261213180000 +0000" stop="20261213190000 +0000" channel="Vevo 90s">
+    <title lang="pl">'00s UK Number Ones</title>
+    <desc lang="pl">Every UK Number 1 from the '00s.</desc>
+  </programme>
+  <programme start="20261213190000 +0000" stop="20261213200000 +0000" channel="Vevo 90s">
+    <title lang="pl">Non-Stop Hits</title>
+    <desc lang="pl">Biggest hits from both decades.</desc>
+  </programme>
+  <programme start="20261213200000 +0000" stop="20261213210000 +0000" channel="Vevo 90s">
+    <title lang="pl">Y2K Party Essentials</title>
+    <desc lang="pl">Party to the biggest hits of the 2000s.</desc>
   </programme>
   <programme start="20261213060000 +0000" stop="20261213070000 +0000" channel="Vevo Country">
     <title lang="pl">Country Rising</title>
@@ -1087424,6 +1087519,41 @@ Sezon: 2026.</desc>
       <value>TV-14</value>
     </rating>
   </programme>
+  <programme start="20261213140000 +0000" stop="20261213160000 +0000" channel="Vevo Country">
+    <title lang="pl">Top Country Hits</title>
+    <desc lang="pl">The hottest country videos.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261213160000 +0000" stop="20261213170000 +0000" channel="Vevo Country">
+    <title lang="pl">DSCVR Country</title>
+    <desc lang="pl">Videos from new artists that you need to know about now.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261213170000 +0000" stop="20261213180000 +0000" channel="Vevo Country">
+    <title lang="pl">Feel Good Tunes</title>
+    <desc lang="pl">Videos to boost your mood.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261213180000 +0000" stop="20261213190000 +0000" channel="Vevo Country">
+    <title lang="pl">Country Rising</title>
+    <desc lang="pl">Fresh country videos you need to know about.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261213190000 +0000" stop="20261213210000 +0000" channel="Vevo Country">
+    <title lang="pl">Top Country Hits</title>
+    <desc lang="pl">The hottest country videos.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
   <programme start="20261213060000 +0000" stop="20261213070000 +0000" channel="Vevo Hip-Hop">
     <title lang="pl">100% Soul</title>
     <desc lang="pl">Les nouveaux sons et éternels classiques du R&amp;B et de la soul.</desc>
@@ -1087451,6 +1087581,34 @@ Sezon: 2026.</desc>
   <programme start="20261213120000 +0000" stop="20261213130000 +0000" channel="Vevo Hip-Hop">
     <title lang="pl">100% Rap Français</title>
     <desc lang="pl">Le meilleur du rap français.</desc>
+  </programme>
+  <programme start="20261213140000 +0000" stop="20261213150000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">DSCVR New Music</title>
+    <desc lang="pl">Découvrez tous les nouveaux talents de la scène Hip-Hop &amp; R&amp;B francophone.</desc>
+  </programme>
+  <programme start="20261213150000 +0000" stop="20261213160000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">CTRL sessions</title>
+    <desc lang="pl">Ctrl, c'est la série live de Vevo qui met en lumière les meilleurs talents issus de l'univers Rap, Trap, Drill, Jersey, Afrobeats, et bien d'autres encore.</desc>
+  </programme>
+  <programme start="20261213160000 +0000" stop="20261213170000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">100% Hits</title>
+    <desc lang="pl">Les hits incontournables des années 2000 et 2010.</desc>
+  </programme>
+  <programme start="20261213170000 +0000" stop="20261213180000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">Fresh Hits</title>
+    <desc lang="pl">Les sons les plus chauds du moment.</desc>
+  </programme>
+  <programme start="20261213180000 +0000" stop="20261213190000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">Essentiels Rap Français</title>
+    <desc lang="pl">Tous les essentiels du rap français.</desc>
+  </programme>
+  <programme start="20261213190000 +0000" stop="20261213200000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">100% Pop Urbaine</title>
+    <desc lang="pl">Le meilleur de la pop urbaine.</desc>
+  </programme>
+  <programme start="20261213200000 +0000" stop="20261213210000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">Afro Hits</title>
+    <desc lang="pl">De l'Afrobeat à l'Afropop, les clips les plus chauds du moment.</desc>
   </programme>
   <programme start="20261213060000 +0000" stop="20261213080000 +0000" channel="Vevo Pop">
     <title lang="pl">Today's Hits</title>
@@ -1087483,6 +1087641,41 @@ Sezon: 2026.</desc>
   <programme start="20261213110000 +0000" stop="20261213130000 +0000" channel="Vevo Pop">
     <title lang="pl">Coffee &amp; Chill</title>
     <desc lang="pl">The perfect soundtrack to start the day.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261213140000 +0000" stop="20261213160000 +0000" channel="Vevo Pop">
+    <title lang="pl">Today's Hits</title>
+    <desc lang="pl">All the biggest hits.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261213160000 +0000" stop="20261213170000 +0000" channel="Vevo Pop">
+    <title lang="pl">DSCVR Pop</title>
+    <desc lang="pl">Videos from artists on the rise.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261213170000 +0000" stop="20261213180000 +0000" channel="Vevo Pop">
+    <title lang="pl">Viral Hits</title>
+    <desc lang="pl">Videos making noise on social media.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261213180000 +0000" stop="20261213190000 +0000" channel="Vevo Pop">
+    <title lang="pl">Hot New Hits</title>
+    <desc lang="pl">The latest and greatest.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261213190000 +0000" stop="20261213210000 +0000" channel="Vevo Pop">
+    <title lang="pl">Today's Hits</title>
+    <desc lang="pl">All the biggest hits.</desc>
     <rating>
       <value>TV-14</value>
     </rating>
@@ -1088415,7 +1088608,7 @@ Sezon: 2026.</desc>
       <value>7</value>
     </rating>
   </programme>
-  <programme start="20261213072000 +0100" stop="20261213080000 +0100" channel="Show TV">
+  <programme start="20261213072000 +0100" stop="20261213075500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret Trzecia Strona Medalu 1</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1088428,7 +1088621,20 @@ Sezon: 2026.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261213080000 +0100" stop="20261213094500 +0100" channel="Show TV">
+  <programme start="20261213075500 +0100" stop="20261213081000 +0100" channel="Show TV">
+    <title lang="pl">Dziesięć najlepszych</title>
+    <sub-title lang="pl">Najbardziej niezapomniane filmowe randki</sub-title>
+    <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
+    <date>2018</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4104936.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E45</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261213081000 +0100" stop="20261213095500 +0100" channel="Show TV">
     <title lang="pl">Stary Testament</title>
     <desc lang="pl">Król Syrii wygnał Żydów z Ziemi Świętej. Nie mogąc się z tym pogodzić, zbierają oni wojska, by powrócić do Jeruzalem.</desc>
     <credits>
@@ -1088452,7 +1088658,7 @@ Sezon: 2026.</desc>
       <value>3/10</value>
     </star-rating>
   </programme>
-  <programme start="20261213094500 +0100" stop="20261213102500 +0100" channel="Show TV">
+  <programme start="20261213095500 +0100" stop="20261213103500 +0100" channel="Show TV">
     <title lang="pl">Arabela 2</title>
     <sub-title lang="pl">Wycieczka gdzieś indziej</sub-title>
     <desc lang="pl">Córka króla bajek Arabela (Miroslava Šafránková) i jej mąż Petr (Vladimír Dlouhý) wiodą spokojne i szczęśliwe życie. Księżniczka spodziewa się bliźniąt. Jednak ich dawny wróg, czarownik Rumburak (Jiří Lábus), nie daje za wygraną. Zła wiedźma przepowiada mu, że może on przejąć władzę nie tylko w Królestwie Baśni, ale także w świecie ludzi. Czarodziej robi wszystko, by jej wróżba ziściła się. Zamienia szwagra Arabeli, męża jej siostry Xeni (Dagmar Patrasová) w wiatr, by móc poślubić jego małżonkę i zyskać prawa do tronu.</desc>
@@ -1088477,7 +1088683,7 @@ Sezon: 2026.</desc>
       <value>0</value>
     </rating>
   </programme>
-  <programme start="20261213102500 +0100" stop="20261213110500 +0100" channel="Show TV">
+  <programme start="20261213103500 +0100" stop="20261213111500 +0100" channel="Show TV">
     <title lang="pl">Arabela 2</title>
     <sub-title lang="pl">Rumburak kontra Fantomas</sub-title>
     <desc lang="pl">Córka króla bajek Arabela (Miroslava Šafránková) i jej mąż Petr (Vladimír Dlouhý) wiodą spokojne i szczęśliwe życie. Księżniczka spodziewa się bliźniąt. Jednak ich dawny wróg, czarownik Rumburak (Jiří Lábus), nie daje za wygraną. Zła wiedźma przepowiada mu, że może on przejąć władzę nie tylko w Królestwie Baśni, ale także w świecie ludzi. Czarodziej robi wszystko, by jej wróżba ziściła się. Zamienia szwagra Arabeli, męża jej siostry Xeni (Dagmar Patrasová) w wiatr, by móc poślubić jego małżonkę i zyskać prawa do tronu.</desc>
@@ -1088502,7 +1088708,7 @@ Sezon: 2026.</desc>
       <value>0</value>
     </rating>
   </programme>
-  <programme start="20261213110500 +0100" stop="20261213124500 +0100" channel="Show TV">
+  <programme start="20261213111500 +0100" stop="20261213125000 +0100" channel="Show TV">
     <title lang="pl">Jak wyrwać ząb wielorybowi</title>
     <desc lang="pl">Anna (Jana Preissová) jest tancerką baletową, samotnie wychowującą ośmioletniego syna, Vaszka (Tomáš Holý). Mimo że balet zajmuje jej mnóstwo czasu, Anna stara się nie zaniedbywać syna i poświęcać mu wiele uwagi. Chłopiec jest impulsywny i ma głowę pełną pomysłów, które często wprawiają ją w zakłopotanie. Vaszko bardzo kocha matkę i zrobiłby wszystko, by była szczęśliwa, dlatego też postanawia znaleźć dla niej odpowiedniego kandydata na męża. Pewnego dnia za radą gosposi Anna bierze kilka dni wolnego i zabiera syna na wycieczkę w góry. Jednak zaraz po przyjeździe do schroniska okazuje się, że musi wracać do miasta. Kobieta postanawia zostawić Vaszka z dawnym znajomym, Luboszem (František Němec), który jest tam ratownikiem górskim. Mężczyzna spędzając czas z Vaszkiem uświadamia sobie, że chłopiec może być jego synem. Anna jednak temu zaprzecza. Mimo to Lubosz zrobi wszystko, by odzyskać jej miłość i poświęcić się Annie i jej synowi, bez którego nie wyobraża już sobie życia.</desc>
     <credits>
@@ -1088529,7 +1088735,7 @@ Sezon: 2026.</desc>
       <value>7/10</value>
     </star-rating>
   </programme>
-  <programme start="20261213124500 +0100" stop="20261213130000 +0100" channel="Show TV">
+  <programme start="20261213125000 +0100" stop="20261213130500 +0100" channel="Show TV">
     <title lang="pl">Dziesięć najlepszych</title>
     <sub-title lang="pl">Filmy, które przypomną uroki zimy</sub-title>
     <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
@@ -1088542,19 +1088748,19 @@ Sezon: 2026.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261213130000 +0100" stop="20261213133000 +0100" channel="Show TV">
+  <programme start="20261213130500 +0100" stop="20261213133500 +0100" channel="Show TV">
     <title lang="pl">Królewski ślub. Exclusive</title>
     <desc lang="pl">Połączenie relacji z ceremonii oraz informacji o tym, ile kosztuje przygotowanie tego wydarzenia i na co należy zwrócić uwagę podczas jego organizacji. Widzowie dowiedzą się o wpadkach gości.</desc>
     <date>2021</date>
     <category lang="pl">reportaż</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4419740.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028587.jpg" />
     <country lang="pl">"Polska"</country>
     <episode-num system="onscreen">E2</episode-num>
     <rating>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261213133000 +0100" stop="20261213151500 +0100" channel="Show TV">
+  <programme start="20261213133500 +0100" stop="20261213152000 +0100" channel="Show TV">
     <title lang="pl">Parasolki z Cherbourga</title>
     <desc lang="pl">17-letnia Genevieve (Catherine Deneuve) mieszka z owdowiałą matką, która prowadzi w Cherbourgu sklep z parasolami. Dziewczyna jest zakochana w 20-letnim przystojnym, ale biednym, mechaniku samochodowym Guyu (Nino Castelnuovo). Chłopak pragnie się z nią ożenić, ale nie zgadza się na to matka dziewczyny. Uważa, że córka jest za młoda, a chłopak za nisko urodzony. Jednak młodzi nadal się spotykają. Wkrótce Guy zostaje powołany do wojska i wyjeżdża na front do Algierii. Tymczasem samotna Genevieve odkrywa, że jest w ciąży. Bezowocnie czeka na powrót ukochanego. Jej matka namawia ją do ślubu z bogatym Rolandem Cassardem (Marc Michel), który zakochał się w niej od pierwszego wejrzenia i obiecał wychować jej dziecko jak swoje własne. Guy zostaje ranny i wraca do domu. Jednak wtedy Genevieve jest już dawno mężatką. Wyjechała też z miasta. Mężczyzna żeni się z Madeleine (Ellen Farner), która opiekowała się jego zmarłą już ciotką Elise (Mireille Perrey). Korzystając ze spadku Guy otwiera stację obsługi. Po wielu latach Genevieve i Guy spotykają się przypadkowo... Film nagrodzony Złotą Palmą na MFF w Cannes, był nominowany do pięciu Oscarów i Złotego Globu.</desc>
     <credits>
@@ -1088581,7 +1088787,7 @@ Sezon: 2026.</desc>
       <value>7/10</value>
     </star-rating>
   </programme>
-  <programme start="20261213151500 +0100" stop="20261213170500 +0100" channel="Show TV">
+  <programme start="20261213152000 +0100" stop="20261213170500 +0100" channel="Show TV">
     <title lang="pl">Droga na Bali</title>
     <desc lang="pl">Harold Gridley (Bob Hope) i George Cochran (Bing Crosby) chcąc uniknąć przymusowego ślubu uciekają z Australii. Zatrudniają się jako nurkowie głębinowi na służbie u poszukującego zatopionej fortuny księcia South Seasa. Podczas jednej z wypraw, której zwieńczeniem ma być odnalezienie zaginionego skarbu, płyną wraz z całą załogą na Bali. Na wyspie obaj młodzieńcy zakochują się w piękniej miejscowej księżniczce, Lalah (Dorothy Lamour). Zabiegając o jej względy, nie podejrzewają nawet, że w tym samym czasie intrygę przeciwko niej knuje Ken Arok (Murvyn Vye) - dzięki swojemu planowi chce on przejąć kontrolę nad tronem księżniczki.</desc>
     <credits>
@@ -1088608,7 +1088814,20 @@ Sezon: 2026.</desc>
       <value>4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261213170500 +0100" stop="20261213202500 +0100" channel="Show TV">
+  <programme start="20261213170500 +0100" stop="20261213172000 +0100" channel="Show TV">
+    <title lang="pl">Top 13 - ranking gwiazd</title>
+    <sub-title lang="pl">Najbardziej rozchwytywane domy mody podczas 77. edycji Festiwalu Filmowego w Cannes</sub-title>
+    <desc lang="pl">W programie znajdzie się trochę ciekawej wiedzy. Jego idea to: sprawdzanie, prześwietlanie i wybieranie - najlepszych, najgorszych, najbogatszych, najbiedniejszych oraz fascynujących znanych osób.</desc>
+    <date>2021</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4376659.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E113</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261213172000 +0100" stop="20261213204000 +0100" channel="Show TV">
     <title lang="pl">My Fair Lady</title>
     <desc lang="pl">Londyn - epoka edwardiańska. Profesor Henry Higgins (Rex Harrison), specjalizujący się w dziedzinie fonetyki, poznaje uliczną kwiaciarkę Elizę Doolittle (Audrey Hepburn). Uczonego fascynuje akcent dziewczyny, więc sporządza dokładne notatki, czym wzbudza jej lęk i gniew. Jednak następnego dnia Eliza pojawia się w domu profesora i prosi go, by uczył jej poprawnej wymowy. Dzięki doskonałemu językowi dziewczyna ma szansę znaleźć pracę w prawdziwej kwiaciarni. Higgins twierdzi, że dzięki niemu każdy może władać elegancką angielszczyzną, która ukryje jego prawdziwe pochodzenie. Zakłada się więc ze swoim przyjacielem, pułkownikiem Pickeringiem (Wilfrid Hyde-White), że uczyni z nieokrzesanej kwiaciarki prawdziwą damę. Musical w reżyserii George'a Cukora został nagrodzony ośmioma Oscarami, trzema Złotymi Globami, nagrodą Bafta, a także trzema statuetkami włoskiej nagrody David di Donatello. Adaptację sztuki George'a Bernarda Shawa uświetnili m.in. Audrey Hepburn w roli Elizy i Rex Harrison, który wcielił się w postać profesora Higginsa. Twórcy znakomicie oddali charakter gatunku, eksponując zarówno komediowy charakter produkcji, jak i muzyczne walory dzieła. Partie śpiewane kwiaciarki Elizy wykonała Marni Nixon znana z takich filmów jak "Król i ja" czy "West Side Story".</desc>
     <credits>
@@ -1088635,7 +1088854,7 @@ Sezon: 2026.</desc>
       <value>9/10</value>
     </star-rating>
   </programme>
-  <programme start="20261213202500 +0100" stop="20261213230000 +0100" channel="Show TV">
+  <programme start="20261213204000 +0100" stop="20261213231000 +0100" channel="Show TV">
     <title lang="pl">Nocny kowboj</title>
     <desc lang="pl">Naiwny Joe (Jon Voight) z Teksasu zamierza się wzbogacić, sypiając z zamożnymi kobietami. W Nowym Jorku poznaje zepsuty świat. Drobny cwaniaczek, emigrant Ratso (Dustin Hoffman), zostaje jego agentem.</desc>
     <credits>
@@ -1088662,7 +1088881,20 @@ Sezon: 2026.</desc>
       <value>8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261213230000 +0100" stop="20261214011500 +0100" channel="Show TV">
+  <programme start="20261213231000 +0100" stop="20261213232500 +0100" channel="Show TV">
+    <title lang="pl">Dziesięć najlepszych</title>
+    <sub-title lang="pl">Najlepsze filmy erotyczne</sub-title>
+    <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
+    <date>2018</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4104936.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E61</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261213232500 +0100" stop="20261214013500 +0100" channel="Show TV">
     <title lang="pl">Na krańcu świata</title>
     <desc lang="pl">Na skutek przegranego zakładu w grze hazardowej nauczyciel zostaje uwięziony w dystopijnym mieście, zamieszkiwanym przez pijanych i brutalnych mężczyzn. Twierdzą oni, że uczynią go równie agresywnym.</desc>
     <credits>
@@ -1088680,7 +1088912,7 @@ Sezon: 2026.</desc>
     </credits>
     <date>1974</date>
     <category lang="pl">dramat obyczajowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028560.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028574.jpg" />
     <country lang="pl">"Australia","USA","Wielka Brytania"</country>
     <rating>
       <value>18</value>
@@ -1088689,7 +1088921,7 @@ Sezon: 2026.</desc>
       <value>5/10</value>
     </star-rating>
   </programme>
-  <programme start="20261214011500 +0100" stop="20261214031000 +0100" channel="Show TV">
+  <programme start="20261214013500 +0100" stop="20261214032500 +0100" channel="Show TV">
     <title lang="pl">Dziewica wśród żywych trupów</title>
     <desc lang="pl">Christina (Cristine von Blanc) przybywa do Europy. Celem dziewczyny jest malowniczo położony zamek. Ma tam wysłuchać ostatniej woli swojego tragicznie zmarłego ojca. Na miejscu spotyka krewnych, który dotąd nie poznała. Teraz jednak zastępują jej oni rodzinę. Początkowo osierocona młoda kobieta jest zachwycona tym, że nie została całkiem sama. Zmienia zdanie, gdy staje się świadkiem kolejnych niewytłumaczalnych zdarzeń z udziałem mieszkańców zamku. Wówczas zaczyna podejrzewać, że jej bliscy ukrywają pewną mroczną tajemnicę..</desc>
     <credits>
@@ -1088713,7 +1088945,7 @@ Sezon: 2026.</desc>
       <value>4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261214031000 +0100" stop="20261214035000 +0100" channel="Show TV">
+  <programme start="20261214032500 +0100" stop="20261214040500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1088725,7 +1088957,7 @@ Sezon: 2026.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261214035000 +0100" stop="20261214043000 +0100" channel="Show TV">
+  <programme start="20261214040500 +0100" stop="20261214044500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1088737,7 +1088969,7 @@ Sezon: 2026.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261214043000 +0100" stop="20261214051000 +0100" channel="Show TV">
+  <programme start="20261214044500 +0100" stop="20261214052500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1088749,7 +1088981,7 @@ Sezon: 2026.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261214051000 +0100" stop="20261214053500 +0100" channel="Show TV">
+  <programme start="20261214052500 +0100" stop="20261214055000 +0100" channel="Show TV">
     <title lang="pl">Superstars</title>
     <sub-title lang="pl">Leonardo DiCaprio, George Clooney, Robert Redford, Penelope Cruz, Renee Zellweger</sub-title>
     <desc lang="pl">Każdy odcinek to opowieść o drodze do sławy kilku hollywoodzkich gwiazd.</desc>
@@ -1088762,17 +1088994,17 @@ Sezon: 2026.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261214053500 +0100" stop="20261214060000 +0100" channel="Show TV">
-    <title lang="pl">Między gwiazdami</title>
-    <sub-title lang="pl">Tamara Gonzalez Perea - extra</sub-title>
-    <desc lang="pl">Kulisy życia gwiazd i celebrytów. Program prowadzony przez Paulinę Koziejowską przedstawia fascynujące rozmowy, ciekawe spotkani, relacje z ważnych wydarzeń oraz niecodzienne wyznania.</desc>
+  <programme start="20261214055000 +0100" stop="20261214060000 +0100" channel="Show TV">
+    <title lang="pl">Gwiazdy o Gwiazdach</title>
+    <sub-title lang="pl">Brad Pitt</sub-title>
+    <desc lang="pl">Astrolog Samanta próbuje wykryć kosmiczne wpływy, które ujawniają się w świecie gwiazd filmu, telewizji oraz popkultury. Poznaje ich tajemnice, zarówno te związane z życiem prywatnym, jak i zawodowym.</desc>
     <date>2021</date>
     <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5950692.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984440.jpg" />
     <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">E180</episode-num>
+    <episode-num system="onscreen">E5</episode-num>
     <rating>
-      <value>0</value>
+      <value>12</value>
     </rating>
   </programme>
   <programme start="20261214060000 +0100" stop="20261214063000 +0100" channel="Show TV">
@@ -1091117,7 +1091349,7 @@ Hernan mówi sparaliżowanej Beatriz, że cieszy go jej choroba. Oświadcza kobi
       <value>7</value>
     </rating>
   </programme>
-  <programme start="20261213072000 +0000" stop="20261213080000 +0000" channel="Red Carpet">
+  <programme start="20261213072000 +0000" stop="20261213075500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret Trzecia Strona Medalu 1</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1091130,7 +1091362,20 @@ Hernan mówi sparaliżowanej Beatriz, że cieszy go jej choroba. Oświadcza kobi
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261213080000 +0000" stop="20261213094500 +0000" channel="Red Carpet">
+  <programme start="20261213075500 +0000" stop="20261213081000 +0000" channel="Red Carpet">
+    <title lang="pl">Dziesięć najlepszych</title>
+    <sub-title lang="pl">Najbardziej niezapomniane filmowe randki</sub-title>
+    <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
+    <date>2018</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4104936.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E45</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261213081000 +0000" stop="20261213095500 +0000" channel="Red Carpet">
     <title lang="pl">Stary Testament</title>
     <desc lang="pl">Król Syrii wygnał Żydów z Ziemi Świętej. Nie mogąc się z tym pogodzić, zbierają oni wojska, by powrócić do Jeruzalem.</desc>
     <credits>
@@ -1091154,7 +1091399,7 @@ Hernan mówi sparaliżowanej Beatriz, że cieszy go jej choroba. Oświadcza kobi
       <value>3/10</value>
     </star-rating>
   </programme>
-  <programme start="20261213094500 +0000" stop="20261213102500 +0000" channel="Red Carpet">
+  <programme start="20261213095500 +0000" stop="20261213103500 +0000" channel="Red Carpet">
     <title lang="pl">Arabela 2</title>
     <sub-title lang="pl">Wycieczka gdzieś indziej</sub-title>
     <desc lang="pl">Córka króla bajek Arabela (Miroslava Šafránková) i jej mąż Petr (Vladimír Dlouhý) wiodą spokojne i szczęśliwe życie. Księżniczka spodziewa się bliźniąt. Jednak ich dawny wróg, czarownik Rumburak (Jiří Lábus), nie daje za wygraną. Zła wiedźma przepowiada mu, że może on przejąć władzę nie tylko w Królestwie Baśni, ale także w świecie ludzi. Czarodziej robi wszystko, by jej wróżba ziściła się. Zamienia szwagra Arabeli, męża jej siostry Xeni (Dagmar Patrasová) w wiatr, by móc poślubić jego małżonkę i zyskać prawa do tronu.</desc>
@@ -1091179,7 +1091424,7 @@ Hernan mówi sparaliżowanej Beatriz, że cieszy go jej choroba. Oświadcza kobi
       <value>0</value>
     </rating>
   </programme>
-  <programme start="20261213102500 +0000" stop="20261213110500 +0000" channel="Red Carpet">
+  <programme start="20261213103500 +0000" stop="20261213111500 +0000" channel="Red Carpet">
     <title lang="pl">Arabela 2</title>
     <sub-title lang="pl">Rumburak kontra Fantomas</sub-title>
     <desc lang="pl">Córka króla bajek Arabela (Miroslava Šafránková) i jej mąż Petr (Vladimír Dlouhý) wiodą spokojne i szczęśliwe życie. Księżniczka spodziewa się bliźniąt. Jednak ich dawny wróg, czarownik Rumburak (Jiří Lábus), nie daje za wygraną. Zła wiedźma przepowiada mu, że może on przejąć władzę nie tylko w Królestwie Baśni, ale także w świecie ludzi. Czarodziej robi wszystko, by jej wróżba ziściła się. Zamienia szwagra Arabeli, męża jej siostry Xeni (Dagmar Patrasová) w wiatr, by móc poślubić jego małżonkę i zyskać prawa do tronu.</desc>
@@ -1091204,7 +1091449,7 @@ Hernan mówi sparaliżowanej Beatriz, że cieszy go jej choroba. Oświadcza kobi
       <value>0</value>
     </rating>
   </programme>
-  <programme start="20261213110500 +0000" stop="20261213124500 +0000" channel="Red Carpet">
+  <programme start="20261213111500 +0000" stop="20261213125000 +0000" channel="Red Carpet">
     <title lang="pl">Jak wyrwać ząb wielorybowi</title>
     <desc lang="pl">Anna (Jana Preissová) jest tancerką baletową, samotnie wychowującą ośmioletniego syna, Vaszka (Tomáš Holý). Mimo że balet zajmuje jej mnóstwo czasu, Anna stara się nie zaniedbywać syna i poświęcać mu wiele uwagi. Chłopiec jest impulsywny i ma głowę pełną pomysłów, które często wprawiają ją w zakłopotanie. Vaszko bardzo kocha matkę i zrobiłby wszystko, by była szczęśliwa, dlatego też postanawia znaleźć dla niej odpowiedniego kandydata na męża. Pewnego dnia za radą gosposi Anna bierze kilka dni wolnego i zabiera syna na wycieczkę w góry. Jednak zaraz po przyjeździe do schroniska okazuje się, że musi wracać do miasta. Kobieta postanawia zostawić Vaszka z dawnym znajomym, Luboszem (František Němec), który jest tam ratownikiem górskim. Mężczyzna spędzając czas z Vaszkiem uświadamia sobie, że chłopiec może być jego synem. Anna jednak temu zaprzecza. Mimo to Lubosz zrobi wszystko, by odzyskać jej miłość i poświęcić się Annie i jej synowi, bez którego nie wyobraża już sobie życia.</desc>
     <credits>
@@ -1091231,7 +1091476,7 @@ Hernan mówi sparaliżowanej Beatriz, że cieszy go jej choroba. Oświadcza kobi
       <value>7/10</value>
     </star-rating>
   </programme>
-  <programme start="20261213124500 +0000" stop="20261213130000 +0000" channel="Red Carpet">
+  <programme start="20261213125000 +0000" stop="20261213130500 +0000" channel="Red Carpet">
     <title lang="pl">Dziesięć najlepszych</title>
     <sub-title lang="pl">Filmy, które przypomną uroki zimy</sub-title>
     <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
@@ -1091244,19 +1091489,19 @@ Hernan mówi sparaliżowanej Beatriz, że cieszy go jej choroba. Oświadcza kobi
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261213130000 +0000" stop="20261213133000 +0000" channel="Red Carpet">
+  <programme start="20261213130500 +0000" stop="20261213133500 +0000" channel="Red Carpet">
     <title lang="pl">Królewski ślub. Exclusive</title>
     <desc lang="pl">Połączenie relacji z ceremonii oraz informacji o tym, ile kosztuje przygotowanie tego wydarzenia i na co należy zwrócić uwagę podczas jego organizacji. Widzowie dowiedzą się o wpadkach gości.</desc>
     <date>2021</date>
     <category lang="pl">reportaż</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4419740.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028587.jpg" />
     <country lang="pl">"Polska"</country>
     <episode-num system="onscreen">E2</episode-num>
     <rating>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261213133000 +0000" stop="20261213151500 +0000" channel="Red Carpet">
+  <programme start="20261213133500 +0000" stop="20261213152000 +0000" channel="Red Carpet">
     <title lang="pl">Parasolki z Cherbourga</title>
     <desc lang="pl">17-letnia Genevieve (Catherine Deneuve) mieszka z owdowiałą matką, która prowadzi w Cherbourgu sklep z parasolami. Dziewczyna jest zakochana w 20-letnim przystojnym, ale biednym, mechaniku samochodowym Guyu (Nino Castelnuovo). Chłopak pragnie się z nią ożenić, ale nie zgadza się na to matka dziewczyny. Uważa, że córka jest za młoda, a chłopak za nisko urodzony. Jednak młodzi nadal się spotykają. Wkrótce Guy zostaje powołany do wojska i wyjeżdża na front do Algierii. Tymczasem samotna Genevieve odkrywa, że jest w ciąży. Bezowocnie czeka na powrót ukochanego. Jej matka namawia ją do ślubu z bogatym Rolandem Cassardem (Marc Michel), który zakochał się w niej od pierwszego wejrzenia i obiecał wychować jej dziecko jak swoje własne. Guy zostaje ranny i wraca do domu. Jednak wtedy Genevieve jest już dawno mężatką. Wyjechała też z miasta. Mężczyzna żeni się z Madeleine (Ellen Farner), która opiekowała się jego zmarłą już ciotką Elise (Mireille Perrey). Korzystając ze spadku Guy otwiera stację obsługi. Po wielu latach Genevieve i Guy spotykają się przypadkowo... Film nagrodzony Złotą Palmą na MFF w Cannes, był nominowany do pięciu Oscarów i Złotego Globu.</desc>
     <credits>
@@ -1091283,7 +1091528,7 @@ Hernan mówi sparaliżowanej Beatriz, że cieszy go jej choroba. Oświadcza kobi
       <value>7/10</value>
     </star-rating>
   </programme>
-  <programme start="20261213151500 +0000" stop="20261213170500 +0000" channel="Red Carpet">
+  <programme start="20261213152000 +0000" stop="20261213170500 +0000" channel="Red Carpet">
     <title lang="pl">Droga na Bali</title>
     <desc lang="pl">Harold Gridley (Bob Hope) i George Cochran (Bing Crosby) chcąc uniknąć przymusowego ślubu uciekają z Australii. Zatrudniają się jako nurkowie głębinowi na służbie u poszukującego zatopionej fortuny księcia South Seasa. Podczas jednej z wypraw, której zwieńczeniem ma być odnalezienie zaginionego skarbu, płyną wraz z całą załogą na Bali. Na wyspie obaj młodzieńcy zakochują się w piękniej miejscowej księżniczce, Lalah (Dorothy Lamour). Zabiegając o jej względy, nie podejrzewają nawet, że w tym samym czasie intrygę przeciwko niej knuje Ken Arok (Murvyn Vye) - dzięki swojemu planowi chce on przejąć kontrolę nad tronem księżniczki.</desc>
     <credits>
@@ -1091310,7 +1091555,20 @@ Hernan mówi sparaliżowanej Beatriz, że cieszy go jej choroba. Oświadcza kobi
       <value>4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261213170500 +0000" stop="20261213202500 +0000" channel="Red Carpet">
+  <programme start="20261213170500 +0000" stop="20261213172000 +0000" channel="Red Carpet">
+    <title lang="pl">Top 13 - ranking gwiazd</title>
+    <sub-title lang="pl">Najbardziej rozchwytywane domy mody podczas 77. edycji Festiwalu Filmowego w Cannes</sub-title>
+    <desc lang="pl">W programie znajdzie się trochę ciekawej wiedzy. Jego idea to: sprawdzanie, prześwietlanie i wybieranie - najlepszych, najgorszych, najbogatszych, najbiedniejszych oraz fascynujących znanych osób.</desc>
+    <date>2021</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4376659.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E113</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261213172000 +0000" stop="20261213204000 +0000" channel="Red Carpet">
     <title lang="pl">My Fair Lady</title>
     <desc lang="pl">Londyn - epoka edwardiańska. Profesor Henry Higgins (Rex Harrison), specjalizujący się w dziedzinie fonetyki, poznaje uliczną kwiaciarkę Elizę Doolittle (Audrey Hepburn). Uczonego fascynuje akcent dziewczyny, więc sporządza dokładne notatki, czym wzbudza jej lęk i gniew. Jednak następnego dnia Eliza pojawia się w domu profesora i prosi go, by uczył jej poprawnej wymowy. Dzięki doskonałemu językowi dziewczyna ma szansę znaleźć pracę w prawdziwej kwiaciarni. Higgins twierdzi, że dzięki niemu każdy może władać elegancką angielszczyzną, która ukryje jego prawdziwe pochodzenie. Zakłada się więc ze swoim przyjacielem, pułkownikiem Pickeringiem (Wilfrid Hyde-White), że uczyni z nieokrzesanej kwiaciarki prawdziwą damę. Musical w reżyserii George'a Cukora został nagrodzony ośmioma Oscarami, trzema Złotymi Globami, nagrodą Bafta, a także trzema statuetkami włoskiej nagrody David di Donatello. Adaptację sztuki George'a Bernarda Shawa uświetnili m.in. Audrey Hepburn w roli Elizy i Rex Harrison, który wcielił się w postać profesora Higginsa. Twórcy znakomicie oddali charakter gatunku, eksponując zarówno komediowy charakter produkcji, jak i muzyczne walory dzieła. Partie śpiewane kwiaciarki Elizy wykonała Marni Nixon znana z takich filmów jak "Król i ja" czy "West Side Story".</desc>
     <credits>
@@ -1091337,7 +1091595,7 @@ Hernan mówi sparaliżowanej Beatriz, że cieszy go jej choroba. Oświadcza kobi
       <value>9/10</value>
     </star-rating>
   </programme>
-  <programme start="20261213202500 +0000" stop="20261213230000 +0000" channel="Red Carpet">
+  <programme start="20261213204000 +0000" stop="20261213231000 +0000" channel="Red Carpet">
     <title lang="pl">Nocny kowboj</title>
     <desc lang="pl">Naiwny Joe (Jon Voight) z Teksasu zamierza się wzbogacić, sypiając z zamożnymi kobietami. W Nowym Jorku poznaje zepsuty świat. Drobny cwaniaczek, emigrant Ratso (Dustin Hoffman), zostaje jego agentem.</desc>
     <credits>
@@ -1091364,7 +1091622,20 @@ Hernan mówi sparaliżowanej Beatriz, że cieszy go jej choroba. Oświadcza kobi
       <value>8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261213230000 +0000" stop="20261214011500 +0000" channel="Red Carpet">
+  <programme start="20261213231000 +0000" stop="20261213232500 +0000" channel="Red Carpet">
+    <title lang="pl">Dziesięć najlepszych</title>
+    <sub-title lang="pl">Najlepsze filmy erotyczne</sub-title>
+    <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
+    <date>2018</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4104936.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E61</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261213232500 +0000" stop="20261214013500 +0000" channel="Red Carpet">
     <title lang="pl">Na krańcu świata</title>
     <desc lang="pl">Na skutek przegranego zakładu w grze hazardowej nauczyciel zostaje uwięziony w dystopijnym mieście, zamieszkiwanym przez pijanych i brutalnych mężczyzn. Twierdzą oni, że uczynią go równie agresywnym.</desc>
     <credits>
@@ -1091382,7 +1091653,7 @@ Hernan mówi sparaliżowanej Beatriz, że cieszy go jej choroba. Oświadcza kobi
     </credits>
     <date>1974</date>
     <category lang="pl">dramat obyczajowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028560.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028574.jpg" />
     <country lang="pl">"Australia","USA","Wielka Brytania"</country>
     <rating>
       <value>18</value>
@@ -1091391,7 +1091662,7 @@ Hernan mówi sparaliżowanej Beatriz, że cieszy go jej choroba. Oświadcza kobi
       <value>5/10</value>
     </star-rating>
   </programme>
-  <programme start="20261214011500 +0000" stop="20261214031000 +0000" channel="Red Carpet">
+  <programme start="20261214013500 +0000" stop="20261214032500 +0000" channel="Red Carpet">
     <title lang="pl">Dziewica wśród żywych trupów</title>
     <desc lang="pl">Christina (Cristine von Blanc) przybywa do Europy. Celem dziewczyny jest malowniczo położony zamek. Ma tam wysłuchać ostatniej woli swojego tragicznie zmarłego ojca. Na miejscu spotyka krewnych, który dotąd nie poznała. Teraz jednak zastępują jej oni rodzinę. Początkowo osierocona młoda kobieta jest zachwycona tym, że nie została całkiem sama. Zmienia zdanie, gdy staje się świadkiem kolejnych niewytłumaczalnych zdarzeń z udziałem mieszkańców zamku. Wówczas zaczyna podejrzewać, że jej bliscy ukrywają pewną mroczną tajemnicę..</desc>
     <credits>
@@ -1091415,7 +1091686,7 @@ Hernan mówi sparaliżowanej Beatriz, że cieszy go jej choroba. Oświadcza kobi
       <value>4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261214031000 +0000" stop="20261214035000 +0000" channel="Red Carpet">
+  <programme start="20261214032500 +0000" stop="20261214040500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1091427,7 +1091698,7 @@ Hernan mówi sparaliżowanej Beatriz, że cieszy go jej choroba. Oświadcza kobi
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261214035000 +0000" stop="20261214043000 +0000" channel="Red Carpet">
+  <programme start="20261214040500 +0000" stop="20261214044500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1091439,7 +1091710,7 @@ Hernan mówi sparaliżowanej Beatriz, że cieszy go jej choroba. Oświadcza kobi
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261214043000 +0000" stop="20261214051000 +0000" channel="Red Carpet">
+  <programme start="20261214044500 +0000" stop="20261214052500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1091451,7 +1091722,7 @@ Hernan mówi sparaliżowanej Beatriz, że cieszy go jej choroba. Oświadcza kobi
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261214051000 +0000" stop="20261214053500 +0000" channel="Red Carpet">
+  <programme start="20261214052500 +0000" stop="20261214055000 +0000" channel="Red Carpet">
     <title lang="pl">Superstars</title>
     <sub-title lang="pl">Leonardo DiCaprio, George Clooney, Robert Redford, Penelope Cruz, Renee Zellweger</sub-title>
     <desc lang="pl">Każdy odcinek to opowieść o drodze do sławy kilku hollywoodzkich gwiazd.</desc>
@@ -1091464,17 +1091735,17 @@ Hernan mówi sparaliżowanej Beatriz, że cieszy go jej choroba. Oświadcza kobi
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261214053500 +0000" stop="20261214060000 +0000" channel="Red Carpet">
-    <title lang="pl">Między gwiazdami</title>
-    <sub-title lang="pl">Tamara Gonzalez Perea - extra</sub-title>
-    <desc lang="pl">Kulisy życia gwiazd i celebrytów. Program prowadzony przez Paulinę Koziejowską przedstawia fascynujące rozmowy, ciekawe spotkani, relacje z ważnych wydarzeń oraz niecodzienne wyznania.</desc>
+  <programme start="20261214055000 +0000" stop="20261214060000 +0000" channel="Red Carpet">
+    <title lang="pl">Gwiazdy o Gwiazdach</title>
+    <sub-title lang="pl">Brad Pitt</sub-title>
+    <desc lang="pl">Astrolog Samanta próbuje wykryć kosmiczne wpływy, które ujawniają się w świecie gwiazd filmu, telewizji oraz popkultury. Poznaje ich tajemnice, zarówno te związane z życiem prywatnym, jak i zawodowym.</desc>
     <date>2021</date>
     <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5950692.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984440.jpg" />
     <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">E180</episode-num>
+    <episode-num system="onscreen">E5</episode-num>
     <rating>
-      <value>0</value>
+      <value>12</value>
     </rating>
   </programme>
   <programme start="20261214060000 +0000" stop="20261214063000 +0000" channel="Red Carpet">
