@@ -1094639,101 +1094639,158 @@ Sezon: 2026/27.</desc>
     <date>2026</date>
     <episode-num system="onscreen">S2</episode-num>
   </programme>
-  <programme start="20261218105000 +0100" stop="20261218115000 +0100" channel="Super Express">
+  <programme start="20261218105000 +0100" stop="20261218115500 +0100" channel="Super Express">
     <title lang="pl">PORANNY RING</title>
     <date>2026</date>
     <episode-num system="onscreen">S2</episode-num>
   </programme>
-  <programme start="20261218115000 +0100" stop="20261218132500 +0100" channel="Super Express">
+  <programme start="20261218115500 +0100" stop="20261218132000 +0100" channel="Super Express">
     <title lang="pl">EXPRESS BIEDRZYCKIEJ</title>
     <desc lang="pl">Express Biedrzyckiej to serwis publicystyczno - informacyjny przedstawiający najważniejsze wydarzenia polityczne w kraju i za granicą.</desc>
     <date>2026</date>
     <episode-num system="onscreen">S3</episode-num>
   </programme>
-  <programme start="20261218132500 +0100" stop="20261218140500 +0100" channel="Super Express">
+  <programme start="20261218132000 +0100" stop="20261218140000 +0100" channel="Super Express">
     <title lang="pl">ALFABET MILLERA NA ŻYWO</title>
     <date>2026</date>
     <episode-num system="onscreen">S2</episode-num>
   </programme>
-  <programme start="20261218140500 +0100" stop="20261218151000 +0100" channel="Super Express">
+  <programme start="20261218140000 +0100" stop="20261218151000 +0100" channel="Super Express">
     <title lang="pl">RISERCZ</title>
     <desc lang="pl">Znani publicyści - Joanna Miziołek i Łukasz Warzecha co tydzień podsumują najważniejsze i najgorętsze wydarzenia społeczno-polityczne. Bezkompromisowo, krytycznie i ironicznie będą też recenzować postaci życia publicznego, tworząc autorską Ligę Porażek.</desc>
     <date>2026</date>
     <episode-num system="onscreen">S2</episode-num>
   </programme>
-  <programme start="20261218151000 +0100" stop="20261218172000 +0100" channel="Super Express">
+  <programme start="20261218151000 +0100" stop="20261218171500 +0100" channel="Super Express">
     <title lang="pl">NOCNA ZMIANA</title>
     <desc lang="pl">Co tydzień autorzy komentują bieżące wydarzenia polityczne, analizują zachodzące zmiany i dzielą się opiniami na najważniejsze tematy.</desc>
     <date>2026</date>
   </programme>
-  <programme start="20261218172000 +0100" stop="20261218173500 +0100" channel="Super Express">
-    <title lang="pl">KOMMENTERY</title>
-    <desc lang="pl">Doświadczony dziennikarz Adam Feder pyta przechodniów o aktualne tematy polityczne, społeczne i kulturowe.</desc>
-    <date>2026</date>
-  </programme>
-  <programme start="20261218173500 +0100" stop="20261218184500 +0100" channel="Super Express">
-    <title lang="pl">DUDEK O POLITYCE</title>
-    <desc lang="pl">Antoni Dudek analizuje najważniejsze wydarzenia polityczne w Polsce i na świecie, przybliżając widzom mechanizmy decyzyjne oraz wpływ polityki na codzienne życie.</desc>
-    <date>2026</date>
-    <episode-num system="onscreen">S2</episode-num>
-  </programme>
-  <programme start="20261218184500 +0100" stop="20261218193500 +0100" channel="Super Express">
+  <programme start="20261218171500 +0100" stop="20261218180500 +0100" channel="Super Express">
     <title lang="pl">WARZECHA KONTRA</title>
     <desc lang="pl">Program, dzięki, któremu będziesz na bieżąco z informacjami ze Świata. Usłyszysz opinie cenionych specjalistów w danej dziedzinie. Nie zabraknie również zaciętych dyskusji i ostrej wymiany zdań.</desc>
     <date>2026</date>
     <episode-num system="onscreen">S3</episode-num>
   </programme>
-  <programme start="20261218193500 +0100" stop="20261218204000 +0100" channel="Super Express">
-    <title lang="pl">PORANNY RING</title>
-    <date>2026</date>
-    <episode-num system="onscreen">S2</episode-num>
-  </programme>
-  <programme start="20261218204000 +0100" stop="20261218205500 +0100" channel="Super Express">
+  <programme start="20261218180500 +0100" stop="20261218182000 +0100" channel="Super Express">
     <title lang="pl">KOMMENTERY</title>
     <desc lang="pl">Doświadczony dziennikarz Adam Feder pyta przechodniów o aktualne tematy polityczne, społeczne i kulturowe.</desc>
     <date>2026</date>
   </programme>
-  <programme start="20261218205500 +0100" stop="20261218220500 +0100" channel="Super Express">
+  <programme start="20261218182000 +0100" stop="20261218193000 +0100" channel="Super Express">
     <title lang="pl">DUDEK O POLITYCE</title>
     <desc lang="pl">Antoni Dudek analizuje najważniejsze wydarzenia polityczne w Polsce i na świecie, przybliżając widzom mechanizmy decyzyjne oraz wpływ polityki na codzienne życie.</desc>
     <date>2026</date>
     <episode-num system="onscreen">S2</episode-num>
   </programme>
-  <programme start="20261218220500 +0100" stop="20261218233500 +0100" channel="Super Express">
+  <programme start="20261218193000 +0100" stop="20261218203500 +0100" channel="Super Express">
+    <title lang="pl">PORANNY RING</title>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20261218203500 +0100" stop="20261218205000 +0100" channel="Super Express">
+    <title lang="pl">KOMMENTERY</title>
+    <desc lang="pl">Doświadczony dziennikarz Adam Feder pyta przechodniów o aktualne tematy polityczne, społeczne i kulturowe.</desc>
+    <date>2026</date>
+  </programme>
+  <programme start="20261218205000 +0100" stop="20261218220000 +0100" channel="Super Express">
+    <title lang="pl">DUDEK O POLITYCE</title>
+    <desc lang="pl">Antoni Dudek analizuje najważniejsze wydarzenia polityczne w Polsce i na świecie, przybliżając widzom mechanizmy decyzyjne oraz wpływ polityki na codzienne życie.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20261218220000 +0100" stop="20261218232500 +0100" channel="Super Express">
     <title lang="pl">EXPRESS BIEDRZYCKIEJ</title>
     <desc lang="pl">Express Biedrzyckiej to serwis publicystyczno - informacyjny przedstawiający najważniejsze wydarzenia polityczne w kraju i za granicą.</desc>
     <date>2026</date>
     <episode-num system="onscreen">S3</episode-num>
   </programme>
-  <programme start="20261218233500 +0100" stop="20261218234500 +0100" channel="Super Express">
+  <programme start="20261218232500 +0100" stop="20261218233500 +0100" channel="Super Express">
     <title lang="pl">POKÓJ ZBRODNI</title>
     <desc lang="pl">Bartosz Wojsa przedstawia wstrząsające sprawy kryminalne z Polski w programie Pokój zbrodni.</desc>
     <date>2026</date>
     <episode-num system="onscreen">S2</episode-num>
   </programme>
-  <programme start="20261218234500 +0100" stop="20261219000000 +0100" channel="Super Express">
+  <programme start="20261218233500 +0100" stop="20261218235000 +0100" channel="Super Express">
     <title lang="pl">KOMMENTERY</title>
     <desc lang="pl">Doświadczony dziennikarz Adam Feder pyta przechodniów o aktualne tematy polityczne, społeczne i kulturowe.</desc>
     <date>2026</date>
   </programme>
-  <programme start="20261219000000 +0100" stop="20261219005500 +0100" channel="Super Express">
+  <programme start="20261218235000 +0100" stop="20261219005000 +0100" channel="Super Express">
     <title lang="pl">NAJSZTUB PYTA</title>
     <desc lang="pl">Piotr Najsztub co tydzień zapraszać będzie swoich gości na pogłębioną rozmowę o polityce, wyzwaniach współczesności i czekającej nas przyszłości.</desc>
     <date>2025</date>
     <episode-num system="onscreen">E54</episode-num>
   </programme>
-  <programme start="20261219005500 +0100" stop="20261219021000 +0100" channel="Super Express">
+  <programme start="20261219005000 +0100" stop="20261219020000 +0100" channel="Super Express">
     <title lang="pl">Co nas czeka?</title>
     <desc lang="pl">Cykl wywiadów z ekspertami, dziennikarzami i pasjonatami otwierający widzowi świat, który może być dla niego zupełnie obcy.</desc>
     <date>2024</date>
     <episode-num system="onscreen">S1E54</episode-num>
   </programme>
-  <programme start="20261219021000 +0100" stop="20261219022000 +0100" channel="Super Express">
+  <programme start="20261219020000 +0100" stop="20261219021500 +0100" channel="Super Express">
+    <title lang="pl">POKÓJ ZBRODNI</title>
+    <desc lang="pl">Bartosz Wojsa przedstawia wstrząsające sprawy kryminalne z Polski w programie Pokój zbrodni.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20261219021500 +0100" stop="20261219023000 +0100" channel="Super Express">
     <title lang="pl">KOMMENTERY</title>
     <desc lang="pl">Doświadczony dziennikarz Adam Feder pyta przechodniów o aktualne tematy polityczne, społeczne i kulturowe.</desc>
     <date>2026</date>
   </programme>
-  <programme start="20261219022000 +0100" stop="20261219035500 +0100" channel="Super Express">
+  <programme start="20261219023000 +0100" stop="20261219035500 +0100" channel="Super Express">
+    <title lang="pl">EXPRESS BIEDRZYCKIEJ</title>
+    <desc lang="pl">Express Biedrzyckiej to serwis publicystyczno - informacyjny przedstawiający najważniejsze wydarzenia polityczne w kraju i za granicą.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S3</episode-num>
+  </programme>
+  <programme start="20261219040000 +0100" stop="20261219052000 +0100" channel="Super Express">
+    <title lang="pl">EXPRESS BIEDRZYCKIEJ</title>
+    <desc lang="pl">Express Biedrzyckiej to serwis publicystyczno - informacyjny przedstawiający najważniejsze wydarzenia polityczne w kraju i za granicą.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S3</episode-num>
+  </programme>
+  <programme start="20261219052000 +0100" stop="20261219063500 +0100" channel="Super Express">
+    <title lang="pl">EXPRESS BIEDRZYCKIEJ</title>
+    <desc lang="pl">Express Biedrzyckiej to serwis publicystyczno - informacyjny przedstawiający najważniejsze wydarzenia polityczne w kraju i za granicą.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S3</episode-num>
+  </programme>
+  <programme start="20261219063500 +0100" stop="20261219080500 +0100" channel="Super Express">
+    <title lang="pl">EXPRESS BIEDRZYCKIEJ</title>
+    <desc lang="pl">Express Biedrzyckiej to serwis publicystyczno - informacyjny przedstawiający najważniejsze wydarzenia polityczne w kraju i za granicą.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S3</episode-num>
+  </programme>
+  <programme start="20261219080500 +0100" stop="20261219085500 +0100" channel="Super Express">
+    <title lang="pl">WARZECHA KONTRA</title>
+    <desc lang="pl">Program, dzięki, któremu będziesz na bieżąco z informacjami ze Świata. Usłyszysz opinie cenionych specjalistów w danej dziedzinie. Nie zabraknie również zaciętych dyskusji i ostrej wymiany zdań.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S3</episode-num>
+  </programme>
+  <programme start="20261219085500 +0100" stop="20261219100500 +0100" channel="Super Express">
+    <title lang="pl">PORANNY RING</title>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20261219100500 +0100" stop="20261219111000 +0100" channel="Super Express">
+    <title lang="pl">PORANNY RING</title>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20261219111000 +0100" stop="20261219121000 +0100" channel="Super Express">
+    <title lang="pl">SUPER RING</title>
+    <desc lang="pl">Artur Jarząbek zaprasza do studia ekspertów oraz gości, by wspólnie przeanalizować najnowsze informacje wpływające na codzienne życie widzów.</desc>
+    <date>2026</date>
+  </programme>
+  <programme start="20261219121000 +0100" stop="20261219132000 +0100" channel="Super Express">
+    <title lang="pl">DUDEK O POLITYCE</title>
+    <desc lang="pl">Antoni Dudek analizuje najważniejsze wydarzenia polityczne w Polsce i na świecie, przybliżając widzom mechanizmy decyzyjne oraz wpływ polityki na codzienne życie.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20261219132000 +0100" stop="20261219145000 +0100" channel="Super Express">
     <title lang="pl">EXPRESS BIEDRZYCKIEJ</title>
     <desc lang="pl">Express Biedrzyckiej to serwis publicystyczno - informacyjny przedstawiający najważniejsze wydarzenia polityczne w kraju i za granicą.</desc>
     <date>2026</date>
@@ -1095531,6 +1095588,34 @@ Sezon: 2026/27.</desc>
     <title lang="pl">Feel-Good Classics</title>
     <desc lang="pl">Uplifting anthems to brighten your day.</desc>
   </programme>
+  <programme start="20261218140000 +0000" stop="20261218150000 +0000" channel="Vevo 80s">
+    <title lang="pl">Rock Gods</title>
+    <desc lang="pl">Punk, Power Pop, Prog and everything in between.</desc>
+  </programme>
+  <programme start="20261218150000 +0000" stop="20261218160000 +0000" channel="Vevo 80s">
+    <title lang="pl">Sounds of the Seventies</title>
+    <desc lang="pl">From funk to punk, the Me Decade had a song for everyone.</desc>
+  </programme>
+  <programme start="20261218160000 +0000" stop="20261218170000 +0000" channel="Vevo 80s">
+    <title lang="pl">Soul City</title>
+    <desc lang="pl">Artists that had everyone movin' and groovin' in the '70s &amp; '80s.</desc>
+  </programme>
+  <programme start="20261218170000 +0000" stop="20261218180000 +0000" channel="Vevo 80s">
+    <title lang="pl">Classic Divas</title>
+    <desc lang="pl">Channel your inner diva with those icons from the 70s &amp; 80s.</desc>
+  </programme>
+  <programme start="20261218180000 +0000" stop="20261218190000 +0000" channel="Vevo 80s">
+    <title lang="pl">Love it Live: '70s &amp; '80s</title>
+    <desc lang="pl">Watch legendary artists on stage during their hottest moment.</desc>
+  </programme>
+  <programme start="20261218190000 +0000" stop="20261218200000 +0000" channel="Vevo 80s">
+    <title lang="pl">Ultimate Hits</title>
+    <desc lang="pl">Unforgettable hits from the '70s &amp; '80s.</desc>
+  </programme>
+  <programme start="20261218200000 +0000" stop="20261218210000 +0000" channel="Vevo 80s">
+    <title lang="pl">British Legends</title>
+    <desc lang="pl">The most influential music icons of the '70s &amp; '80s.</desc>
+  </programme>
   <programme start="20261217060000 +0000" stop="20261217070000 +0000" channel="Vevo 90s">
     <title lang="pl">Slow Jams</title>
     <desc lang="pl">Nuthin' but slow jams.</desc>
@@ -1095614,6 +1095699,34 @@ Sezon: 2026/27.</desc>
   <programme start="20261218120000 +0000" stop="20261218130000 +0000" channel="Vevo 90s">
     <title lang="pl">Live from the '90s</title>
     <desc lang="pl">Performances from one-hit wonders to the biggest superstars of the decade.</desc>
+  </programme>
+  <programme start="20261218140000 +0000" stop="20261218150000 +0000" channel="Vevo 90s">
+    <title lang="pl">Boy vs Girl Bands</title>
+    <desc lang="pl">We're going toe-to-toe with the top boy &amp; girl bands of both decades.</desc>
+  </programme>
+  <programme start="20261218150000 +0000" stop="20261218160000 +0000" channel="Vevo 90s">
+    <title lang="pl">Feel Good Favourites</title>
+    <desc lang="pl">Let the good vibes flow with these feel good classics.</desc>
+  </programme>
+  <programme start="20261218160000 +0000" stop="20261218170000 +0000" channel="Vevo 90s">
+    <title lang="pl">R&amp;B Throwback</title>
+    <desc lang="pl">Your finest R&amp;B videos.</desc>
+  </programme>
+  <programme start="20261218170000 +0000" stop="20261218180000 +0000" channel="Vevo 90s">
+    <title lang="pl">'90s UK Number Ones</title>
+    <desc lang="pl">Every UK Number 1 from the '90s.</desc>
+  </programme>
+  <programme start="20261218180000 +0000" stop="20261218190000 +0000" channel="Vevo 90s">
+    <title lang="pl">'00s UK Number Ones</title>
+    <desc lang="pl">Every UK Number 1 from the '00s.</desc>
+  </programme>
+  <programme start="20261218190000 +0000" stop="20261218200000 +0000" channel="Vevo 90s">
+    <title lang="pl">Non-Stop Hits</title>
+    <desc lang="pl">Biggest hits from both decades.</desc>
+  </programme>
+  <programme start="20261218200000 +0000" stop="20261218210000 +0000" channel="Vevo 90s">
+    <title lang="pl">Y2K Party Essentials</title>
+    <desc lang="pl">Party to the biggest hits of the 2000s.</desc>
   </programme>
   <programme start="20261217060000 +0000" stop="20261217070000 +0000" channel="Vevo Country">
     <title lang="pl">Country Rising</title>
@@ -1095727,6 +1095840,41 @@ Sezon: 2026/27.</desc>
       <value>TV-14</value>
     </rating>
   </programme>
+  <programme start="20261218140000 +0000" stop="20261218160000 +0000" channel="Vevo Country">
+    <title lang="pl">Top Country Hits</title>
+    <desc lang="pl">The hottest country videos.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261218160000 +0000" stop="20261218170000 +0000" channel="Vevo Country">
+    <title lang="pl">DSCVR Country</title>
+    <desc lang="pl">Videos from new artists that you need to know about now.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261218170000 +0000" stop="20261218180000 +0000" channel="Vevo Country">
+    <title lang="pl">Feel Good Tunes</title>
+    <desc lang="pl">Videos to boost your mood.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261218180000 +0000" stop="20261218190000 +0000" channel="Vevo Country">
+    <title lang="pl">Country Rising</title>
+    <desc lang="pl">Fresh country videos you need to know about.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261218190000 +0000" stop="20261218210000 +0000" channel="Vevo Country">
+    <title lang="pl">Top Country Hits</title>
+    <desc lang="pl">The hottest country videos.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
   <programme start="20261217060000 +0000" stop="20261217070000 +0000" channel="Vevo Hip-Hop">
     <title lang="pl">100% Soul</title>
     <desc lang="pl">Les nouveaux sons et éternels classiques du R&amp;B et de la soul.</desc>
@@ -1095814,6 +1095962,30 @@ Sezon: 2026/27.</desc>
   <programme start="20261218120000 +0000" stop="20261218130000 +0000" channel="Vevo Hip-Hop">
     <title lang="pl">100% Rap Français</title>
     <desc lang="pl">Le meilleur du rap français.</desc>
+  </programme>
+  <programme start="20261218140000 +0000" stop="20261218150000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">DSCVR New Music</title>
+    <desc lang="pl">Découvrez tous les nouveaux talents de la scène Hip-Hop &amp; R&amp;B francophone.</desc>
+  </programme>
+  <programme start="20261218150000 +0000" stop="20261218160000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">CTRL sessions</title>
+    <desc lang="pl">Ctrl, c'est la série live de Vevo qui met en lumière les meilleurs talents issus de l'univers Rap, Trap, Drill, Jersey, Afrobeats, et bien d'autres encore.</desc>
+  </programme>
+  <programme start="20261218160000 +0000" stop="20261218170000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">100% Hits</title>
+    <desc lang="pl">Les hits incontournables des années 2000 et 2010.</desc>
+  </programme>
+  <programme start="20261218170000 +0000" stop="20261218190000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">100% Turn Up</title>
+    <desc lang="pl">Les meilleurs hits pour s'ambiancer.</desc>
+  </programme>
+  <programme start="20261218190000 +0000" stop="20261218200000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">100% Pop Urbaine</title>
+    <desc lang="pl">Le meilleur de la pop urbaine.</desc>
+  </programme>
+  <programme start="20261218200000 +0000" stop="20261218210000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">Afro Hits</title>
+    <desc lang="pl">De l'Afrobeat à l'Afropop, les clips les plus chauds du moment.</desc>
   </programme>
   <programme start="20261217060000 +0000" stop="20261217080000 +0000" channel="Vevo Pop">
     <title lang="pl">Today's Hits</title>
@@ -1095923,6 +1096095,41 @@ Sezon: 2026/27.</desc>
   <programme start="20261218110000 +0000" stop="20261218130000 +0000" channel="Vevo Pop">
     <title lang="pl">Coffee &amp; Chill</title>
     <desc lang="pl">The perfect soundtrack to start the day.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261218140000 +0000" stop="20261218160000 +0000" channel="Vevo Pop">
+    <title lang="pl">Today's Hits</title>
+    <desc lang="pl">All the biggest hits.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261218160000 +0000" stop="20261218170000 +0000" channel="Vevo Pop">
+    <title lang="pl">DSCVR Artists To Watch 2027</title>
+    <desc lang="pl">Presenting Vevo's DSCVR Artists To Watch for 2027.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261218170000 +0000" stop="20261218180000 +0000" channel="Vevo Pop">
+    <title lang="pl">Viral Hits</title>
+    <desc lang="pl">Videos making noise on social media.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261218180000 +0000" stop="20261218190000 +0000" channel="Vevo Pop">
+    <title lang="pl">Hot New Hits</title>
+    <desc lang="pl">The latest and greatest.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261218190000 +0000" stop="20261218210000 +0000" channel="Vevo Pop">
+    <title lang="pl">Today's Hits</title>
+    <desc lang="pl">All the biggest hits.</desc>
     <rating>
       <value>TV-14</value>
     </rating>
@@ -1098543,7 +1098750,7 @@ Damian zwraca się do Candy z prośby, by pomogła Jazmin znaleźć pracę. Kobi
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218063000 +0100" stop="20261218071000 +0100" channel="Show TV">
+  <programme start="20261218063000 +0100" stop="20261218070500 +0100" channel="Show TV">
     <title lang="pl">Everest</title>
     <desc lang="pl">Młoda kobieta desperacko pragnie zdobyć sympatię i uznanie swojego ojca. Wyrusza na pełną niebezpieczeństw wyprawę, której celem jest zdobycie najwyższego szczytu świata.</desc>
     <credits>
@@ -1098567,7 +1098774,7 @@ Damian zwraca się do Candy z prośby, by pomogła Jazmin znaleźć pracę. Kobi
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218071000 +0100" stop="20261218074000 +0100" channel="Show TV">
+  <programme start="20261218070500 +0100" stop="20261218073500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1098579,7 +1098786,7 @@ Damian zwraca się do Candy z prośby, by pomogła Jazmin znaleźć pracę. Kobi
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218074000 +0100" stop="20261218080000 +0100" channel="Show TV">
+  <programme start="20261218073500 +0100" stop="20261218075000 +0100" channel="Show TV">
     <title lang="pl">Top 13 - ranking gwiazd</title>
     <sub-title lang="pl">Przeboje świąteczne, które zarobiły krocie</sub-title>
     <desc lang="pl">W programie znajdzie się trochę ciekawej wiedzy. Jego idea to: sprawdzanie, prześwietlanie i wybieranie - najlepszych, najgorszych, najbogatszych, najbiedniejszych oraz fascynujących znanych osób.</desc>
@@ -1098592,7 +1098799,19 @@ Damian zwraca się do Candy z prośby, by pomogła Jazmin znaleźć pracę. Kobi
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218080000 +0100" stop="20261218083500 +0100" channel="Show TV">
+  <programme start="20261218075000 +0100" stop="20261218080500 +0100" channel="Show TV">
+    <title lang="pl">Muzyczny express</title>
+    <desc lang="pl">Przegląd twórczości najbardziej znanych gwiazd muzyki. W programie pojawią się wielokrotnie nagradzani artyści, a także utwory, które zajmują wysokie miejsca na listach przebojów.</desc>
+    <date>2018</date>
+    <category lang="pl">program muzyczny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5598743.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E147</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261218080500 +0100" stop="20261218083500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1098628,7 +1098847,7 @@ Damian zwraca się do Candy z prośby, by pomogła Jazmin znaleźć pracę. Kobi
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218105500 +0100" stop="20261218120000 +0100" channel="Show TV">
+  <programme start="20261218105500 +0100" stop="20261218115500 +0100" channel="Show TV">
     <title lang="pl">Cyrk Humberto</title>
     <sub-title lang="pl">Konkurencja</sub-title>
     <desc lang="pl">Dzieje familii Humberto od czasów założenia trupy cyrkowej w XIX wieku aż po czasy międzywojenne i początki ekspansji hitleryzmu. Dla niektórych członków rodziny kariera cyrkowa okazała się ciężarem.</desc>
@@ -1098654,7 +1098873,20 @@ Damian zwraca się do Candy z prośby, by pomogła Jazmin znaleźć pracę. Kobi
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218120000 +0100" stop="20261218123500 +0100" channel="Show TV">
+  <programme start="20261218115500 +0100" stop="20261218120500 +0100" channel="Show TV">
+    <title lang="pl">Muzyczny express gold</title>
+    <sub-title lang="pl">Scorpions - ambasadorzy rocka</sub-title>
+    <desc lang="pl">W programie pojawią się największe gwiazdy muzyki i klasyczne przeboje. Poświęcony jest również fenomenom w światowej muzyce rozrywkowej.</desc>
+    <date>2018</date>
+    <category lang="pl">program muzyczny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5950677.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E15</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261218120500 +0100" stop="20261218124000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1098666,7 +1098898,7 @@ Damian zwraca się do Candy z prośby, by pomogła Jazmin znaleźć pracę. Kobi
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218123500 +0100" stop="20261218131000 +0100" channel="Show TV">
+  <programme start="20261218124000 +0100" stop="20261218131000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1098721,7 +1098953,7 @@ Damian zwraca się do Candy z prośby, by pomogła Jazmin znaleźć pracę. Kobi
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218142500 +0100" stop="20261218145500 +0100" channel="Show TV">
+  <programme start="20261218142500 +0100" stop="20261218145000 +0100" channel="Show TV">
     <title lang="pl">Moda na sukces 34</title>
     <desc lang="pl">Widzowie poznają losy kolejnych pokoleń rodziny Forresterów, prowadzącej przedsiębiorstwo związane z branżą modową. W ich życiu nie brakuje romansów, intryg ani walk o władzę.</desc>
     <credits>
@@ -1098734,12 +1098966,12 @@ Damian zwraca się do Candy z prośby, by pomogła Jazmin znaleźć pracę. Kobi
     <category lang="pl">serial obyczajowy</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5624043.jpg" />
     <country lang="pl">"USA"</country>
-    <episode-num system="onscreen">S34E8411</episode-num>
+    <episode-num system="onscreen">S34E8796</episode-num>
     <rating>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218145500 +0100" stop="20261218152500 +0100" channel="Show TV">
+  <programme start="20261218145000 +0100" stop="20261218152000 +0100" channel="Show TV">
     <title lang="pl">Moda na sukces 34</title>
     <desc lang="pl">Widzowie poznają losy kolejnych pokoleń rodziny Forresterów, prowadzącej przedsiębiorstwo związane z branżą modową. W ich życiu nie brakuje romansów, intryg ani walk o władzę.</desc>
     <credits>
@@ -1098752,12 +1098984,12 @@ Damian zwraca się do Candy z prośby, by pomogła Jazmin znaleźć pracę. Kobi
     <category lang="pl">serial obyczajowy</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5624043.jpg" />
     <country lang="pl">"USA"</country>
-    <episode-num system="onscreen">S34E8412</episode-num>
+    <episode-num system="onscreen">S34E8797</episode-num>
     <rating>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218152500 +0100" stop="20261218155500 +0100" channel="Show TV">
+  <programme start="20261218152000 +0100" stop="20261218155000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1098769,7 +1099001,7 @@ Damian zwraca się do Candy z prośby, by pomogła Jazmin znaleźć pracę. Kobi
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218155500 +0100" stop="20261218161500 +0100" channel="Show TV">
+  <programme start="20261218155000 +0100" stop="20261218161000 +0100" channel="Show TV">
     <title lang="pl">Top 13 - ranking gwiazd</title>
     <sub-title lang="pl">Przeboje świąteczne, które zarobiły krocie</sub-title>
     <desc lang="pl">W programie znajdzie się trochę ciekawej wiedzy. Jego idea to: sprawdzanie, prześwietlanie i wybieranie - najlepszych, najgorszych, najbogatszych, najbiedniejszych oraz fascynujących znanych osób.</desc>
@@ -1098782,7 +1099014,7 @@ Damian zwraca się do Candy z prośby, by pomogła Jazmin znaleźć pracę. Kobi
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218161500 +0100" stop="20261218164500 +0100" channel="Show TV">
+  <programme start="20261218161000 +0100" stop="20261218164000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1098794,7 +1099026,7 @@ Damian zwraca się do Candy z prośby, by pomogła Jazmin znaleźć pracę. Kobi
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218164500 +0100" stop="20261218171500 +0100" channel="Show TV">
+  <programme start="20261218164000 +0100" stop="20261218171000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1098806,7 +1099038,7 @@ Damian zwraca się do Candy z prośby, by pomogła Jazmin znaleźć pracę. Kobi
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218171500 +0100" stop="20261218183000 +0100" channel="Show TV">
+  <programme start="20261218171000 +0100" stop="20261218182500 +0100" channel="Show TV">
     <title lang="pl">Szpital na peryferiach - nowa generacja</title>
     <sub-title lang="pl">Zmiana warty</sub-title>
     <desc lang="pl">Dalsze losy personelu i pacjentów kliniki w Borze. O pracę stara się młody i ekscentryczny dr Pavelka. Szefostwo nie jest nim zachwycone...</desc>
@@ -1098832,7 +1099064,7 @@ Damian zwraca się do Candy z prośby, by pomogła Jazmin znaleźć pracę. Kobi
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218183000 +0100" stop="20261218192500 +0100" channel="Show TV">
+  <programme start="20261218182500 +0100" stop="20261218192000 +0100" channel="Show TV">
     <title lang="pl">Pierwsza dama</title>
     <desc lang="pl">Paloma ma dość biedy i monotonii życia na prowincji. Marzy o tym, by zostać pierwszą damą Kolumbii. Przykre doświadczenie przelewa czarę goryczy. Dziewczyna opuszcza rodzinne strony i rusza do Bogoty.</desc>
     <credits>
@@ -1098858,7 +1099090,7 @@ Damian zwraca się do Candy z prośby, by pomogła Jazmin znaleźć pracę. Kobi
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218192500 +0100" stop="20261218202000 +0100" channel="Show TV">
+  <programme start="20261218192000 +0100" stop="20261218201500 +0100" channel="Show TV">
     <title lang="pl">Burza</title>
     <desc lang="pl">Zawiła historia wiodącej dostatnie życie bizneswoman Mariny (Ximena Navarrete), która na skutek tajemniczego splotu okoliczności trafia do małego nadmorskiego miasteczka, gdzie zostaje menadżerką przetwórni. Tu los stawia na jej drodze Damiana Fabre (William Levy), młodego kapitana rybackiego kutra "Burza". W miasteczku znajdą się jednak osoby, które zrobią wszystko, by ich rozdzielić. Marina będzie musiała zmierzyć się również z prawdą o swojej przeszłości. Nie wie, że tajemnicza Mercedes (Daniela Romo), która zaproponowała jej pracę, jest jej matką. Przed laty kobieta oddała ją do adopcji, by ustrzec córkę przed bezwzględnym gangsterem, który uprowadził i skazał na okrutny los jej siostrę bliźniaczkę - Magdalenę. Z czasem na jaw wychodzą mroczne sekrety nadmorskiego miasteczka, skrywane namiętności i zbrodnie
 Damian nie przychodzi na próbę generalną ceremonii ślubnej. Wściekły Fulgencio chce natychmiast wszystko odwołać. Tymczasem Marina przypomina nieuczciwemu kochankowi o umowie. Ten nie zamierza jednak wywiązywać się z kontraktu. Nie chce widywać się z Mariną, skoro mają udawać, że nic do siebie nie czują. Tymczasem Fulgencio przeprowadza poważną rozmowę z córką. Radzi jej, by względem Damiana miała swój honor. Ten zaś oznajmia Esthercicie, że tuż po ślubie zamierza udać się w samotną podróż, by móc wszystko przemyśleć i uporządkować. W międzyczasie Hernan chce, by Nereo nakazał Jazmin uwieść Roblesa i wyciągnąć od niego istotne informacje. Marina mianuje zaś Bargę nowym kapitanem. Niezadowolona załoga rezygnuje z pracy. W tym momencie pojawia się Damian..</desc>
@@ -1098885,7 +1099117,7 @@ Damian nie przychodzi na próbę generalną ceremonii ślubnej. Wściekły Fulge
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218202000 +0100" stop="20261218230500 +0100" channel="Show TV">
+  <programme start="20261218201500 +0100" stop="20261218230500 +0100" channel="Show TV">
     <title lang="pl">Cromwell</title>
     <desc lang="pl">Anglia, XVII wiek. Szlachcic Oliver Cromwell (Richard Harris), członek parlamentarnej Izby Gmin, ostro krytykuje rządy Karola I Stuarta (Alec Guinness). Chce wyemigrować z kraju, w którym panuje niesprawiedliwość, ludność jest wyzyskiwana, a Kościół protestancki dyskryminowany. Namówiony przez przyjaciół wyjeżdża jednak do Londynu. Uczestniczy w buncie parlamentu, który nie chce udzielić monarsze pomocy finansowej. Wkrótce król opanowuje parlament przy pomocy wojska. Cromwell i reszta posłów ogłaszają go zdrajcą. Wybucha wojna domowa. Cromwell przejmuje dowództwo i odnosi zwycięstwo nad rojalistami pod Naseby w 1645 roku. Król zostaje osądzony i ścięty. Posłowie proponują Cromwellowi koronę. On obwołuje Anglię republiką, a sobie nadaje tytuł lorda protektora. Jego rządy przekształcają się we władzę absolutną. Trwają aż do jego śmierci w 1658 roku. Oscar za kostiumy i nominacja do tej nagrody za muzykę.</desc>
     <credits>
@@ -1098939,7 +1099171,7 @@ Damian nie przychodzi na próbę generalną ceremonii ślubnej. Wściekły Fulge
       <value>3/10</value>
     </star-rating>
   </programme>
-  <programme start="20261219004500 +0100" stop="20261219012000 +0100" channel="Show TV">
+  <programme start="20261219004500 +0100" stop="20261219011500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret z Konopi 3</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1098952,7 +1099184,7 @@ Damian nie przychodzi na próbę generalną ceremonii ślubnej. Wściekły Fulge
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261219012000 +0100" stop="20261219020000 +0100" channel="Show TV">
+  <programme start="20261219011500 +0100" stop="20261219015000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1098964,7 +1099196,7 @@ Damian nie przychodzi na próbę generalną ceremonii ślubnej. Wściekły Fulge
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261219020000 +0100" stop="20261219023500 +0100" channel="Show TV">
+  <programme start="20261219015000 +0100" stop="20261219022500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">FiFa-RaFa 1</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1098977,7 +1099209,7 @@ Damian nie przychodzi na próbę generalną ceremonii ślubnej. Wściekły Fulge
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261219023500 +0100" stop="20261219031500 +0100" channel="Show TV">
+  <programme start="20261219022500 +0100" stop="20261219030000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1098989,7 +1099221,7 @@ Damian nie przychodzi na próbę generalną ceremonii ślubnej. Wściekły Fulge
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261219031500 +0100" stop="20261219035000 +0100" channel="Show TV">
+  <programme start="20261219030000 +0100" stop="20261219033500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1099001,7 +1099233,7 @@ Damian nie przychodzi na próbę generalną ceremonii ślubnej. Wściekły Fulge
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261219035000 +0100" stop="20261219042500 +0100" channel="Show TV">
+  <programme start="20261219033500 +0100" stop="20261219041000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1099013,7 +1099245,7 @@ Damian nie przychodzi na próbę generalną ceremonii ślubnej. Wściekły Fulge
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261219042500 +0100" stop="20261219050000 +0100" channel="Show TV">
+  <programme start="20261219041000 +0100" stop="20261219044000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret A JAK! 1</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1099026,7 +1099258,7 @@ Damian nie przychodzi na próbę generalną ceremonii ślubnej. Wściekły Fulge
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261219050000 +0100" stop="20261219053500 +0100" channel="Show TV">
+  <programme start="20261219044000 +0100" stop="20261219051500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1099034,6 +1099266,18 @@ Damian nie przychodzi na próbę generalną ceremonii ślubnej. Wściekły Fulge
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
     <country lang="pl">"Polska"</country>
     <episode-num system="onscreen">S1E40</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261219051500 +0100" stop="20261219053500 +0100" channel="Show TV">
+    <title lang="pl">Kabaret bez granic</title>
+    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
+    <date>2024</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">S1E41</episode-num>
     <rating>
       <value>12</value>
     </rating>
@@ -1101436,7 +1101680,7 @@ Damian zwraca się do Candy z prośby, by pomogła Jazmin znaleźć pracę. Kobi
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218063000 +0000" stop="20261218071000 +0000" channel="Red Carpet">
+  <programme start="20261218063000 +0000" stop="20261218070500 +0000" channel="Red Carpet">
     <title lang="pl">Everest</title>
     <desc lang="pl">Młoda kobieta desperacko pragnie zdobyć sympatię i uznanie swojego ojca. Wyrusza na pełną niebezpieczeństw wyprawę, której celem jest zdobycie najwyższego szczytu świata.</desc>
     <credits>
@@ -1101460,7 +1101704,7 @@ Damian zwraca się do Candy z prośby, by pomogła Jazmin znaleźć pracę. Kobi
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218071000 +0000" stop="20261218074000 +0000" channel="Red Carpet">
+  <programme start="20261218070500 +0000" stop="20261218073500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1101472,7 +1101716,7 @@ Damian zwraca się do Candy z prośby, by pomogła Jazmin znaleźć pracę. Kobi
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218074000 +0000" stop="20261218080000 +0000" channel="Red Carpet">
+  <programme start="20261218073500 +0000" stop="20261218075000 +0000" channel="Red Carpet">
     <title lang="pl">Top 13 - ranking gwiazd</title>
     <sub-title lang="pl">Przeboje świąteczne, które zarobiły krocie</sub-title>
     <desc lang="pl">W programie znajdzie się trochę ciekawej wiedzy. Jego idea to: sprawdzanie, prześwietlanie i wybieranie - najlepszych, najgorszych, najbogatszych, najbiedniejszych oraz fascynujących znanych osób.</desc>
@@ -1101485,7 +1101729,19 @@ Damian zwraca się do Candy z prośby, by pomogła Jazmin znaleźć pracę. Kobi
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218080000 +0000" stop="20261218083500 +0000" channel="Red Carpet">
+  <programme start="20261218075000 +0000" stop="20261218080500 +0000" channel="Red Carpet">
+    <title lang="pl">Muzyczny express</title>
+    <desc lang="pl">Przegląd twórczości najbardziej znanych gwiazd muzyki. W programie pojawią się wielokrotnie nagradzani artyści, a także utwory, które zajmują wysokie miejsca na listach przebojów.</desc>
+    <date>2018</date>
+    <category lang="pl">program muzyczny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5598743.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E147</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261218080500 +0000" stop="20261218083500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1101521,7 +1101777,7 @@ Damian zwraca się do Candy z prośby, by pomogła Jazmin znaleźć pracę. Kobi
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218105500 +0000" stop="20261218120000 +0000" channel="Red Carpet">
+  <programme start="20261218105500 +0000" stop="20261218115500 +0000" channel="Red Carpet">
     <title lang="pl">Cyrk Humberto</title>
     <sub-title lang="pl">Konkurencja</sub-title>
     <desc lang="pl">Dzieje familii Humberto od czasów założenia trupy cyrkowej w XIX wieku aż po czasy międzywojenne i początki ekspansji hitleryzmu. Dla niektórych członków rodziny kariera cyrkowa okazała się ciężarem.</desc>
@@ -1101547,7 +1101803,20 @@ Damian zwraca się do Candy z prośby, by pomogła Jazmin znaleźć pracę. Kobi
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218120000 +0000" stop="20261218123500 +0000" channel="Red Carpet">
+  <programme start="20261218115500 +0000" stop="20261218120500 +0000" channel="Red Carpet">
+    <title lang="pl">Muzyczny express gold</title>
+    <sub-title lang="pl">Scorpions - ambasadorzy rocka</sub-title>
+    <desc lang="pl">W programie pojawią się największe gwiazdy muzyki i klasyczne przeboje. Poświęcony jest również fenomenom w światowej muzyce rozrywkowej.</desc>
+    <date>2018</date>
+    <category lang="pl">program muzyczny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5950677.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E15</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261218120500 +0000" stop="20261218124000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1101559,7 +1101828,7 @@ Damian zwraca się do Candy z prośby, by pomogła Jazmin znaleźć pracę. Kobi
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218123500 +0000" stop="20261218131000 +0000" channel="Red Carpet">
+  <programme start="20261218124000 +0000" stop="20261218131000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1101614,7 +1101883,7 @@ Damian zwraca się do Candy z prośby, by pomogła Jazmin znaleźć pracę. Kobi
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218142500 +0000" stop="20261218145500 +0000" channel="Red Carpet">
+  <programme start="20261218142500 +0000" stop="20261218145000 +0000" channel="Red Carpet">
     <title lang="pl">Moda na sukces 34</title>
     <desc lang="pl">Widzowie poznają losy kolejnych pokoleń rodziny Forresterów, prowadzącej przedsiębiorstwo związane z branżą modową. W ich życiu nie brakuje romansów, intryg ani walk o władzę.</desc>
     <credits>
@@ -1101627,12 +1101896,12 @@ Damian zwraca się do Candy z prośby, by pomogła Jazmin znaleźć pracę. Kobi
     <category lang="pl">serial obyczajowy</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5624043.jpg" />
     <country lang="pl">"USA"</country>
-    <episode-num system="onscreen">S34E8411</episode-num>
+    <episode-num system="onscreen">S34E8796</episode-num>
     <rating>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218145500 +0000" stop="20261218152500 +0000" channel="Red Carpet">
+  <programme start="20261218145000 +0000" stop="20261218152000 +0000" channel="Red Carpet">
     <title lang="pl">Moda na sukces 34</title>
     <desc lang="pl">Widzowie poznają losy kolejnych pokoleń rodziny Forresterów, prowadzącej przedsiębiorstwo związane z branżą modową. W ich życiu nie brakuje romansów, intryg ani walk o władzę.</desc>
     <credits>
@@ -1101645,12 +1101914,12 @@ Damian zwraca się do Candy z prośby, by pomogła Jazmin znaleźć pracę. Kobi
     <category lang="pl">serial obyczajowy</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5624043.jpg" />
     <country lang="pl">"USA"</country>
-    <episode-num system="onscreen">S34E8412</episode-num>
+    <episode-num system="onscreen">S34E8797</episode-num>
     <rating>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218152500 +0000" stop="20261218155500 +0000" channel="Red Carpet">
+  <programme start="20261218152000 +0000" stop="20261218155000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1101662,7 +1101931,7 @@ Damian zwraca się do Candy z prośby, by pomogła Jazmin znaleźć pracę. Kobi
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218155500 +0000" stop="20261218161500 +0000" channel="Red Carpet">
+  <programme start="20261218155000 +0000" stop="20261218161000 +0000" channel="Red Carpet">
     <title lang="pl">Top 13 - ranking gwiazd</title>
     <sub-title lang="pl">Przeboje świąteczne, które zarobiły krocie</sub-title>
     <desc lang="pl">W programie znajdzie się trochę ciekawej wiedzy. Jego idea to: sprawdzanie, prześwietlanie i wybieranie - najlepszych, najgorszych, najbogatszych, najbiedniejszych oraz fascynujących znanych osób.</desc>
@@ -1101675,7 +1101944,7 @@ Damian zwraca się do Candy z prośby, by pomogła Jazmin znaleźć pracę. Kobi
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218161500 +0000" stop="20261218164500 +0000" channel="Red Carpet">
+  <programme start="20261218161000 +0000" stop="20261218164000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1101687,7 +1101956,7 @@ Damian zwraca się do Candy z prośby, by pomogła Jazmin znaleźć pracę. Kobi
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218164500 +0000" stop="20261218171500 +0000" channel="Red Carpet">
+  <programme start="20261218164000 +0000" stop="20261218171000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1101699,7 +1101968,7 @@ Damian zwraca się do Candy z prośby, by pomogła Jazmin znaleźć pracę. Kobi
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218171500 +0000" stop="20261218183000 +0000" channel="Red Carpet">
+  <programme start="20261218171000 +0000" stop="20261218182500 +0000" channel="Red Carpet">
     <title lang="pl">Szpital na peryferiach - nowa generacja</title>
     <sub-title lang="pl">Zmiana warty</sub-title>
     <desc lang="pl">Dalsze losy personelu i pacjentów kliniki w Borze. O pracę stara się młody i ekscentryczny dr Pavelka. Szefostwo nie jest nim zachwycone...</desc>
@@ -1101725,7 +1101994,7 @@ Damian zwraca się do Candy z prośby, by pomogła Jazmin znaleźć pracę. Kobi
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218183000 +0000" stop="20261218192500 +0000" channel="Red Carpet">
+  <programme start="20261218182500 +0000" stop="20261218192000 +0000" channel="Red Carpet">
     <title lang="pl">Pierwsza dama</title>
     <desc lang="pl">Paloma ma dość biedy i monotonii życia na prowincji. Marzy o tym, by zostać pierwszą damą Kolumbii. Przykre doświadczenie przelewa czarę goryczy. Dziewczyna opuszcza rodzinne strony i rusza do Bogoty.</desc>
     <credits>
@@ -1101751,7 +1102020,7 @@ Damian zwraca się do Candy z prośby, by pomogła Jazmin znaleźć pracę. Kobi
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218192500 +0000" stop="20261218202000 +0000" channel="Red Carpet">
+  <programme start="20261218192000 +0000" stop="20261218201500 +0000" channel="Red Carpet">
     <title lang="pl">Burza</title>
     <desc lang="pl">Zawiła historia wiodącej dostatnie życie bizneswoman Mariny (Ximena Navarrete), która na skutek tajemniczego splotu okoliczności trafia do małego nadmorskiego miasteczka, gdzie zostaje menadżerką przetwórni. Tu los stawia na jej drodze Damiana Fabre (William Levy), młodego kapitana rybackiego kutra "Burza". W miasteczku znajdą się jednak osoby, które zrobią wszystko, by ich rozdzielić. Marina będzie musiała zmierzyć się również z prawdą o swojej przeszłości. Nie wie, że tajemnicza Mercedes (Daniela Romo), która zaproponowała jej pracę, jest jej matką. Przed laty kobieta oddała ją do adopcji, by ustrzec córkę przed bezwzględnym gangsterem, który uprowadził i skazał na okrutny los jej siostrę bliźniaczkę - Magdalenę. Z czasem na jaw wychodzą mroczne sekrety nadmorskiego miasteczka, skrywane namiętności i zbrodnie
 Damian nie przychodzi na próbę generalną ceremonii ślubnej. Wściekły Fulgencio chce natychmiast wszystko odwołać. Tymczasem Marina przypomina nieuczciwemu kochankowi o umowie. Ten nie zamierza jednak wywiązywać się z kontraktu. Nie chce widywać się z Mariną, skoro mają udawać, że nic do siebie nie czują. Tymczasem Fulgencio przeprowadza poważną rozmowę z córką. Radzi jej, by względem Damiana miała swój honor. Ten zaś oznajmia Esthercicie, że tuż po ślubie zamierza udać się w samotną podróż, by móc wszystko przemyśleć i uporządkować. W międzyczasie Hernan chce, by Nereo nakazał Jazmin uwieść Roblesa i wyciągnąć od niego istotne informacje. Marina mianuje zaś Bargę nowym kapitanem. Niezadowolona załoga rezygnuje z pracy. W tym momencie pojawia się Damian..</desc>
@@ -1101778,7 +1102047,7 @@ Damian nie przychodzi na próbę generalną ceremonii ślubnej. Wściekły Fulge
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261218202000 +0000" stop="20261218230500 +0000" channel="Red Carpet">
+  <programme start="20261218201500 +0000" stop="20261218230500 +0000" channel="Red Carpet">
     <title lang="pl">Cromwell</title>
     <desc lang="pl">Anglia, XVII wiek. Szlachcic Oliver Cromwell (Richard Harris), członek parlamentarnej Izby Gmin, ostro krytykuje rządy Karola I Stuarta (Alec Guinness). Chce wyemigrować z kraju, w którym panuje niesprawiedliwość, ludność jest wyzyskiwana, a Kościół protestancki dyskryminowany. Namówiony przez przyjaciół wyjeżdża jednak do Londynu. Uczestniczy w buncie parlamentu, który nie chce udzielić monarsze pomocy finansowej. Wkrótce król opanowuje parlament przy pomocy wojska. Cromwell i reszta posłów ogłaszają go zdrajcą. Wybucha wojna domowa. Cromwell przejmuje dowództwo i odnosi zwycięstwo nad rojalistami pod Naseby w 1645 roku. Król zostaje osądzony i ścięty. Posłowie proponują Cromwellowi koronę. On obwołuje Anglię republiką, a sobie nadaje tytuł lorda protektora. Jego rządy przekształcają się we władzę absolutną. Trwają aż do jego śmierci w 1658 roku. Oscar za kostiumy i nominacja do tej nagrody za muzykę.</desc>
     <credits>
@@ -1101832,7 +1102101,7 @@ Damian nie przychodzi na próbę generalną ceremonii ślubnej. Wściekły Fulge
       <value>3/10</value>
     </star-rating>
   </programme>
-  <programme start="20261219004500 +0000" stop="20261219012000 +0000" channel="Red Carpet">
+  <programme start="20261219004500 +0000" stop="20261219011500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret z Konopi 3</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1101845,7 +1102114,7 @@ Damian nie przychodzi na próbę generalną ceremonii ślubnej. Wściekły Fulge
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261219012000 +0000" stop="20261219020000 +0000" channel="Red Carpet">
+  <programme start="20261219011500 +0000" stop="20261219015000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1101857,7 +1102126,7 @@ Damian nie przychodzi na próbę generalną ceremonii ślubnej. Wściekły Fulge
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261219020000 +0000" stop="20261219023500 +0000" channel="Red Carpet">
+  <programme start="20261219015000 +0000" stop="20261219022500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">FiFa-RaFa 1</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1101870,7 +1102139,7 @@ Damian nie przychodzi na próbę generalną ceremonii ślubnej. Wściekły Fulge
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261219023500 +0000" stop="20261219031500 +0000" channel="Red Carpet">
+  <programme start="20261219022500 +0000" stop="20261219030000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1101882,7 +1102151,7 @@ Damian nie przychodzi na próbę generalną ceremonii ślubnej. Wściekły Fulge
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261219031500 +0000" stop="20261219035000 +0000" channel="Red Carpet">
+  <programme start="20261219030000 +0000" stop="20261219033500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1101894,7 +1102163,7 @@ Damian nie przychodzi na próbę generalną ceremonii ślubnej. Wściekły Fulge
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261219035000 +0000" stop="20261219042500 +0000" channel="Red Carpet">
+  <programme start="20261219033500 +0000" stop="20261219041000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1101906,7 +1102175,7 @@ Damian nie przychodzi na próbę generalną ceremonii ślubnej. Wściekły Fulge
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261219042500 +0000" stop="20261219050000 +0000" channel="Red Carpet">
+  <programme start="20261219041000 +0000" stop="20261219044000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret A JAK! 1</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1101919,7 +1102188,7 @@ Damian nie przychodzi na próbę generalną ceremonii ślubnej. Wściekły Fulge
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261219050000 +0000" stop="20261219053500 +0000" channel="Red Carpet">
+  <programme start="20261219044000 +0000" stop="20261219051500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1101927,6 +1102196,18 @@ Damian nie przychodzi na próbę generalną ceremonii ślubnej. Wściekły Fulge
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
     <country lang="pl">"Polska"</country>
     <episode-num system="onscreen">S1E40</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261219051500 +0000" stop="20261219053500 +0000" channel="Red Carpet">
+    <title lang="pl">Kabaret bez granic</title>
+    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
+    <date>2024</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">S1E41</episode-num>
     <rating>
       <value>12</value>
     </rating>
