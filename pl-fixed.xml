@@ -1048182,9 +1048182,8 @@ Sezon: 2026/27.</desc>
     <title lang="pl">Muzyka do rana</title>
     <category lang="pl">Radio</category>
   </programme>
-  <programme start="20261221050100 +0000" stop="20261221090000 +0000" channel="Radio Nowy Swiat">
-    <title lang="pl">Nowy świt</title>
-    <desc lang="pl">Mateusz Andruszkiewicz... Dalej &gt;&gt; | Wiktoria Wichrowska: Czy lubimy jeździć na łyżwach? Klaudia Kowalczyk: Przedświąteczny, tradycyjny jarmark prof. Anna Wojciuk: Komentarz do bieżących wydarzeń KĄCIK LATYNOAMERYKAŃSKI - Patryk Rabiega: Zmarł Raoni Metuktire, najsłynniejszy obrońca Amazonii FINANSE OSOBISTE: Cezary Szymanek (“Rzeczpospolita”).</desc>
+  <programme start="20261221050100 +0000" stop="20261221090100 +0000" channel="Radio Nowy Swiat">
+    <title lang="pl">LIVE - 06:00 - Nowy świt</title>
     <category lang="pl">Radio</category>
   </programme>
   <programme start="20261221090100 +0000" stop="20261221100000 +0000" channel="Radio Nowy Swiat">
@@ -1050685,89 +1050684,156 @@ Sezon: 2026/27.</desc>
     <date>2026</date>
     <episode-num system="onscreen">S3</episode-num>
   </programme>
-  <programme start="20261221105000 +0100" stop="20261221115000 +0100" channel="Super Express">
+  <programme start="20261221105000 +0100" stop="20261221115500 +0100" channel="Super Express">
     <title lang="pl">PORANNY RING</title>
     <date>2026</date>
     <episode-num system="onscreen">S2</episode-num>
   </programme>
-  <programme start="20261221115000 +0100" stop="20261221132000 +0100" channel="Super Express">
+  <programme start="20261221115500 +0100" stop="20261221131500 +0100" channel="Super Express">
     <title lang="pl">EXPRESS BIEDRZYCKIEJ</title>
     <desc lang="pl">Express Biedrzyckiej to serwis publicystyczno - informacyjny przedstawiający najważniejsze wydarzenia polityczne w kraju i za granicą.</desc>
     <date>2026</date>
     <episode-num system="onscreen">S3</episode-num>
   </programme>
-  <programme start="20261221132000 +0100" stop="20261221141500 +0100" channel="Super Express">
+  <programme start="20261221131500 +0100" stop="20261221141000 +0100" channel="Super Express">
     <title lang="pl">NIEDYSKRETNIE O POLITYKACH</title>
     <desc lang="pl">Nowy format wideo „Niedyskretnie o Politykach” odsłoni kulisy polskiej sceny władzy, intryg i decyzji, które zapadają za zamkniętymi drzwiami.</desc>
     <date>2025</date>
     <episode-num system="onscreen">E58</episode-num>
   </programme>
-  <programme start="20261221141500 +0100" stop="20261221145000 +0100" channel="Super Express">
+  <programme start="20261221141000 +0100" stop="20261221144500 +0100" channel="Super Express">
     <title lang="pl">ALFABET MILLERA NA ŻYWO</title>
     <date>2026</date>
     <episode-num system="onscreen">S2</episode-num>
   </programme>
-  <programme start="20261221145000 +0100" stop="20261221155000 +0100" channel="Super Express">
+  <programme start="20261221144500 +0100" stop="20261221154500 +0100" channel="Super Express">
     <title lang="pl">SUPER RING</title>
     <desc lang="pl">Artur Jarząbek zaprasza do studia ekspertów oraz gości, by wspólnie przeanalizować najnowsze informacje wpływające na codzienne życie widzów.</desc>
     <date>2026</date>
   </programme>
-  <programme start="20261221155000 +0100" stop="20261221165500 +0100" channel="Super Express">
+  <programme start="20261221154500 +0100" stop="20261221165500 +0100" channel="Super Express">
     <title lang="pl">PORANNY RING</title>
     <date>2026</date>
     <episode-num system="onscreen">S2</episode-num>
   </programme>
-  <programme start="20261221165500 +0100" stop="20261221182500 +0100" channel="Super Express">
+  <programme start="20261221165500 +0100" stop="20261221181000 +0100" channel="Super Express">
     <title lang="pl">EXPRESS BIEDRZYCKIEJ</title>
     <desc lang="pl">Express Biedrzyckiej to serwis publicystyczno - informacyjny przedstawiający najważniejsze wydarzenia polityczne w kraju i za granicą.</desc>
     <date>2026</date>
     <episode-num system="onscreen">S3</episode-num>
   </programme>
-  <programme start="20261221182500 +0100" stop="20261221193000 +0100" channel="Super Express">
+  <programme start="20261221181000 +0100" stop="20261221191500 +0100" channel="Super Express">
     <title lang="pl">DUDEK O POLITYCE</title>
     <desc lang="pl">Antoni Dudek analizuje najważniejsze wydarzenia polityczne w Polsce i na świecie, przybliżając widzom mechanizmy decyzyjne oraz wpływ polityki na codzienne życie.</desc>
     <date>2026</date>
     <episode-num system="onscreen">S2</episode-num>
   </programme>
-  <programme start="20261221193000 +0100" stop="20261221204000 +0100" channel="Super Express">
+  <programme start="20261221191500 +0100" stop="20261221202500 +0100" channel="Super Express">
     <title lang="pl">RISERCZ</title>
     <desc lang="pl">Wiktor Świetlik i Rafał Ziemkiewicz komentują najważniejsze wydarzenia polityczne na całym świecie.</desc>
     <date>2026</date>
     <episode-num system="onscreen">S3</episode-num>
   </programme>
-  <programme start="20261221204000 +0100" stop="20261221213500 +0100" channel="Super Express">
+  <programme start="20261221202500 +0100" stop="20261221212000 +0100" channel="Super Express">
     <title lang="pl">NIEDYSKRETNIE O POLITYKACH</title>
     <desc lang="pl">Nowy format wideo „Niedyskretnie o Politykach” odsłoni kulisy polskiej sceny władzy, intryg i decyzji, które zapadają za zamkniętymi drzwiami.</desc>
     <date>2025</date>
     <episode-num system="onscreen">E59</episode-num>
   </programme>
-  <programme start="20261221213500 +0100" stop="20261221224500 +0100" channel="Super Express">
+  <programme start="20261221212000 +0100" stop="20261221223000 +0100" channel="Super Express">
     <title lang="pl">RISERCZ</title>
     <desc lang="pl">Wiktor Świetlik i Rafał Ziemkiewicz komentują najważniejsze wydarzenia polityczne na całym świecie.</desc>
     <date>2026</date>
     <episode-num system="onscreen">S3</episode-num>
   </programme>
-  <programme start="20261221224500 +0100" stop="20261221235000 +0100" channel="Super Express">
+  <programme start="20261221223000 +0100" stop="20261221224500 +0100" channel="Super Express">
+    <title lang="pl">POKÓJ ZBRODNI</title>
+    <desc lang="pl">Bartosz Wojsa przedstawia wstrząsające sprawy kryminalne z Polski w programie Pokój zbrodni.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20261221224500 +0100" stop="20261221235500 +0100" channel="Super Express">
     <title lang="pl">PORANNY RING</title>
     <date>2026</date>
     <episode-num system="onscreen">S2</episode-num>
   </programme>
-  <programme start="20261221235000 +0100" stop="20261222013000 +0100" channel="Super Express">
+  <programme start="20261221235500 +0100" stop="20261222013500 +0100" channel="Super Express">
     <title lang="pl">NOCNA ZMIANA</title>
     <desc lang="pl">Co tydzień autorzy komentują bieżące wydarzenia polityczne, analizują zachodzące zmiany i dzielą się opiniami na najważniejsze tematy.</desc>
     <date>2026</date>
   </programme>
-  <programme start="20261222013000 +0100" stop="20261222023000 +0100" channel="Super Express">
+  <programme start="20261222013500 +0100" stop="20261222023500 +0100" channel="Super Express">
     <title lang="pl">Co nas czeka?</title>
     <desc lang="pl">Cykl wywiadów z ekspertami, dziennikarzami i pasjonatami otwierający widzowi świat, który może być dla niego zupełnie obcy.</desc>
     <date>2024</date>
     <episode-num system="onscreen">S1E67</episode-num>
   </programme>
-  <programme start="20261222023000 +0100" stop="20261222040000 +0100" channel="Super Express">
+  <programme start="20261222023500 +0100" stop="20261222035500 +0100" channel="Super Express">
     <title lang="pl">EXPRESS BIEDRZYCKIEJ</title>
     <desc lang="pl">Express Biedrzyckiej to serwis publicystyczno - informacyjny przedstawiający najważniejsze wydarzenia polityczne w kraju i za granicą.</desc>
     <date>2026</date>
     <episode-num system="onscreen">S3</episode-num>
+  </programme>
+  <programme start="20261222040000 +0100" stop="20261222051000 +0100" channel="Super Express">
+    <title lang="pl">PORANNY RING</title>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20261222051000 +0100" stop="20261222060500 +0100" channel="Super Express">
+    <title lang="pl">WARZECHA KONTRA</title>
+    <desc lang="pl">Program, dzięki, któremu będziesz na bieżąco z informacjami ze Świata. Usłyszysz opinie cenionych specjalistów w danej dziedzinie. Nie zabraknie również zaciętych dyskusji i ostrej wymiany zdań.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S3</episode-num>
+  </programme>
+  <programme start="20261222060500 +0100" stop="20261222063500 +0100" channel="Super Express">
+    <title lang="pl">ALFABET MILLERA NA ŻYWO</title>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20261222063500 +0100" stop="20261222073000 +0100" channel="Super Express">
+    <title lang="pl">NIEDYSKRETNIE O POLITYKACH</title>
+    <desc lang="pl">Nowy format wideo „Niedyskretnie o Politykach” odsłoni kulisy polskiej sceny władzy, intryg i decyzji, które zapadają za zamkniętymi drzwiami.</desc>
+    <date>2025</date>
+    <episode-num system="onscreen">E59</episode-num>
+  </programme>
+  <programme start="20261222073000 +0100" stop="20261222085000 +0100" channel="Super Express">
+    <title lang="pl">EXPRESS BIEDRZYCKIEJ</title>
+    <desc lang="pl">Express Biedrzyckiej to serwis publicystyczno - informacyjny przedstawiający najważniejsze wydarzenia polityczne w kraju i za granicą.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S3</episode-num>
+  </programme>
+  <programme start="20261222085000 +0100" stop="20261222100000 +0100" channel="Super Express">
+    <title lang="pl">RISERCZ</title>
+    <desc lang="pl">Wiktor Świetlik i Rafał Ziemkiewicz komentują najważniejsze wydarzenia polityczne na całym świecie.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S3</episode-num>
+  </programme>
+  <programme start="20261222100000 +0100" stop="20261222110000 +0100" channel="Super Express">
+    <title lang="pl">DUDEK O POLITYCE</title>
+    <desc lang="pl">Antoni Dudek analizuje najważniejsze wydarzenia polityczne w Polsce i na świecie, przybliżając widzom mechanizmy decyzyjne oraz wpływ polityki na codzienne życie.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20261222110000 +0100" stop="20261222120500 +0100" channel="Super Express">
+    <title lang="pl">PORANNY RING</title>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20261222120500 +0100" stop="20261222133500 +0100" channel="Super Express">
+    <title lang="pl">EXPRESS BIEDRZYCKIEJ</title>
+    <desc lang="pl">Express Biedrzyckiej to serwis publicystyczno - informacyjny przedstawiający najważniejsze wydarzenia polityczne w kraju i za granicą.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S3</episode-num>
+  </programme>
+  <programme start="20261222133500 +0100" stop="20261222135000 +0100" channel="Super Express">
+    <title lang="pl">KOMMENTERY</title>
+    <desc lang="pl">Doświadczony dziennikarz Adam Feder pyta przechodniów o aktualne tematy polityczne, społeczne i kulturowe.</desc>
+    <date>2026</date>
+  </programme>
+  <programme start="20261222135000 +0100" stop="20261222160000 +0100" channel="Super Express">
+    <title lang="pl">NOCNA ZMIANA</title>
+    <desc lang="pl">Co tydzień autorzy komentują bieżące wydarzenia polityczne, analizują zachodzące zmiany i dzielą się opiniami na najważniejsze tematy.</desc>
+    <date>2026</date>
   </programme>
   <programme start="20261220000500 +0000" stop="20261220010500 +0000" channel="Pogoda24 TV">
     <title lang="pl">77 TV 2: Wydarzenia, które wstrząsnęły światem. Część 2</title>
@@ -1051457,6 +1051523,34 @@ Sezon: 2026/27.</desc>
     <title lang="pl">Feel-Good Classics</title>
     <desc lang="pl">Uplifting anthems to brighten your day.</desc>
   </programme>
+  <programme start="20261221140000 +0000" stop="20261221150000 +0000" channel="Vevo 80s">
+    <title lang="pl">Rock Gods</title>
+    <desc lang="pl">Punk, Power Pop, Prog and everything in between.</desc>
+  </programme>
+  <programme start="20261221150000 +0000" stop="20261221160000 +0000" channel="Vevo 80s">
+    <title lang="pl">Sounds of the Seventies</title>
+    <desc lang="pl">From funk to punk, the Me Decade had a song for everyone.</desc>
+  </programme>
+  <programme start="20261221160000 +0000" stop="20261221170000 +0000" channel="Vevo 80s">
+    <title lang="pl">Soul City</title>
+    <desc lang="pl">Artists that had everyone movin' and groovin' in the '70s &amp; '80s.</desc>
+  </programme>
+  <programme start="20261221170000 +0000" stop="20261221180000 +0000" channel="Vevo 80s">
+    <title lang="pl">Classic Divas</title>
+    <desc lang="pl">Channel your inner diva with those icons from the 70s &amp; 80s.</desc>
+  </programme>
+  <programme start="20261221180000 +0000" stop="20261221190000 +0000" channel="Vevo 80s">
+    <title lang="pl">Love it Live: '70s &amp; '80s</title>
+    <desc lang="pl">Watch legendary artists on stage during their hottest moment.</desc>
+  </programme>
+  <programme start="20261221190000 +0000" stop="20261221200000 +0000" channel="Vevo 80s">
+    <title lang="pl">Ultimate Hits</title>
+    <desc lang="pl">Unforgettable hits from the '70s &amp; '80s.</desc>
+  </programme>
+  <programme start="20261221200000 +0000" stop="20261221210000 +0000" channel="Vevo 80s">
+    <title lang="pl">British Legends</title>
+    <desc lang="pl">The most influential music icons of the '70s &amp; '80s.</desc>
+  </programme>
   <programme start="20261220060000 +0000" stop="20261220070000 +0000" channel="Vevo 90s">
     <title lang="pl">Slow Jams</title>
     <desc lang="pl">Nuthin' but slow jams.</desc>
@@ -1051556,6 +1051650,34 @@ Sezon: 2026/27.</desc>
   <programme start="20261221120000 +0000" stop="20261221130000 +0000" channel="Vevo 90s">
     <title lang="pl">Live from the '90s</title>
     <desc lang="pl">Performances from one-hit wonders to the biggest superstars of the decade.</desc>
+  </programme>
+  <programme start="20261221140000 +0000" stop="20261221150000 +0000" channel="Vevo 90s">
+    <title lang="pl">Boy vs Girl Bands</title>
+    <desc lang="pl">We're going toe-to-toe with the top boy &amp; girl bands of both decades.</desc>
+  </programme>
+  <programme start="20261221150000 +0000" stop="20261221160000 +0000" channel="Vevo 90s">
+    <title lang="pl">Feel Good Favourites</title>
+    <desc lang="pl">Let the good vibes flow with these feel good classics.</desc>
+  </programme>
+  <programme start="20261221160000 +0000" stop="20261221170000 +0000" channel="Vevo 90s">
+    <title lang="pl">R&amp;B Throwback</title>
+    <desc lang="pl">Your finest R&amp;B videos.</desc>
+  </programme>
+  <programme start="20261221170000 +0000" stop="20261221180000 +0000" channel="Vevo 90s">
+    <title lang="pl">'90s UK Number Ones</title>
+    <desc lang="pl">Every UK Number 1 from the '90s.</desc>
+  </programme>
+  <programme start="20261221180000 +0000" stop="20261221190000 +0000" channel="Vevo 90s">
+    <title lang="pl">'00s UK Number Ones</title>
+    <desc lang="pl">Every UK Number 1 from the '00s.</desc>
+  </programme>
+  <programme start="20261221190000 +0000" stop="20261221200000 +0000" channel="Vevo 90s">
+    <title lang="pl">Non-Stop Hits</title>
+    <desc lang="pl">Biggest hits from both decades.</desc>
+  </programme>
+  <programme start="20261221200000 +0000" stop="20261221210000 +0000" channel="Vevo 90s">
+    <title lang="pl">Y2K Party Essentials</title>
+    <desc lang="pl">Party to the biggest hits of the 2000s.</desc>
   </programme>
   <programme start="20261220060000 +0000" stop="20261220070000 +0000" channel="Vevo Country">
     <title lang="pl">Country Rising</title>
@@ -1051690,6 +1051812,41 @@ Sezon: 2026/27.</desc>
       <value>TV-14</value>
     </rating>
   </programme>
+  <programme start="20261221140000 +0000" stop="20261221160000 +0000" channel="Vevo Country">
+    <title lang="pl">Top Country Hits</title>
+    <desc lang="pl">The hottest country videos.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261221160000 +0000" stop="20261221170000 +0000" channel="Vevo Country">
+    <title lang="pl">DSCVR Country</title>
+    <desc lang="pl">Videos from new artists that you need to know about now.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261221170000 +0000" stop="20261221180000 +0000" channel="Vevo Country">
+    <title lang="pl">Feel Good Tunes</title>
+    <desc lang="pl">Videos to boost your mood.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261221180000 +0000" stop="20261221190000 +0000" channel="Vevo Country">
+    <title lang="pl">Country Rising</title>
+    <desc lang="pl">Fresh country videos you need to know about.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261221190000 +0000" stop="20261221210000 +0000" channel="Vevo Country">
+    <title lang="pl">Top Country Hits</title>
+    <desc lang="pl">The hottest country videos.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
   <programme start="20261220060000 +0000" stop="20261220070000 +0000" channel="Vevo Hip-Hop">
     <title lang="pl">100% Soul</title>
     <desc lang="pl">Les nouveaux sons et éternels classiques du R&amp;B et de la soul.</desc>
@@ -1051797,6 +1051954,34 @@ Sezon: 2026/27.</desc>
   <programme start="20261221120000 +0000" stop="20261221130000 +0000" channel="Vevo Hip-Hop">
     <title lang="pl">100% Rap Français</title>
     <desc lang="pl">Le meilleur du rap français.</desc>
+  </programme>
+  <programme start="20261221140000 +0000" stop="20261221150000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">DSCVR New Music</title>
+    <desc lang="pl">Découvrez tous les nouveaux talents de la scène Hip-Hop &amp; R&amp;B francophone.</desc>
+  </programme>
+  <programme start="20261221150000 +0000" stop="20261221160000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">CTRL sessions</title>
+    <desc lang="pl">Ctrl, c'est la série live de Vevo qui met en lumière les meilleurs talents issus de l'univers Rap, Trap, Drill, Jersey, Afrobeats, et bien d'autres encore.</desc>
+  </programme>
+  <programme start="20261221160000 +0000" stop="20261221170000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">100% Hits</title>
+    <desc lang="pl">Les hits incontournables des années 2000 et 2010.</desc>
+  </programme>
+  <programme start="20261221170000 +0000" stop="20261221180000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">Fresh Hits</title>
+    <desc lang="pl">Les sons les plus chauds du moment.</desc>
+  </programme>
+  <programme start="20261221180000 +0000" stop="20261221190000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">Essentiels Rap Français</title>
+    <desc lang="pl">Tous les essentiels du rap français.</desc>
+  </programme>
+  <programme start="20261221190000 +0000" stop="20261221200000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">100% Pop Urbaine</title>
+    <desc lang="pl">Le meilleur de la pop urbaine.</desc>
+  </programme>
+  <programme start="20261221200000 +0000" stop="20261221210000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">Afro Hits</title>
+    <desc lang="pl">De l'Afrobeat à l'Afropop, les clips les plus chauds du moment.</desc>
   </programme>
   <programme start="20261220060000 +0000" stop="20261220080000 +0000" channel="Vevo Pop">
     <title lang="pl">Today's Hits</title>
@@ -1051934,6 +1052119,48 @@ Sezon: 2026/27.</desc>
   <programme start="20261221110000 +0000" stop="20261221130000 +0000" channel="Vevo Pop">
     <title lang="pl">Coffee &amp; Chill</title>
     <desc lang="pl">The perfect soundtrack to start the day.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261221140000 +0000" stop="20261221160000 +0000" channel="Vevo Pop">
+    <title lang="pl">Today's Hits</title>
+    <desc lang="pl">All the biggest hits.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261221160000 +0000" stop="20261221170000 +0000" channel="Vevo Pop">
+    <title lang="pl">DSCVR Artists To Watch 2027</title>
+    <desc lang="pl">Presenting Vevo's DSCVR Artists To Watch for 2027.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261221170000 +0000" stop="20261221180000 +0000" channel="Vevo Pop">
+    <title lang="pl">Viral Hits</title>
+    <desc lang="pl">Videos making noise on social media.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261221180000 +0000" stop="20261221190000 +0000" channel="Vevo Pop">
+    <title lang="pl">Hot New Hits</title>
+    <desc lang="pl">The latest and greatest.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261221190000 +0000" stop="20261221200000 +0000" channel="Vevo Pop">
+    <title lang="pl">Best of 2026: Pop</title>
+    <desc lang="pl">2026's biggest pop music videos.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261221200000 +0000" stop="20261221210000 +0000" channel="Vevo Pop">
+    <title lang="pl">Today's Hits</title>
+    <desc lang="pl">All the biggest hits.</desc>
     <rating>
       <value>TV-14</value>
     </rating>
@@ -1054232,7 +1054459,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261221063000 +0100" stop="20261221070500 +0100" channel="Show TV">
+  <programme start="20261221063000 +0100" stop="20261221070000 +0100" channel="Show TV">
     <title lang="pl">Everest</title>
     <desc lang="pl">Młoda kobieta desperacko pragnie zdobyć sympatię i uznanie swojego ojca. Wyrusza na pełną niebezpieczeństw wyprawę, której celem jest zdobycie najwyższego szczytu świata.</desc>
     <credits>
@@ -1054256,7 +1054483,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261221070500 +0100" stop="20261221071500 +0100" channel="Show TV">
+  <programme start="20261221070000 +0100" stop="20261221071500 +0100" channel="Show TV">
     <title lang="pl">Ikony</title>
     <sub-title lang="pl">Woody Allen</sub-title>
     <desc lang="pl">Poszczególne odcinki są poświęcone legendom, których biografie do dziś budzą zainteresowanie widzów. Ich twórczość zyskała miano ponadczasowej, zaś twarze są rozpoznawalne w Polsce i na świecie.</desc>
@@ -1054269,7 +1054496,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261221071500 +0100" stop="20261221075000 +0100" channel="Show TV">
+  <programme start="20261221071500 +0100" stop="20261221074500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1054281,7 +1054508,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261221075000 +0100" stop="20261221082000 +0100" channel="Show TV">
+  <programme start="20261221074500 +0100" stop="20261221082000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1054305,7 +1054532,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261221085000 +0100" stop="20261221092500 +0100" channel="Show TV">
+  <programme start="20261221085000 +0100" stop="20261221092000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1054317,7 +1054544,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261221092500 +0100" stop="20261221113500 +0100" channel="Show TV">
+  <programme start="20261221092000 +0100" stop="20261221113000 +0100" channel="Show TV">
     <title lang="pl">Cyrano de Bergerac</title>
     <desc lang="pl">Opowieść o Cyrano De Bergeracu (Gérard Depardieu), poecie żołnierzu, bez pamięci zakochanym w swojej kuzynce (Anne Brochet), lecz przez swój niesłychanie długi nos i głębokie przekonanie o swojej brzydocie, unikającym kontaktów z płcią przeciwną. Szansą na nawiązanie jakiejkolwiek relacji z Roxaną staje się dla Cyrano pisanie do kuzynki listów w imieniu jej niezbyt biegłego w słowie wybranka, kadeta Christiana de Neuvillette'a (Vincent Perez). Dziewczyna uwiedziona płomiennymi wyznaniami wkrótce wychodzi za mąż za rywala poety. Jednak świeżo poślubiony małżonek ginie wkrótce na froncie. Towarzyszący mu poeta nie przerywa prowadzenia miłosnej korespondencji z Roxaną i w ten sposób przez następnych 14 lat pociesza zbolałą wdowę, która przechowuje rzekome listy od męża jak najcenniejsze relikwie. "Cyrano de Bergerac" to filmowa adaptacja sztuki dziewiętnastowiecznego dramaturga Edmonda Rostanda. W 1991 roku dzieło Jeana-Paula Rappeneau otrzymało nominację do Oscara w kategorii najlepszy film nieanglojęzyczny.</desc>
     <credits>
@@ -1054344,20 +1054571,20 @@ Sezon: 2026/27.</desc>
       <value>7/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221113500 +0100" stop="20261221120000 +0100" channel="Show TV">
+  <programme start="20261221113000 +0100" stop="20261221115500 +0100" channel="Show TV">
     <title lang="pl">Dziesięć najlepszych</title>
-    <sub-title lang="pl">Igrzyska Olimpijskie na wielkim ekranie</sub-title>
+    <sub-title lang="pl">Najgorsze z najgorszych filmów świątecznych</sub-title>
     <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
     <date>2018</date>
     <category lang="pl">program rozrywkowy</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4104936.jpg" />
     <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">E58</episode-num>
+    <episode-num system="onscreen">E69</episode-num>
     <rating>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261221120000 +0100" stop="20261221123000 +0100" channel="Show TV">
+  <programme start="20261221115500 +0100" stop="20261221122000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret Trzecia Strona Medalu 1</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1054370,7 +1054597,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261221123000 +0100" stop="20261221130000 +0100" channel="Show TV">
+  <programme start="20261221122000 +0100" stop="20261221125000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret A JAK! 1</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1054383,7 +1054610,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261221130000 +0100" stop="20261221133500 +0100" channel="Show TV">
+  <programme start="20261221125000 +0100" stop="20261221132000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret z Konopi 3</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1054392,6 +1054619,19 @@ Sezon: 2026/27.</desc>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa2087669.jpg" />
     <country lang="pl">"Polska"</country>
     <episode-num system="onscreen">S1E12</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261221132000 +0100" stop="20261221133500 +0100" channel="Show TV">
+    <title lang="pl">Top 13 - ranking gwiazd</title>
+    <sub-title lang="pl">Przeboje świąteczne, które zarobiły krocie</sub-title>
+    <desc lang="pl">W programie znajdzie się trochę ciekawej wiedzy. Jego idea to: sprawdzanie, prześwietlanie i wybieranie - najlepszych, najgorszych, najbogatszych, najbiedniejszych oraz fascynujących znanych osób.</desc>
+    <date>2021</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4376659.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E129</episode-num>
     <rating>
       <value>12</value>
     </rating>
@@ -1054432,7 +1054672,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261221143000 +0100" stop="20261221150500 +0100" channel="Show TV">
+  <programme start="20261221143000 +0100" stop="20261221150000 +0100" channel="Show TV">
     <title lang="pl">Moda na sukces 34</title>
     <desc lang="pl">Widzowie poznają losy kolejnych pokoleń rodziny Forresterów, prowadzącej przedsiębiorstwo związane z branżą modową. W ich życiu nie brakuje romansów, intryg ani walk o władzę.</desc>
     <credits>
@@ -1054450,20 +1054690,20 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261221150500 +0100" stop="20261221152000 +0100" channel="Show TV">
+  <programme start="20261221150000 +0100" stop="20261221151500 +0100" channel="Show TV">
     <title lang="pl">Dziesięć najlepszych</title>
-    <sub-title lang="pl">Legendarne role filmowe gwiazd muzyki</sub-title>
+    <sub-title lang="pl">Świąteczne hity filmowe</sub-title>
     <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
     <date>2018</date>
     <category lang="pl">program rozrywkowy</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4104936.jpg" />
     <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">E44</episode-num>
+    <episode-num system="onscreen">E4</episode-num>
     <rating>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261221152000 +0100" stop="20261221155000 +0100" channel="Show TV">
+  <programme start="20261221151500 +0100" stop="20261221154000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret Czwarta Fala 1</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1054476,7 +1054716,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261221155000 +0100" stop="20261221162000 +0100" channel="Show TV">
+  <programme start="20261221154000 +0100" stop="20261221161000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1054488,7 +1054728,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261221162000 +0100" stop="20261221165000 +0100" channel="Show TV">
+  <programme start="20261221161000 +0100" stop="20261221164000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1054500,15 +1054740,28 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261221165000 +0100" stop="20261221170000 +0100" channel="Show TV">
+  <programme start="20261221164000 +0100" stop="20261221165000 +0100" channel="Show TV">
     <title lang="pl">Skąd ja Cię znam</title>
-    <sub-title lang="pl">Slash</sub-title>
+    <sub-title lang="pl">Meghan Markle</sub-title>
     <desc lang="pl">Nieodkryte dotąd kulisy sławy wschodzących gwiazd. W każdym odcinku zostanie przedstawiona postać, która obecnie wspina się na szczyty popularności, ale początki jej kariery wydają się mgliste.</desc>
     <date>2018</date>
     <category lang="pl">cykl reportaży</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3897321.jpg" />
     <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">E8</episode-num>
+    <episode-num system="onscreen">E2</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261221165000 +0100" stop="20261221170000 +0100" channel="Show TV">
+    <title lang="pl">Muzyczny express gold</title>
+    <sub-title lang="pl">Weselne przeboje</sub-title>
+    <desc lang="pl">W programie pojawią się największe gwiazdy muzyki i klasyczne przeboje. Poświęcony jest również fenomenom w światowej muzyce rozrywkowej.</desc>
+    <date>2018</date>
+    <category lang="pl">program muzyczny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5950677.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E23</episode-num>
     <rating>
       <value>12</value>
     </rating>
@@ -1054590,7 +1054843,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261221201500 +0100" stop="20261221214000 +0100" channel="Show TV">
+  <programme start="20261221201500 +0100" stop="20261221213500 +0100" channel="Show TV">
     <title lang="pl">Lata 90</title>
     <desc lang="pl">Widzowie poznają historie przestępców z mafijnego podziemia, działających w ostatniej dekadzie XX wieku.</desc>
     <credits>
@@ -1054602,14 +1054855,14 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
     </credits>
     <date>2022</date>
     <category lang="pl">serial kryminalny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4777389.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028651.jpg" />
     <country lang="pl">"Czechy"</country>
     <episode-num system="onscreen">S1E2</episode-num>
     <rating>
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261221214000 +0100" stop="20261221235500 +0100" channel="Show TV">
+  <programme start="20261221213500 +0100" stop="20261221235000 +0100" channel="Show TV">
     <title lang="pl">Sabrina</title>
     <desc lang="pl">Akcja filmu rozgrywa się wśród rekinów finansjery z Long Island. Tytułowa bohaterka, Sabrina Fairchild (Audrey Hepburn), jest tylko córką szofera zamożnych państwa Larrabee. Młoda, skromna i atrakcyjna dziewczyna marzy jednak o innym życiu. Chciałaby pewnego dnia znaleźć się w samym centrum niedostępnego dla niej kręgu, który obecnie może oglądać jedynie przez szybę służbowego samochodu. Sabrina podkochuje się w Davidzie (William Holden), młodszym z synów Larrabee, który korzysta ze wszystkich przyjemności tego świata. Wybranek jednak nie odwzajemnia jej uczuć. Załamana dziewczyna usiłuje nawet popełnić samobójstwo. Tymczasem ojciec postanawia wysłać córkę do Paryża, gdzie dziewczyna ma zgłębiać tajniki sztuki kulinarnej, by w przyszło ci zostać dobrą służącą. Jej losy potoczą się jednak zupełnie inaczej..</desc>
     <credits>
@@ -1054636,7 +1054889,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221235500 +0100" stop="20261222014500 +0100" channel="Show TV">
+  <programme start="20261221235000 +0100" stop="20261222014000 +0100" channel="Show TV">
     <title lang="pl">Lody na patyku 2</title>
     <desc lang="pl">Druga część kultowej serii. Izrael, lata 50. XX w. Troje nieodłącznych, szkolnych przyjaciół - Benji (Yftach Katzur), Huey (Zachi Noy) i Bobby (Jonathan Sagall) spędza czas głównie na podrywaniu dziewczyn. Wrażliwy i romantyczny Benji znowu się zakochuje. Tym razem wybranką jego serca jest Tammy (Yvonne Michaels). Chłopak zupełnie traci dla niej głowę. W końcu udaje mu się zaprosić dziewczynę na randkę. Podczas imprezy u Hueya Benji próbuje namówić Tammy na seks. Ta obrażona wychodzi, a sytuacje wykorzystuje Martha (Rachel Steiner), dziewczyna gospodarza imprezy. Ostatecznie między przyjaciółmi dochodzi do kłótni - trójka oskarża się kolejno o zdradę i kłamstwa.</desc>
     <credits>
@@ -1054654,7 +1054907,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
     </credits>
     <date>1979</date>
     <category lang="pl">komedia obyczajowa</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028562.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028617.jpg" />
     <country lang="pl">"Izrael","RFN"</country>
     <rating>
       <value>18</value>
@@ -1054663,7 +1054916,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>3/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222014500 +0100" stop="20261222022000 +0100" channel="Show TV">
+  <programme start="20261222014000 +0100" stop="20261222021500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1054675,7 +1054928,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261222022000 +0100" stop="20261222025500 +0100" channel="Show TV">
+  <programme start="20261222021500 +0100" stop="20261222024500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1054687,7 +1054940,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261222025500 +0100" stop="20261222033000 +0100" channel="Show TV">
+  <programme start="20261222024500 +0100" stop="20261222032000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1054699,7 +1054952,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261222033000 +0100" stop="20261222040500 +0100" channel="Show TV">
+  <programme start="20261222032000 +0100" stop="20261222035500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1054711,7 +1054964,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261222040500 +0100" stop="20261222044000 +0100" channel="Show TV">
+  <programme start="20261222035500 +0100" stop="20261222043000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1054723,7 +1054976,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261222044000 +0100" stop="20261222051500 +0100" channel="Show TV">
+  <programme start="20261222043000 +0100" stop="20261222050500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1054735,7 +1054988,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261222051500 +0100" stop="20261222060000 +0100" channel="Show TV">
+  <programme start="20261222050500 +0100" stop="20261222053500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1054743,6 +1054996,17 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
     <country lang="pl">"Polska"</country>
     <episode-num system="onscreen">S1E29</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261222053500 +0100" stop="20261222060000 +0100" channel="Show TV">
+    <title lang="pl">Gość Red Carpet TV</title>
+    <sub-title lang="pl">Hanna Bakuła</sub-title>
+    <desc lang="pl">Sylwetki nietuzinkowych, intrygujących postaci kultury i show-biznesu - m.in.: piosenkarzy, aktorów, pisarzy czy projektantów mody. W programie znajdą się również wywiady z tymi osobami.</desc>
+    <category lang="pl">wywiad</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3544430.jpg" />
+    <episode-num system="onscreen">E3</episode-num>
     <rating>
       <value>12</value>
     </rating>
@@ -1055767,20 +1056031,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224054000 +0100" stop="20261224054500 +0100" channel="Show TV">
-    <title lang="pl">Dziesięć najlepszych</title>
-    <sub-title lang="pl">Świąteczne hity filmowe</sub-title>
-    <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
-    <date>2018</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4104936.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">E4</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261224054500 +0100" stop="20261224060000 +0100" channel="Show TV">
+  <programme start="20261224054000 +0100" stop="20261224060000 +0100" channel="Show TV">
     <title lang="pl">Dziesięć najlepszych</title>
     <sub-title lang="pl">Świąteczne hity filmowe</sub-title>
     <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
@@ -1055877,7 +1056128,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224085500 +0100" stop="20261224103500 +0100" channel="Show TV">
+  <programme start="20261224085500 +0100" stop="20261224104000 +0100" channel="Show TV">
     <title lang="pl">Herod Wielki</title>
     <desc lang="pl">Władca Judei, Herod (Edmund Purdom), przebywa w niewoli u Rzymian. Jego oddany porucznik, Aaron (Alberto Lupo), jest przekonany, że monarcha nie żyje. W tej sytuacji musi spełnić obietnicę, którą kiedyś dał swemu panu, i zabić królową. Nie potrafi jednak zamordować kobiety, zamiast tego pomaga jej przejść bezpiecznie przez pustynię, a następnie pozwala odejść. Niebawem wróg zwraca Herodowi wolność. Po powrocie do pałacu dowiaduje się od syna, Antypasa (Corrado Pani), o zdradzie wiernego żołnierza.</desc>
     <credits>
@@ -1055904,7 +1056155,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>5/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224103500 +0100" stop="20261224121500 +0100" channel="Show TV">
+  <programme start="20261224104000 +0100" stop="20261224122000 +0100" channel="Show TV">
     <title lang="pl">Złote węgorze</title>
     <desc lang="pl">Żydowski chłopiec pasjonuje się łowieniem ryb. Zaszczepiona przez ojca (Vladimír Menšík) namiętność staje się deską ratunku dla całej rodziny w dramatycznych okolicznościach II wojny światowej.</desc>
     <credits>
@@ -1055921,7 +1056172,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>7/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224121500 +0100" stop="20261224125000 +0100" channel="Show TV">
+  <programme start="20261224122000 +0100" stop="20261224125500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1055933,7 +1056184,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224125000 +0100" stop="20261224132500 +0100" channel="Show TV">
+  <programme start="20261224125500 +0100" stop="20261224133000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1055945,61 +1056196,60 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224132500 +0100" stop="20261224135500 +0100" channel="Show TV">
-    <title lang="pl">Moda na sukces 34</title>
-    <desc lang="pl">Widzowie poznają losy kolejnych pokoleń rodziny Forresterów, prowadzącej przedsiębiorstwo związane z branżą modową. W ich życiu nie brakuje romansów, intryg ani walk o władzę.</desc>
+  <programme start="20261224133000 +0100" stop="20261224150500 +0100" channel="Show TV">
+    <title lang="pl">Wesołych świąt</title>
+    <desc lang="pl">Corey (Ashley Newbrough) pracuje w sklepie z antykami, który prowadzi jej mama. Wraz z nadejściem okresu bożonarodzeniowego organizuje świąteczny konkurs. Chce w ten sposób uczcić pamięć swojego zmarłego ojca. Kiedy Corey poznaje Rydera (Kyle Dean Massey), który odwiedza sklep, zaczyna się zastanawiać nad poważnymi zmianami w swoim życiu. Rozważa, czy nie powinna wrócić do swoich dawnych marzeń o karierze reżyserki teatralnej. Podjęcie decyzji nie jest jednak łatwe. Aby spełnić to marzenie, Corey musiałaby wyjechać z miasta.</desc>
     <credits>
-      <actor>Ridge Forrester - Thorsten Kaye</actor>
-      <actor>Brooke Logan Forrester - Katherine Kelly Lang</actor>
-      <actor>Eric Forrester - John McCook</actor>
-      <actor>Shauna Fulton - Denise Richards</actor>
+      <director>Jake Helgren</director>
+      <actor>Corey Calvin - Ashley Newbrough</actor>
+      <actor>Ryder Donnelly - Kyle Dean Massey</actor>
+      <actor>Jillian Winters - Lindsey Gort</actor>
+      <actor>Davey Wallace - John DeLuca</actor>
+      <actor>Dorothy Calvin - Stepfanie Kramer</actor>
+      <actor>Mindy - Ashley Fink</actor>
+      <actor>Cole - Spencer Squire</actor>
+      <actor>Deanna - Alice Hunter</actor>
+      <actor>Victoria - Courtney Hope</actor>
+      <actor>Gayle Donnelly - Kathleen Kinmont</actor>
     </credits>
     <date>2019</date>
-    <category lang="pl">serial obyczajowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5624043.jpg" />
+    <category lang="pl">komedia romantyczna</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028625.jpg" />
     <country lang="pl">"USA"</country>
-    <episode-num system="onscreen">S34E8413</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+    <star-rating>
+      <value>5/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261224150500 +0100" stop="20261224153000 +0100" channel="Show TV">
+    <title lang="pl">Top 13 - ranking gwiazd</title>
+    <sub-title lang="pl">Przeboje świąteczne, które zarobiły krocie</sub-title>
+    <desc lang="pl">W programie znajdzie się trochę ciekawej wiedzy. Jego idea to: sprawdzanie, prześwietlanie i wybieranie - najlepszych, najgorszych, najbogatszych, najbiedniejszych oraz fascynujących znanych osób.</desc>
+    <date>2021</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4376659.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E129</episode-num>
     <rating>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224135500 +0100" stop="20261224142500 +0100" channel="Show TV">
-    <title lang="pl">Moda na sukces 34</title>
-    <desc lang="pl">Widzowie poznają losy kolejnych pokoleń rodziny Forresterów, prowadzącej przedsiębiorstwo związane z branżą modową. W ich życiu nie brakuje romansów, intryg ani walk o władzę.</desc>
-    <credits>
-      <actor>Ridge Forrester - Thorsten Kaye</actor>
-      <actor>Brooke Logan Forrester - Katherine Kelly Lang</actor>
-      <actor>Eric Forrester - John McCook</actor>
-      <actor>Shauna Fulton - Denise Richards</actor>
-    </credits>
-    <date>2019</date>
-    <category lang="pl">serial obyczajowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5624043.jpg" />
-    <country lang="pl">"USA"</country>
-    <episode-num system="onscreen">S34E8414</episode-num>
+  <programme start="20261224153000 +0100" stop="20261224154500 +0100" channel="Show TV">
+    <title lang="pl">Dziesięć najlepszych</title>
+    <sub-title lang="pl">Świąteczne hity filmowe</sub-title>
+    <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
+    <date>2018</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4104936.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E4</episode-num>
     <rating>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224142500 +0100" stop="20261224150000 +0100" channel="Show TV">
-    <title lang="pl">Moda na sukces 34</title>
-    <desc lang="pl">Widzowie poznają losy kolejnych pokoleń rodziny Forresterów, prowadzącej przedsiębiorstwo związane z branżą modową. W ich życiu nie brakuje romansów, intryg ani walk o władzę.</desc>
-    <credits>
-      <actor>Ridge Forrester - Thorsten Kaye</actor>
-      <actor>Brooke Logan Forrester - Katherine Kelly Lang</actor>
-      <actor>Eric Forrester - John McCook</actor>
-      <actor>Shauna Fulton - Denise Richards</actor>
-    </credits>
-    <date>2019</date>
-    <category lang="pl">serial obyczajowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5624043.jpg" />
-    <country lang="pl">"USA"</country>
-    <episode-num system="onscreen">S34E8415</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261224150000 +0100" stop="20261224165500 +0100" channel="Show TV">
+  <programme start="20261224154500 +0100" stop="20261224174500 +0100" channel="Show TV">
     <title lang="pl">Gigi</title>
     <desc lang="pl">Paryż, przełom XIX i XX wieku. Młodziutka Gigi (Leslie Caron) jest sierotą. Uroczą dziewczynę wychowują babcia i ciotka. Chcą, by ich podopieczna zrobiła karierę w wyższych sferach i wyszła bogato za mąż. Idealnym kandydatem wydaje się bratanek przyjaciela domu Honoré Lachaille'a (Maurice Chevalier), bardzo zamożny Gaston (Louis Jourdan). Mężczyzna negocjuje z ciotką Gigi kontrakt zabezpieczający przyszłość dziewczyny. Gdy ona się o tym dowiaduje, wpada w złość. Sprzeciwia się planom rodziny, choć kocha Gastona. Wkrótce on uświadamia sobie, że Gigi znaczy dla niego więcej, niż sądził... Muzyczna komedia w reżyserii twórcy "Amerykanina w Paryżu" nagrodzona aż dziewięcioma Oscarami. Scenariusz filmu powstał na podstawie powieści Colette. Kilka piosenek z "Gigi", m.in. "Thank Heaven for Little Girles", stało się ponadczasowymi przebojami.</desc>
     <credits>
@@ -1056024,487 +1056274,18 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>9/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224165500 +0100" stop="20261224172000 +0100" channel="Show TV">
-    <title lang="pl">Top 13 - ranking gwiazd</title>
-    <sub-title lang="pl">Przeboje świąteczne, które zarobiły krocie</sub-title>
-    <desc lang="pl">W programie znajdzie się trochę ciekawej wiedzy. Jego idea to: sprawdzanie, prześwietlanie i wybieranie - najlepszych, najgorszych, najbogatszych, najbiedniejszych oraz fascynujących znanych osób.</desc>
-    <date>2021</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4376659.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">E129</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261224172000 +0100" stop="20261224173500 +0100" channel="Show TV">
-    <title lang="pl">Dziesięć najlepszych</title>
-    <sub-title lang="pl">Świąteczne hity filmowe</sub-title>
-    <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
-    <date>2018</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4104936.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">E4</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261224173500 +0100" stop="20261224183000 +0100" channel="Show TV">
+  <programme start="20261224174500 +0100" stop="20261224185000 +0100" channel="Show TV">
     <title lang="pl">Koncert kolęd</title>
     <desc lang="pl">Widzowie usłyszą tradycyjne polskie kolędy w nieco odświeżonej aranżacji. Utwory bożonarodzeniowe wykonuje utalentowana młodzież z Kęt.</desc>
     <date>2021</date>
     <category lang="pl">koncert</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984469.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984464.jpg" />
     <country lang="pl">"Polska"</country>
     <rating>
       <value>7</value>
     </rating>
   </programme>
-  <programme start="20261224183000 +0100" stop="20261224201500 +0100" channel="Show TV">
-    <title lang="pl">Żona dla Mikołaja</title>
-    <desc lang="pl">Los Angeles. Od śmierci męża Beth (Crystal Bernard) samotnie wychowuje synka, Jake'a (Dominic Scott Kay). Pracująca w branży reklamowej kobieta utraciła wiarę w miłość. Zbliża się Boże Narodzenie. Beth szykuje kampanię promującą najnowszy produkt. Chce do niej zaangażować kogoś, kto wcieli się w postać Świętego Mikołaja. Sama Beth nie wierzy w niego i usiłuje wytłumaczyć Jake'owi, że ktoś taki naprawdę nie istnieje. Mimo to jej syn pisze do Mikołaja list z prośbą o nowego tatę. Tymczasem na biegunie północnym syn Świętego Mikołaja, Nick (Steve Guttenberg), szykuje się do przejęcia obowiązków ojca. Najpierw musi jednak znaleźć sobie żonę. Wkrótce Nick otrzymuje list Jake'a i zaczyna interesować się Beth. Niestety, przywrócenie kobiecie wiary w miłość wcale nie będzie łatwe.</desc>
-    <credits>
-      <director>Harvey Frost</director>
-      <actor>Nick - Steve Guttenberg</actor>
-      <actor>Beth - Crystal Bernard</actor>
-      <actor>Jake - Dominic Scott Kay</actor>
-      <actor>Andrew - Thomas Calabro</actor>
-      <actor>Ernst - Armin Shimerman</actor>
-      <actor>Hennesy - Sebastian Tillinger</actor>
-      <actor>Amy - Wendy Braun</actor>
-      <actor>Christian - Cody Arens</actor>
-      <actor>Marilyn - Samantha Bennett</actor>
-      <actor>Mrs. Claus - Marcia Ann Burrs</actor>
-    </credits>
-    <date>2004</date>
-    <category lang="pl">film familijny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa480064.jpg" />
-    <country lang="pl">"USA"</country>
-    <rating>
-      <value>12</value>
-    </rating>
-    <star-rating>
-      <value>5/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261224201500 +0100" stop="20261224230000 +0100" channel="Show TV">
-    <title lang="pl">Prawdziwe kłamstwa</title>
-    <desc lang="pl">Harry Tasker (Arnold Schwarzenegger), zapracowany handlowiec, jest w rzeczywistości superagentem tajnej komórki kontrwywiadu USA. O prawdziwej profesji Taskera nie wie nikt, nawet jego żona, Helen (Jamie Lee Curtis), która - znudzona szczęśliwym, ale monotonnym małżeństwem - marzy o ekscytującej przygodzie. Na razie emocje zapewnia jej Simon (Bill Paxton) - sprzedawca samochodów, który uwodzi panią Tasker, podając się za szpiega. Gdy Harry dowiaduje się o tej znajomości, postanawia zaaranżować intrygę, która zdemaskuje Simona, zapewniając Helen emocje, o których tak marzy. W misterny plan Taskera włączają się jednak dowodzeni przez Salima Abu Aziza (Art Malik) arabscy terroryści. Efektownie zrealizowany, dowcipny i trzymający w napięciu film.</desc>
-    <credits>
-      <director>James Cameron</director>
-      <actor>Harry - Arnold Schwarzenegger</actor>
-      <actor>Helen - Jamie Lee Curtis</actor>
-      <actor>Gib - Tom Arnold</actor>
-      <actor>Simon - Bill Paxton</actor>
-      <actor>Juno - Tia Carrere</actor>
-      <actor>Aziz - Art Malik</actor>
-      <actor>Dana - Eliza Dushku</actor>
-      <actor>Faisil - Grant Heslov</actor>
-      <actor>Khaled - Marshall Manesh</actor>
-      <actor>Colonel - James Allen</actor>
-    </credits>
-    <date>1994</date>
-    <category lang="pl">komedia sensacyjna</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa19043.jpg" />
-    <country lang="pl">"USA"</country>
-    <rating>
-      <value>16</value>
-    </rating>
-    <star-rating>
-      <value>6/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261224230000 +0100" stop="20261224234000 +0100" channel="Show TV">
-    <title lang="pl">Kabaret bez granic</title>
-    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
-    <date>2024</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">S1E27</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261224234000 +0100" stop="20261225013500 +0100" channel="Show TV">
-    <title lang="pl">Czarne święta</title>
-    <desc lang="pl">Wigilia Bożego Narodzenia. Do żeńskiego akademika, w którym mieszkają m.in. Jess (Olivia Husse) oraz Clare Harrison (Lynne Griffin), włamuje się niebezpieczny psychopata. Znajduje kryjówkę na strychu. Żadna z dziewczyn nie zdaje sobie sprawy z tego, co się stało. Nikt też nie zauważa śmierci pierwszej z nich. Śledztwo zostaje wszczęte dopiero, gdy nie pojawia się na spotkaniu z ojcem. Jakiś czas później studentki zaczynają otrzymywać tajemnicze telefony - ze słuchawki dobiegają nieludzkie jęki, piski, krzyki. Tymczasem giną kolejne osoby. Trop wiedzie do partnera jednej z ofiar.</desc>
-    <credits>
-      <director>Bob Clark</director>
-      <actor>Jess - Olivia Hussey</actor>
-      <actor>Peter - Keir Dullea</actor>
-      <actor>Barb - Margot Kidder</actor>
-      <actor>Lt. Ken Fuller - John Saxon</actor>
-      <actor>Mrs. Mac - Marian Waldman</actor>
-      <actor>Phyl - Andrea Martin</actor>
-      <actor>Mr. Harrison - James Edmond</actor>
-      <actor>Sargeant Nash - Douglas McGrath</actor>
-      <actor>Chris Hayden - Art Hindle</actor>
-      <actor>Clare Harrison - Lynne Griffin</actor>
-    </credits>
-    <date>1974</date>
-    <category lang="pl">horror</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028504.jpg" />
-    <country lang="pl">"Kanada"</country>
-    <rating>
-      <value>18</value>
-    </rating>
-    <star-rating>
-      <value>6/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261225013500 +0100" stop="20261225021000 +0100" channel="Show TV">
-    <title lang="pl">Kabaret bez granic</title>
-    <sub-title lang="pl">Kabaret Trzecia Strona Medalu 2</sub-title>
-    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
-    <date>2024</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4113729.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">S1E2</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225021000 +0100" stop="20261225024500 +0100" channel="Show TV">
-    <title lang="pl">Kabaret bez granic</title>
-    <sub-title lang="pl">Kabaret z Konopi 1</sub-title>
-    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
-    <date>2024</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa2087669.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">S1E10</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225024500 +0100" stop="20261225032000 +0100" channel="Show TV">
-    <title lang="pl">Kabaret bez granic</title>
-    <sub-title lang="pl">Kabaret z Konopi 2</sub-title>
-    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
-    <date>2024</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa2087669.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">S1E11</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225032000 +0100" stop="20261225035000 +0100" channel="Show TV">
-    <title lang="pl">Kabaret bez granic</title>
-    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
-    <date>2024</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">S1E29</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225035000 +0100" stop="20261225042500 +0100" channel="Show TV">
-    <title lang="pl">Kabaret bez granic</title>
-    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
-    <date>2024</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">S1E33</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225042500 +0100" stop="20261225050000 +0100" channel="Show TV">
-    <title lang="pl">Kabaret bez granic</title>
-    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
-    <date>2024</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">S1E34</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225050000 +0100" stop="20261225053500 +0100" channel="Show TV">
-    <title lang="pl">Kabaret bez granic</title>
-    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
-    <date>2024</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">S1E35</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225053500 +0100" stop="20261225054500 +0100" channel="Show TV">
-    <title lang="pl">Cannes 2024</title>
-    <desc lang="pl">Relacje z 77. Festiwalu Filmowego w Cannes 2024.</desc>
-    <date>2024</date>
-    <category lang="pl">magazyn kulturalny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5950681.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">E11</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225054500 +0100" stop="20261225060000 +0100" channel="Show TV">
-    <title lang="pl">Dziesięć najlepszych</title>
-    <sub-title lang="pl">Świąteczne hity filmowe</sub-title>
-    <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
-    <date>2018</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4104936.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">E4</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225060000 +0100" stop="20261225064500 +0100" channel="Show TV">
-    <title lang="pl">Everest</title>
-    <desc lang="pl">Młoda kobieta desperacko pragnie zdobyć sympatię i uznanie swojego ojca. Wyrusza na pełną niebezpieczeństw wyprawę, której celem jest zdobycie najwyższego szczytu świata.</desc>
-    <credits>
-      <actor>Anjali - Shamata Anchan</actor>
-      <actor>Arjun Sabharwal - Sahil Salathia</actor>
-      <actor>Aakash Joshi - Rohan Gandotra</actor>
-      <actor>Major Sameer Khanna - Mohan Kapur</actor>
-      <actor>Colonel Arun Abhyankar - Milind Gunaji</actor>
-      <actor>Ramesh Rungta - Rajat Kapoor</actor>
-      <actor>Pashang - Buddya Sunari Magar</actor>
-      <actor>Sarita Rawat - Kishori Shahane</actor>
-      <actor>Brigadier Jagat Singh Rawat - Manish Chaudhari</actor>
-      <actor>Shikha Amma - Suhasini Mulay</actor>
-    </credits>
-    <date>2014</date>
-    <category lang="pl">serial katastroficzny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5808335.jpg" />
-    <country lang="pl">"Indie"</country>
-    <episode-num system="onscreen">S1E28</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225064500 +0100" stop="20261225071500 +0100" channel="Show TV">
-    <title lang="pl">Everest</title>
-    <desc lang="pl">Młoda kobieta desperacko pragnie zdobyć sympatię i uznanie swojego ojca. Wyrusza na pełną niebezpieczeństw wyprawę, której celem jest zdobycie najwyższego szczytu świata.</desc>
-    <credits>
-      <actor>Anjali - Shamata Anchan</actor>
-      <actor>Arjun Sabharwal - Sahil Salathia</actor>
-      <actor>Aakash Joshi - Rohan Gandotra</actor>
-      <actor>Major Sameer Khanna - Mohan Kapur</actor>
-      <actor>Colonel Arun Abhyankar - Milind Gunaji</actor>
-      <actor>Ramesh Rungta - Rajat Kapoor</actor>
-      <actor>Pashang - Buddya Sunari Magar</actor>
-      <actor>Sarita Rawat - Kishori Shahane</actor>
-      <actor>Brigadier Jagat Singh Rawat - Manish Chaudhari</actor>
-      <actor>Shikha Amma - Suhasini Mulay</actor>
-    </credits>
-    <date>2014</date>
-    <category lang="pl">serial katastroficzny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5808335.jpg" />
-    <country lang="pl">"Indie"</country>
-    <episode-num system="onscreen">S1E29</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225071500 +0100" stop="20261225075000 +0100" channel="Show TV">
-    <title lang="pl">Kabaret bez granic</title>
-    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
-    <date>2024</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">S1E23</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225075000 +0100" stop="20261225082000 +0100" channel="Show TV">
-    <title lang="pl">Kabaret bez granic</title>
-    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
-    <date>2024</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">S1E48</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225082000 +0100" stop="20261225085000 +0100" channel="Show TV">
-    <title lang="pl">Kabaret bez granic</title>
-    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
-    <date>2024</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">S1E47</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225085000 +0100" stop="20261225090500 +0100" channel="Show TV">
-    <title lang="pl">Vidocówka</title>
-    <desc lang="pl">Pasjonujący program, ukazujący zapierające dech w piersiach widoki z perspektywy drona. Widzowie podziwiają piękno przyrody i malownicze krajobrazy.</desc>
-    <date>2024</date>
-    <category lang="pl">magazyn przyrodniczy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5950678.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">E17</episode-num>
-    <rating>
-      <value>7</value>
-    </rating>
-  </programme>
-  <programme start="20261225090500 +0100" stop="20261225105000 +0100" channel="Show TV">
-    <title lang="pl">Stary Testament</title>
-    <desc lang="pl">Król Syrii wygnał Żydów z Ziemi Świętej. Nie mogąc się z tym pogodzić, zbierają oni wojska, by powrócić do Jeruzalem.</desc>
-    <credits>
-      <director>Gianfranco Parolini</director>
-      <actor>Simone - Brad Harris</actor>
-      <actor>Miza - Margaret Taylor</actor>
-      <actor>Diotima - Mara Lane</actor>
-      <actor>Namele - Philippe Hersent</actor>
-      <actor>Mattatia - Carlo Tamberlani</actor>
-      <actor>Apollonio - Jacques Berthier</actor>
-      <actor>Gionata - Enzo Doria</actor>
-    </credits>
-    <date>1962</date>
-    <category lang="pl">film przygodowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028615.jpg" />
-    <country lang="pl">"Włochy","Francja"</country>
-    <rating>
-      <value>12</value>
-    </rating>
-    <star-rating>
-      <value>3/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261225105000 +0100" stop="20261225121000 +0100" channel="Show TV">
-    <title lang="pl">Dziadek do orzechów</title>
-    <desc lang="pl">Po wigilijnym przyjęciu Marie marzy o świecie, w którym zabawki ożywają. Jej ukochany Dziadek do Orzechów walczy o nią z Królem Myszy. Zostaje przemieniony w księcia, gdy Marie ratuje mu życie.</desc>
-    <credits>
-      <director>Emile Ardolino</director>
-      <actor>The Nutcracker - Macaulay Culkin</actor>
-      <actor>Marie Stahlbaum - Jessica Lynn Cohen</actor>
-      <actor>The Sugarplum Fairy - Darci Kistler</actor>
-      <actor>The Sugarplum Fairy's Cavalier - Damian Woetzel</actor>
-      <actor>Dewdrop - Kyra Nichols</actor>
-      <actor>Coffee - Wendy Whelan</actor>
-      <actor>Marzipan - Margaret Tracey</actor>
-      <actor>Tea - Gen Horiuchi</actor>
-      <actor>Candy Cane - Tom Gold</actor>
-      <actor>Hot Chocolate - Lourdes López</actor>
-    </credits>
-    <date>1993</date>
-    <category lang="pl">baśń filmowa</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa2012030.jpg" />
-    <country lang="pl">"USA"</country>
-    <rating>
-      <value>12</value>
-    </rating>
-    <star-rating>
-      <value>5/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261225121000 +0100" stop="20261225124000 +0100" channel="Show TV">
-    <title lang="pl">Kabaret bez granic</title>
-    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
-    <date>2024</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">S1E27</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225124000 +0100" stop="20261225131500 +0100" channel="Show TV">
-    <title lang="pl">Kabaret bez granic</title>
-    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
-    <date>2024</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">S1E29</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225131500 +0100" stop="20261225133000 +0100" channel="Show TV">
-    <title lang="pl">Top 13 - ranking gwiazd</title>
-    <sub-title lang="pl">Najpiękniejszych zakątki świata z klimatem Bożego narodzenia</sub-title>
-    <desc lang="pl">W programie znajdzie się trochę ciekawej wiedzy. Jego idea to: sprawdzanie, prześwietlanie i wybieranie - najlepszych, najgorszych, najbogatszych, najbiedniejszych oraz fascynujących znanych osób.</desc>
-    <date>2021</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4376659.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">E126</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225133000 +0100" stop="20261225140000 +0100" channel="Show TV">
-    <title lang="pl">Moda na sukces 34</title>
-    <desc lang="pl">Widzowie poznają losy kolejnych pokoleń rodziny Forresterów, prowadzącej przedsiębiorstwo związane z branżą modową. W ich życiu nie brakuje romansów, intryg ani walk o władzę.</desc>
-    <credits>
-      <actor>Ridge Forrester - Thorsten Kaye</actor>
-      <actor>Brooke Logan Forrester - Katherine Kelly Lang</actor>
-      <actor>Eric Forrester - John McCook</actor>
-      <actor>Shauna Fulton - Denise Richards</actor>
-    </credits>
-    <date>2019</date>
-    <category lang="pl">serial obyczajowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5624043.jpg" />
-    <country lang="pl">"USA"</country>
-    <episode-num system="onscreen">S34E8414</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225140000 +0100" stop="20261225143500 +0100" channel="Show TV">
-    <title lang="pl">Moda na sukces 34</title>
-    <desc lang="pl">Widzowie poznają losy kolejnych pokoleń rodziny Forresterów, prowadzącej przedsiębiorstwo związane z branżą modową. W ich życiu nie brakuje romansów, intryg ani walk o władzę.</desc>
-    <credits>
-      <actor>Ridge Forrester - Thorsten Kaye</actor>
-      <actor>Brooke Logan Forrester - Katherine Kelly Lang</actor>
-      <actor>Eric Forrester - John McCook</actor>
-      <actor>Shauna Fulton - Denise Richards</actor>
-    </credits>
-    <date>2019</date>
-    <category lang="pl">serial obyczajowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5624043.jpg" />
-    <country lang="pl">"USA"</country>
-    <episode-num system="onscreen">S34E8415</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225143500 +0100" stop="20261225150500 +0100" channel="Show TV">
-    <title lang="pl">Moda na sukces 34</title>
-    <desc lang="pl">Widzowie poznają losy kolejnych pokoleń rodziny Forresterów, prowadzącej przedsiębiorstwo związane z branżą modową. W ich życiu nie brakuje romansów, intryg ani walk o władzę.</desc>
-    <credits>
-      <actor>Ridge Forrester - Thorsten Kaye</actor>
-      <actor>Brooke Logan Forrester - Katherine Kelly Lang</actor>
-      <actor>Eric Forrester - John McCook</actor>
-      <actor>Shauna Fulton - Denise Richards</actor>
-    </credits>
-    <date>2019</date>
-    <category lang="pl">serial obyczajowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5624043.jpg" />
-    <country lang="pl">"USA"</country>
-    <episode-num system="onscreen">S34E8416</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225150500 +0100" stop="20261225165000 +0100" channel="Show TV">
+  <programme start="20261224185000 +0100" stop="20261224204000 +0100" channel="Show TV">
     <title lang="pl">Świąteczny romans</title>
     <desc lang="pl">Właścicielka kwiaciarni, Poppy, próbując ratować swój upadający biznes, startuje w konkursie florystycznym. W trakcie rywalizacji orientuje się, że główny konkurent Garrett nie jest jej obojętny.</desc>
     <credits>
@@ -1056531,7 +1056312,339 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>5/10</value>
     </star-rating>
   </programme>
-  <programme start="20261225165000 +0100" stop="20261225205000 +0100" channel="Show TV">
+  <programme start="20261224204000 +0100" stop="20261224232500 +0100" channel="Show TV">
+    <title lang="pl">Prawdziwe kłamstwa</title>
+    <desc lang="pl">Harry Tasker (Arnold Schwarzenegger), zapracowany handlowiec, jest w rzeczywistości superagentem tajnej komórki kontrwywiadu USA. O prawdziwej profesji Taskera nie wie nikt, nawet jego żona, Helen (Jamie Lee Curtis), która - znudzona szczęśliwym, ale monotonnym małżeństwem - marzy o ekscytującej przygodzie. Na razie emocje zapewnia jej Simon (Bill Paxton) - sprzedawca samochodów, który uwodzi panią Tasker, podając się za szpiega. Gdy Harry dowiaduje się o tej znajomości, postanawia zaaranżować intrygę, która zdemaskuje Simona, zapewniając Helen emocje, o których tak marzy. W misterny plan Taskera włączają się jednak dowodzeni przez Salima Abu Aziza (Art Malik) arabscy terroryści. Efektownie zrealizowany, dowcipny i trzymający w napięciu film.</desc>
+    <credits>
+      <director>James Cameron</director>
+      <actor>Harry - Arnold Schwarzenegger</actor>
+      <actor>Helen - Jamie Lee Curtis</actor>
+      <actor>Gib - Tom Arnold</actor>
+      <actor>Simon - Bill Paxton</actor>
+      <actor>Juno - Tia Carrere</actor>
+      <actor>Aziz - Art Malik</actor>
+      <actor>Dana - Eliza Dushku</actor>
+      <actor>Faisil - Grant Heslov</actor>
+      <actor>Khaled - Marshall Manesh</actor>
+      <actor>Colonel - James Allen</actor>
+    </credits>
+    <date>1994</date>
+    <category lang="pl">komedia sensacyjna</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa19043.jpg" />
+    <country lang="pl">"USA"</country>
+    <rating>
+      <value>16</value>
+    </rating>
+    <star-rating>
+      <value>6/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261224232500 +0100" stop="20261225012500 +0100" channel="Show TV">
+    <title lang="pl">Czarne święta</title>
+    <desc lang="pl">Wigilia Bożego Narodzenia. Do żeńskiego akademika, w którym mieszkają m.in. Jess (Olivia Husse) oraz Clare Harrison (Lynne Griffin), włamuje się niebezpieczny psychopata. Znajduje kryjówkę na strychu. Żadna z dziewczyn nie zdaje sobie sprawy z tego, co się stało. Nikt też nie zauważa śmierci pierwszej z nich. Śledztwo zostaje wszczęte dopiero, gdy nie pojawia się na spotkaniu z ojcem. Jakiś czas później studentki zaczynają otrzymywać tajemnicze telefony - ze słuchawki dobiegają nieludzkie jęki, piski, krzyki. Tymczasem giną kolejne osoby. Trop wiedzie do partnera jednej z ofiar.</desc>
+    <credits>
+      <director>Bob Clark</director>
+      <actor>Jess - Olivia Hussey</actor>
+      <actor>Peter - Keir Dullea</actor>
+      <actor>Barb - Margot Kidder</actor>
+      <actor>Lt. Ken Fuller - John Saxon</actor>
+      <actor>Mrs. Mac - Marian Waldman</actor>
+      <actor>Phyl - Andrea Martin</actor>
+      <actor>Mr. Harrison - James Edmond</actor>
+      <actor>Sargeant Nash - Douglas McGrath</actor>
+      <actor>Chris Hayden - Art Hindle</actor>
+      <actor>Clare Harrison - Lynne Griffin</actor>
+    </credits>
+    <date>1974</date>
+    <category lang="pl">horror</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028504.jpg" />
+    <country lang="pl">"Kanada"</country>
+    <rating>
+      <value>18</value>
+    </rating>
+    <star-rating>
+      <value>6/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225012500 +0100" stop="20261225020000 +0100" channel="Show TV">
+    <title lang="pl">Kabaret bez granic</title>
+    <sub-title lang="pl">Kabaret Trzecia Strona Medalu 2</sub-title>
+    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
+    <date>2024</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4113729.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">S1E2</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261225020000 +0100" stop="20261225023500 +0100" channel="Show TV">
+    <title lang="pl">Kabaret bez granic</title>
+    <sub-title lang="pl">Kabaret z Konopi 1</sub-title>
+    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
+    <date>2024</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa2087669.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">S1E10</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261225023500 +0100" stop="20261225031000 +0100" channel="Show TV">
+    <title lang="pl">Kabaret bez granic</title>
+    <sub-title lang="pl">Kabaret z Konopi 2</sub-title>
+    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
+    <date>2024</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa2087669.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">S1E11</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261225031000 +0100" stop="20261225034500 +0100" channel="Show TV">
+    <title lang="pl">Kabaret bez granic</title>
+    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
+    <date>2024</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">S1E29</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261225034500 +0100" stop="20261225042000 +0100" channel="Show TV">
+    <title lang="pl">Kabaret bez granic</title>
+    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
+    <date>2024</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">S1E33</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261225042000 +0100" stop="20261225045500 +0100" channel="Show TV">
+    <title lang="pl">Kabaret bez granic</title>
+    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
+    <date>2024</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">S1E34</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261225045500 +0100" stop="20261225053000 +0100" channel="Show TV">
+    <title lang="pl">Kabaret bez granic</title>
+    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
+    <date>2024</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">S1E35</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261225053000 +0100" stop="20261225060000 +0100" channel="Show TV">
+    <title lang="pl">Cannes 2024</title>
+    <desc lang="pl">Relacje z 77. Festiwalu Filmowego w Cannes 2024.</desc>
+    <date>2024</date>
+    <category lang="pl">magazyn kulturalny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5950681.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E11</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261225060000 +0100" stop="20261225063500 +0100" channel="Show TV">
+    <title lang="pl">Everest</title>
+    <desc lang="pl">Młoda kobieta desperacko pragnie zdobyć sympatię i uznanie swojego ojca. Wyrusza na pełną niebezpieczeństw wyprawę, której celem jest zdobycie najwyższego szczytu świata.</desc>
+    <credits>
+      <actor>Anjali - Shamata Anchan</actor>
+      <actor>Arjun Sabharwal - Sahil Salathia</actor>
+      <actor>Aakash Joshi - Rohan Gandotra</actor>
+      <actor>Major Sameer Khanna - Mohan Kapur</actor>
+      <actor>Colonel Arun Abhyankar - Milind Gunaji</actor>
+      <actor>Ramesh Rungta - Rajat Kapoor</actor>
+      <actor>Pashang - Buddya Sunari Magar</actor>
+      <actor>Sarita Rawat - Kishori Shahane</actor>
+      <actor>Brigadier Jagat Singh Rawat - Manish Chaudhari</actor>
+      <actor>Shikha Amma - Suhasini Mulay</actor>
+    </credits>
+    <date>2014</date>
+    <category lang="pl">serial katastroficzny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5808335.jpg" />
+    <country lang="pl">"Indie"</country>
+    <episode-num system="onscreen">S1E28</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261225063500 +0100" stop="20261225071000 +0100" channel="Show TV">
+    <title lang="pl">Everest</title>
+    <desc lang="pl">Młoda kobieta desperacko pragnie zdobyć sympatię i uznanie swojego ojca. Wyrusza na pełną niebezpieczeństw wyprawę, której celem jest zdobycie najwyższego szczytu świata.</desc>
+    <credits>
+      <actor>Anjali - Shamata Anchan</actor>
+      <actor>Arjun Sabharwal - Sahil Salathia</actor>
+      <actor>Aakash Joshi - Rohan Gandotra</actor>
+      <actor>Major Sameer Khanna - Mohan Kapur</actor>
+      <actor>Colonel Arun Abhyankar - Milind Gunaji</actor>
+      <actor>Ramesh Rungta - Rajat Kapoor</actor>
+      <actor>Pashang - Buddya Sunari Magar</actor>
+      <actor>Sarita Rawat - Kishori Shahane</actor>
+      <actor>Brigadier Jagat Singh Rawat - Manish Chaudhari</actor>
+      <actor>Shikha Amma - Suhasini Mulay</actor>
+    </credits>
+    <date>2014</date>
+    <category lang="pl">serial katastroficzny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5808335.jpg" />
+    <country lang="pl">"Indie"</country>
+    <episode-num system="onscreen">S1E29</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261225071000 +0100" stop="20261225075000 +0100" channel="Show TV">
+    <title lang="pl">Kabaret bez granic</title>
+    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
+    <date>2024</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">S1E23</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261225075000 +0100" stop="20261225082000 +0100" channel="Show TV">
+    <title lang="pl">Kabaret bez granic</title>
+    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
+    <date>2024</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">S1E48</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261225082000 +0100" stop="20261225090000 +0100" channel="Show TV">
+    <title lang="pl">Kabaret bez granic</title>
+    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
+    <date>2024</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">S1E47</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261225090000 +0100" stop="20261225104500 +0100" channel="Show TV">
+    <title lang="pl">Stary Testament</title>
+    <desc lang="pl">Król Syrii wygnał Żydów z Ziemi Świętej. Nie mogąc się z tym pogodzić, zbierają oni wojska, by powrócić do Jeruzalem.</desc>
+    <credits>
+      <director>Gianfranco Parolini</director>
+      <actor>Simone - Brad Harris</actor>
+      <actor>Miza - Margaret Taylor</actor>
+      <actor>Diotima - Mara Lane</actor>
+      <actor>Namele - Philippe Hersent</actor>
+      <actor>Mattatia - Carlo Tamberlani</actor>
+      <actor>Apollonio - Jacques Berthier</actor>
+      <actor>Gionata - Enzo Doria</actor>
+    </credits>
+    <date>1962</date>
+    <category lang="pl">film przygodowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028615.jpg" />
+    <country lang="pl">"Włochy","Francja"</country>
+    <rating>
+      <value>12</value>
+    </rating>
+    <star-rating>
+      <value>3/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225104500 +0100" stop="20261225121000 +0100" channel="Show TV">
+    <title lang="pl">Dziadek do orzechów</title>
+    <desc lang="pl">Po wigilijnym przyjęciu Marie marzy o świecie, w którym zabawki ożywają. Jej ukochany Dziadek do Orzechów walczy o nią z Królem Myszy. Zostaje przemieniony w księcia, gdy Marie ratuje mu życie.</desc>
+    <credits>
+      <director>Emile Ardolino</director>
+      <actor>The Nutcracker - Macaulay Culkin</actor>
+      <actor>Marie Stahlbaum - Jessica Lynn Cohen</actor>
+      <actor>The Sugarplum Fairy - Darci Kistler</actor>
+      <actor>The Sugarplum Fairy's Cavalier - Damian Woetzel</actor>
+      <actor>Dewdrop - Kyra Nichols</actor>
+      <actor>Coffee - Wendy Whelan</actor>
+      <actor>Marzipan - Margaret Tracey</actor>
+      <actor>Tea - Gen Horiuchi</actor>
+      <actor>Candy Cane - Tom Gold</actor>
+      <actor>Hot Chocolate - Lourdes López</actor>
+    </credits>
+    <date>1993</date>
+    <category lang="pl">baśń filmowa</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa2012030.jpg" />
+    <country lang="pl">"USA"</country>
+    <rating>
+      <value>12</value>
+    </rating>
+    <star-rating>
+      <value>5/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225121000 +0100" stop="20261225134000 +0100" channel="Show TV">
+    <title lang="pl">Pali się, moja panno</title>
+    <desc lang="pl">Członkowie straży pożarnej z prowincji urządzają bal karnawałowy. Chcą w ten sposób uczcić swego 86-letniego byłego naczelnika, Alojza Vranę. Podczas imprezy staruszek ma dostać prezent, zaplanowana jest też loteria fantowa i wybory królowej piękności. Niestety, od początku wszystko układa się inaczej, niż zaplanowano. Kolejno giną nagrody w loterii, a na sali wybucha mały pożar. Konkurs na najładniejszą miejscową dziewczynę również okazuje się niedobrym pomysłem. Kolejne kandydatki wstydzą się bowiem wystąpić i ukrywają się w damskiej toalecie. Niespodziewanie do strażaków dociera wiadomość, że we wsi pali się chałupa starego Havelki. Mimo prób nie udaje się zapobiec rozprzestrzenianiu się ognia. Balowi goście przyglądają się akcji gaśniczej, traktując ją jak ciekawe widowisko. Komitet postanawia przeznaczyć dla pogorzelca losy loterii fantowej. Havelka nie może ich jednak wymienić na nagrody, bo wszystkie skradziono. Film w 1969 roku otrzymał nominację do Oscara. Trzeci film Miloša Formana, a zarazem jego ostatnim zrealizowanym w Czechosłowacji.</desc>
+    <credits>
+      <director>Miloš Forman</director>
+      <actor>Josef - Josef Kolb</actor>
+    </credits>
+    <date>1967</date>
+    <category lang="pl">komedia obyczajowa</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4744348.jpg" />
+    <country lang="pl">"Czechosłowacja","Włochy"</country>
+    <rating>
+      <value>12</value>
+    </rating>
+    <star-rating>
+      <value>8/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225134000 +0100" stop="20261225140000 +0100" channel="Show TV">
+    <title lang="pl">Muzyczny express gold</title>
+    <sub-title lang="pl">Świąteczne przeboje</sub-title>
+    <desc lang="pl">W programie pojawią się największe gwiazdy muzyki i klasyczne przeboje. Poświęcony jest również fenomenom w światowej muzyce rozrywkowej.</desc>
+    <date>2018</date>
+    <category lang="pl">program muzyczny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5950677.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E5</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261225140000 +0100" stop="20261225141500 +0100" channel="Show TV">
+    <title lang="pl">Top 13 - ranking gwiazd</title>
+    <sub-title lang="pl">Najpiękniejszych zakątki świata z klimatem Bożego narodzenia</sub-title>
+    <desc lang="pl">W programie znajdzie się trochę ciekawej wiedzy. Jego idea to: sprawdzanie, prześwietlanie i wybieranie - najlepszych, najgorszych, najbogatszych, najbiedniejszych oraz fascynujących znanych osób.</desc>
+    <date>2021</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4376659.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E126</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261225141500 +0100" stop="20261225181000 +0100" channel="Show TV">
     <title lang="pl">Ben Hur</title>
     <desc lang="pl">W 30 roku naszej ery przyjeżdża do Judei trybun Messala (Stephen Boyd) w celu objęcia dowództwa nad rzymskimi legionami. Nieoczekiwanie spotyka przyjaciela z lat dziecinnych - dumnego żydowskiego księcia Ben Hura (Charlton Heston). Przybysz bardzo życzliwie zostaje przyjęty przez jego rodzinę, a książę ofiarowuje mu wspaniałego wierzchowca. Nie chcąc pozostać dłużnym, Messala obiecuje pozyskać dla Ben Hura życzliwość cesarza Tyberiusza (George Relph), ale najpierw prosi go o pomoc w stłumieniu żydowskiej rebelii. Ten kategorycznie odmawia. Tymczasem w Jerozolimie wybuchają krwawe zamieszki. Znakomitą okazją do zemsty na dawnych przyjaciołach staje się wypadek, kiedy dachówka spadająca z dachu domu Ben Hura przypadkowo rani przejeżdżającego gubernatora Gratiusa. Gospodarze zostają oskarżeni o zamach na życie dostojnika. Chociaż Messala wie, że był to tylko przypadek, wysyła Ben Hura na galery, a jego matkę (Martha Scott) i siostrę (Cathy O'Donnel) osadza w więzieniu. Ben Hur przyrzeka zemstę... Ekranizacja historycznej powieści Lewisa Wallace'a, nagrodzona jedenastoma Oscarami.</desc>
     <credits>
@@ -1056558,7 +1056671,34 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261225205000 +0100" stop="20261225233500 +0100" channel="Show TV">
+  <programme start="20261225181000 +0100" stop="20261225195500 +0100" channel="Show TV">
+    <title lang="pl">Wesołych świąt</title>
+    <desc lang="pl">Corey (Ashley Newbrough) pracuje w sklepie z antykami, który prowadzi jej mama. Wraz z nadejściem okresu bożonarodzeniowego organizuje świąteczny konkurs. Chce w ten sposób uczcić pamięć swojego zmarłego ojca. Kiedy Corey poznaje Rydera (Kyle Dean Massey), który odwiedza sklep, zaczyna się zastanawiać nad poważnymi zmianami w swoim życiu. Rozważa, czy nie powinna wrócić do swoich dawnych marzeń o karierze reżyserki teatralnej. Podjęcie decyzji nie jest jednak łatwe. Aby spełnić to marzenie, Corey musiałaby wyjechać z miasta.</desc>
+    <credits>
+      <director>Jake Helgren</director>
+      <actor>Corey Calvin - Ashley Newbrough</actor>
+      <actor>Ryder Donnelly - Kyle Dean Massey</actor>
+      <actor>Jillian Winters - Lindsey Gort</actor>
+      <actor>Davey Wallace - John DeLuca</actor>
+      <actor>Dorothy Calvin - Stepfanie Kramer</actor>
+      <actor>Mindy - Ashley Fink</actor>
+      <actor>Cole - Spencer Squire</actor>
+      <actor>Deanna - Alice Hunter</actor>
+      <actor>Victoria - Courtney Hope</actor>
+      <actor>Gayle Donnelly - Kathleen Kinmont</actor>
+    </credits>
+    <date>2019</date>
+    <category lang="pl">komedia romantyczna</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028625.jpg" />
+    <country lang="pl">"USA"</country>
+    <rating>
+      <value>12</value>
+    </rating>
+    <star-rating>
+      <value>5/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225195500 +0100" stop="20261225223000 +0100" channel="Show TV">
     <title lang="pl">Siedmiu wspaniałych</title>
     <desc lang="pl">Pogranicze Meksyku i USA. Ubodzy mieszkańcy niewielkiej wioski są terroryzowani przez bandę Calvery (Eli Wallach). Zdesperowani i coraz bardziej przerażeni wieśniacy postanawiają zdobyć broń. W sennym miasteczku spotykają rewolwerowca, Chrisa (Yul Brynner), którego proszą o pomoc. On przekonuje ich, by wynajęli ludzi, którzy rozprawią się z bandytami. Wraz ze swoimi towarzyszami, m.in. Vinem (Steve McQueen), rozpoczyna przygotowania do "powitania" przestępców. Uczy chłopów posługiwania się bronią i opracowuje plan zasadzki.</desc>
     <credits>
@@ -1056585,31 +1056725,31 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261225233500 +0100" stop="20261226012000 +0100" channel="Show TV">
-    <title lang="pl">Lody na patyku 2</title>
-    <desc lang="pl">Druga część kultowej serii. Izrael, lata 50. XX w. Troje nieodłącznych, szkolnych przyjaciół - Benji (Yftach Katzur), Huey (Zachi Noy) i Bobby (Jonathan Sagall) spędza czas głównie na podrywaniu dziewczyn. Wrażliwy i romantyczny Benji znowu się zakochuje. Tym razem wybranką jego serca jest Tammy (Yvonne Michaels). Chłopak zupełnie traci dla niej głowę. W końcu udaje mu się zaprosić dziewczynę na randkę. Podczas imprezy u Hueya Benji próbuje namówić Tammy na seks. Ta obrażona wychodzi, a sytuacje wykorzystuje Martha (Rachel Steiner), dziewczyna gospodarza imprezy. Ostatecznie między przyjaciółmi dochodzi do kłótni - trójka oskarża się kolejno o zdradę i kłamstwa.</desc>
+  <programme start="20261225223000 +0100" stop="20261226002000 +0100" channel="Show TV">
+    <title lang="pl">Legionista</title>
+    <desc lang="pl">Rok 1925, Marsylia. Alain Lefevre ma przegrać walkę z zawodnikiem wystawionym przez wpływowego mafiosa Luciena Galganiego. Pięściarzowi udaje się przekonać kochankę gangstera, by porzuciła przestępcę i uciekła wraz z nim. Wbrew umowie zawartej z bossem wygrywa pojedynek na ringu. Następnie udaje się na dworzec, gdzie umówił się z dziewczyną. Na miejscu czekają na nich ludzie bandyty. Lefevre, aby ratować życie, postanawia zaciągnąć się do Legii Cudzoziemskiej. Niebawem zostaje wysłany do północnej Afryki. Stopniowo zaprzyjaźnia się z kilkoma innymi ochotnikami. Spokój nie trwa jednak długo. Do fortu przybywają bowiem nowi rekruci, w tym dawny rywal Lefevre'a z ringu oraz organizator feralnego starcia. Pragną oni wyrównać rachunki.</desc>
     <credits>
-      <director>Boaz Davidson</director>
-      <actor>Benzi / Benji - Yftach Katzur</actor>
-      <actor>Tammy - Yvonne Michaels</actor>
-      <actor>Yudale / Huey - Zachi Noy</actor>
-      <actor>Bracha / Martha - Rachel Steiner</actor>
-      <actor>Momo / Bobby - Jonathan Segal</actor>
-      <actor>Shelly - Dafna Armoni</actor>
-      <actor>Benji's Mother - Dvora Kedar</actor>
-      <actor>Benji's Father - Menashe Warshavsky</actor>
-      <actor>Tammy's Mother - Judith Koren</actor>
-      <actor>Tammy's Father - Yasha Katz</actor>
+      <director>Peter MacDonald</director>
+      <actor>Alain Lefevre - Jean-Claude Van Damme</actor>
+      <actor>Luther - Adewale Akinnuoye-Agbaje</actor>
+      <actor>Mackintosh - Nicholas Farrell</actor>
+      <actor>sierżant Steinkampf - Steven Berkoff</actor>
+      <actor>Lucien Galgani - Jim Carter</actor>
+      <actor>Katrina - Ana Sofrenovic</actor>
+      <actor>Guido Rosetti - Daniel Caltagirone</actor>
+      <actor>Maxim - Joseph Long</actor>
+      <actor>René Galgano - Mario Kalli</actor>
+      <actor>Julot - Joe Montana</actor>
     </credits>
-    <date>1979</date>
-    <category lang="pl">komedia obyczajowa</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028617.jpg" />
-    <country lang="pl">"Izrael","RFN"</country>
+    <date>1998</date>
+    <category lang="pl">film przygodowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa19519.jpg" />
+    <country lang="pl">"USA"</country>
     <rating>
-      <value>18</value>
+      <value>16</value>
     </rating>
     <star-rating>
-      <value>3/10</value>
+      <value>6/10</value>
     </star-rating>
   </programme>
   <programme start="20261220060000 +0000" stop="20261220063500 +0000" channel="Red Carpet">
@@ -1057047,7 +1057187,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261221063000 +0000" stop="20261221070500 +0000" channel="Red Carpet">
+  <programme start="20261221063000 +0000" stop="20261221070000 +0000" channel="Red Carpet">
     <title lang="pl">Everest</title>
     <desc lang="pl">Młoda kobieta desperacko pragnie zdobyć sympatię i uznanie swojego ojca. Wyrusza na pełną niebezpieczeństw wyprawę, której celem jest zdobycie najwyższego szczytu świata.</desc>
     <credits>
@@ -1057071,7 +1057211,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261221070500 +0000" stop="20261221071500 +0000" channel="Red Carpet">
+  <programme start="20261221070000 +0000" stop="20261221071500 +0000" channel="Red Carpet">
     <title lang="pl">Ikony</title>
     <sub-title lang="pl">Woody Allen</sub-title>
     <desc lang="pl">Poszczególne odcinki są poświęcone legendom, których biografie do dziś budzą zainteresowanie widzów. Ich twórczość zyskała miano ponadczasowej, zaś twarze są rozpoznawalne w Polsce i na świecie.</desc>
@@ -1057084,7 +1057224,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261221071500 +0000" stop="20261221075000 +0000" channel="Red Carpet">
+  <programme start="20261221071500 +0000" stop="20261221074500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1057096,7 +1057236,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261221075000 +0000" stop="20261221082000 +0000" channel="Red Carpet">
+  <programme start="20261221074500 +0000" stop="20261221082000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1057120,7 +1057260,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261221085000 +0000" stop="20261221092500 +0000" channel="Red Carpet">
+  <programme start="20261221085000 +0000" stop="20261221092000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1057132,7 +1057272,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261221092500 +0000" stop="20261221113500 +0000" channel="Red Carpet">
+  <programme start="20261221092000 +0000" stop="20261221113000 +0000" channel="Red Carpet">
     <title lang="pl">Cyrano de Bergerac</title>
     <desc lang="pl">Opowieść o Cyrano De Bergeracu (Gérard Depardieu), poecie żołnierzu, bez pamięci zakochanym w swojej kuzynce (Anne Brochet), lecz przez swój niesłychanie długi nos i głębokie przekonanie o swojej brzydocie, unikającym kontaktów z płcią przeciwną. Szansą na nawiązanie jakiejkolwiek relacji z Roxaną staje się dla Cyrano pisanie do kuzynki listów w imieniu jej niezbyt biegłego w słowie wybranka, kadeta Christiana de Neuvillette'a (Vincent Perez). Dziewczyna uwiedziona płomiennymi wyznaniami wkrótce wychodzi za mąż za rywala poety. Jednak świeżo poślubiony małżonek ginie wkrótce na froncie. Towarzyszący mu poeta nie przerywa prowadzenia miłosnej korespondencji z Roxaną i w ten sposób przez następnych 14 lat pociesza zbolałą wdowę, która przechowuje rzekome listy od męża jak najcenniejsze relikwie. "Cyrano de Bergerac" to filmowa adaptacja sztuki dziewiętnastowiecznego dramaturga Edmonda Rostanda. W 1991 roku dzieło Jeana-Paula Rappeneau otrzymało nominację do Oscara w kategorii najlepszy film nieanglojęzyczny.</desc>
     <credits>
@@ -1057159,20 +1057299,20 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>7/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221113500 +0000" stop="20261221120000 +0000" channel="Red Carpet">
+  <programme start="20261221113000 +0000" stop="20261221115500 +0000" channel="Red Carpet">
     <title lang="pl">Dziesięć najlepszych</title>
-    <sub-title lang="pl">Igrzyska Olimpijskie na wielkim ekranie</sub-title>
+    <sub-title lang="pl">Najgorsze z najgorszych filmów świątecznych</sub-title>
     <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
     <date>2018</date>
     <category lang="pl">program rozrywkowy</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4104936.jpg" />
     <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">E58</episode-num>
+    <episode-num system="onscreen">E69</episode-num>
     <rating>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261221120000 +0000" stop="20261221123000 +0000" channel="Red Carpet">
+  <programme start="20261221115500 +0000" stop="20261221122000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret Trzecia Strona Medalu 1</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1057185,7 +1057325,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261221123000 +0000" stop="20261221130000 +0000" channel="Red Carpet">
+  <programme start="20261221122000 +0000" stop="20261221125000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret A JAK! 1</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1057198,7 +1057338,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261221130000 +0000" stop="20261221133500 +0000" channel="Red Carpet">
+  <programme start="20261221125000 +0000" stop="20261221132000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret z Konopi 3</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1057207,6 +1057347,19 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa2087669.jpg" />
     <country lang="pl">"Polska"</country>
     <episode-num system="onscreen">S1E12</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261221132000 +0000" stop="20261221133500 +0000" channel="Red Carpet">
+    <title lang="pl">Top 13 - ranking gwiazd</title>
+    <sub-title lang="pl">Przeboje świąteczne, które zarobiły krocie</sub-title>
+    <desc lang="pl">W programie znajdzie się trochę ciekawej wiedzy. Jego idea to: sprawdzanie, prześwietlanie i wybieranie - najlepszych, najgorszych, najbogatszych, najbiedniejszych oraz fascynujących znanych osób.</desc>
+    <date>2021</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4376659.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E129</episode-num>
     <rating>
       <value>12</value>
     </rating>
@@ -1057247,7 +1057400,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261221143000 +0000" stop="20261221150500 +0000" channel="Red Carpet">
+  <programme start="20261221143000 +0000" stop="20261221150000 +0000" channel="Red Carpet">
     <title lang="pl">Moda na sukces 34</title>
     <desc lang="pl">Widzowie poznają losy kolejnych pokoleń rodziny Forresterów, prowadzącej przedsiębiorstwo związane z branżą modową. W ich życiu nie brakuje romansów, intryg ani walk o władzę.</desc>
     <credits>
@@ -1057265,20 +1057418,20 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261221150500 +0000" stop="20261221152000 +0000" channel="Red Carpet">
+  <programme start="20261221150000 +0000" stop="20261221151500 +0000" channel="Red Carpet">
     <title lang="pl">Dziesięć najlepszych</title>
-    <sub-title lang="pl">Legendarne role filmowe gwiazd muzyki</sub-title>
+    <sub-title lang="pl">Świąteczne hity filmowe</sub-title>
     <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
     <date>2018</date>
     <category lang="pl">program rozrywkowy</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4104936.jpg" />
     <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">E44</episode-num>
+    <episode-num system="onscreen">E4</episode-num>
     <rating>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261221152000 +0000" stop="20261221155000 +0000" channel="Red Carpet">
+  <programme start="20261221151500 +0000" stop="20261221154000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret Czwarta Fala 1</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1057291,7 +1057444,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261221155000 +0000" stop="20261221162000 +0000" channel="Red Carpet">
+  <programme start="20261221154000 +0000" stop="20261221161000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1057303,7 +1057456,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261221162000 +0000" stop="20261221165000 +0000" channel="Red Carpet">
+  <programme start="20261221161000 +0000" stop="20261221164000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1057315,15 +1057468,28 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261221165000 +0000" stop="20261221170000 +0000" channel="Red Carpet">
+  <programme start="20261221164000 +0000" stop="20261221165000 +0000" channel="Red Carpet">
     <title lang="pl">Skąd ja Cię znam</title>
-    <sub-title lang="pl">Slash</sub-title>
+    <sub-title lang="pl">Meghan Markle</sub-title>
     <desc lang="pl">Nieodkryte dotąd kulisy sławy wschodzących gwiazd. W każdym odcinku zostanie przedstawiona postać, która obecnie wspina się na szczyty popularności, ale początki jej kariery wydają się mgliste.</desc>
     <date>2018</date>
     <category lang="pl">cykl reportaży</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3897321.jpg" />
     <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">E8</episode-num>
+    <episode-num system="onscreen">E2</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261221165000 +0000" stop="20261221170000 +0000" channel="Red Carpet">
+    <title lang="pl">Muzyczny express gold</title>
+    <sub-title lang="pl">Weselne przeboje</sub-title>
+    <desc lang="pl">W programie pojawią się największe gwiazdy muzyki i klasyczne przeboje. Poświęcony jest również fenomenom w światowej muzyce rozrywkowej.</desc>
+    <date>2018</date>
+    <category lang="pl">program muzyczny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5950677.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E23</episode-num>
     <rating>
       <value>12</value>
     </rating>
@@ -1057405,7 +1057571,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261221201500 +0000" stop="20261221214000 +0000" channel="Red Carpet">
+  <programme start="20261221201500 +0000" stop="20261221213500 +0000" channel="Red Carpet">
     <title lang="pl">Lata 90</title>
     <desc lang="pl">Widzowie poznają historie przestępców z mafijnego podziemia, działających w ostatniej dekadzie XX wieku.</desc>
     <credits>
@@ -1057417,14 +1057583,14 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
     </credits>
     <date>2022</date>
     <category lang="pl">serial kryminalny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4777389.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028651.jpg" />
     <country lang="pl">"Czechy"</country>
     <episode-num system="onscreen">S1E2</episode-num>
     <rating>
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261221214000 +0000" stop="20261221235500 +0000" channel="Red Carpet">
+  <programme start="20261221213500 +0000" stop="20261221235000 +0000" channel="Red Carpet">
     <title lang="pl">Sabrina</title>
     <desc lang="pl">Akcja filmu rozgrywa się wśród rekinów finansjery z Long Island. Tytułowa bohaterka, Sabrina Fairchild (Audrey Hepburn), jest tylko córką szofera zamożnych państwa Larrabee. Młoda, skromna i atrakcyjna dziewczyna marzy jednak o innym życiu. Chciałaby pewnego dnia znaleźć się w samym centrum niedostępnego dla niej kręgu, który obecnie może oglądać jedynie przez szybę służbowego samochodu. Sabrina podkochuje się w Davidzie (William Holden), młodszym z synów Larrabee, który korzysta ze wszystkich przyjemności tego świata. Wybranek jednak nie odwzajemnia jej uczuć. Załamana dziewczyna usiłuje nawet popełnić samobójstwo. Tymczasem ojciec postanawia wysłać córkę do Paryża, gdzie dziewczyna ma zgłębiać tajniki sztuki kulinarnej, by w przyszło ci zostać dobrą służącą. Jej losy potoczą się jednak zupełnie inaczej..</desc>
     <credits>
@@ -1057451,7 +1057617,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221235500 +0000" stop="20261222014500 +0000" channel="Red Carpet">
+  <programme start="20261221235000 +0000" stop="20261222014000 +0000" channel="Red Carpet">
     <title lang="pl">Lody na patyku 2</title>
     <desc lang="pl">Druga część kultowej serii. Izrael, lata 50. XX w. Troje nieodłącznych, szkolnych przyjaciół - Benji (Yftach Katzur), Huey (Zachi Noy) i Bobby (Jonathan Sagall) spędza czas głównie na podrywaniu dziewczyn. Wrażliwy i romantyczny Benji znowu się zakochuje. Tym razem wybranką jego serca jest Tammy (Yvonne Michaels). Chłopak zupełnie traci dla niej głowę. W końcu udaje mu się zaprosić dziewczynę na randkę. Podczas imprezy u Hueya Benji próbuje namówić Tammy na seks. Ta obrażona wychodzi, a sytuacje wykorzystuje Martha (Rachel Steiner), dziewczyna gospodarza imprezy. Ostatecznie między przyjaciółmi dochodzi do kłótni - trójka oskarża się kolejno o zdradę i kłamstwa.</desc>
     <credits>
@@ -1057469,7 +1057635,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
     </credits>
     <date>1979</date>
     <category lang="pl">komedia obyczajowa</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028562.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028617.jpg" />
     <country lang="pl">"Izrael","RFN"</country>
     <rating>
       <value>18</value>
@@ -1057478,7 +1057644,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>3/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222014500 +0000" stop="20261222022000 +0000" channel="Red Carpet">
+  <programme start="20261222014000 +0000" stop="20261222021500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1057490,7 +1057656,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261222022000 +0000" stop="20261222025500 +0000" channel="Red Carpet">
+  <programme start="20261222021500 +0000" stop="20261222024500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1057502,7 +1057668,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261222025500 +0000" stop="20261222033000 +0000" channel="Red Carpet">
+  <programme start="20261222024500 +0000" stop="20261222032000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1057514,7 +1057680,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261222033000 +0000" stop="20261222040500 +0000" channel="Red Carpet">
+  <programme start="20261222032000 +0000" stop="20261222035500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1057526,7 +1057692,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261222040500 +0000" stop="20261222044000 +0000" channel="Red Carpet">
+  <programme start="20261222035500 +0000" stop="20261222043000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1057538,7 +1057704,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261222044000 +0000" stop="20261222051500 +0000" channel="Red Carpet">
+  <programme start="20261222043000 +0000" stop="20261222050500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1057550,7 +1057716,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261222051500 +0000" stop="20261222060000 +0000" channel="Red Carpet">
+  <programme start="20261222050500 +0000" stop="20261222053500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1057558,6 +1057724,17 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
     <country lang="pl">"Polska"</country>
     <episode-num system="onscreen">S1E29</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261222053500 +0000" stop="20261222060000 +0000" channel="Red Carpet">
+    <title lang="pl">Gość Red Carpet TV</title>
+    <sub-title lang="pl">Hanna Bakuła</sub-title>
+    <desc lang="pl">Sylwetki nietuzinkowych, intrygujących postaci kultury i show-biznesu - m.in.: piosenkarzy, aktorów, pisarzy czy projektantów mody. W programie znajdą się również wywiady z tymi osobami.</desc>
+    <category lang="pl">wywiad</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3544430.jpg" />
+    <episode-num system="onscreen">E3</episode-num>
     <rating>
       <value>12</value>
     </rating>
@@ -1058582,20 +1058759,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224054000 +0000" stop="20261224054500 +0000" channel="Red Carpet">
-    <title lang="pl">Dziesięć najlepszych</title>
-    <sub-title lang="pl">Świąteczne hity filmowe</sub-title>
-    <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
-    <date>2018</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4104936.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">E4</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261224054500 +0000" stop="20261224060000 +0000" channel="Red Carpet">
+  <programme start="20261224054000 +0000" stop="20261224060000 +0000" channel="Red Carpet">
     <title lang="pl">Dziesięć najlepszych</title>
     <sub-title lang="pl">Świąteczne hity filmowe</sub-title>
     <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
@@ -1058692,7 +1058856,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224085500 +0000" stop="20261224103500 +0000" channel="Red Carpet">
+  <programme start="20261224085500 +0000" stop="20261224104000 +0000" channel="Red Carpet">
     <title lang="pl">Herod Wielki</title>
     <desc lang="pl">Władca Judei, Herod (Edmund Purdom), przebywa w niewoli u Rzymian. Jego oddany porucznik, Aaron (Alberto Lupo), jest przekonany, że monarcha nie żyje. W tej sytuacji musi spełnić obietnicę, którą kiedyś dał swemu panu, i zabić królową. Nie potrafi jednak zamordować kobiety, zamiast tego pomaga jej przejść bezpiecznie przez pustynię, a następnie pozwala odejść. Niebawem wróg zwraca Herodowi wolność. Po powrocie do pałacu dowiaduje się od syna, Antypasa (Corrado Pani), o zdradzie wiernego żołnierza.</desc>
     <credits>
@@ -1058719,7 +1058883,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>5/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224103500 +0000" stop="20261224121500 +0000" channel="Red Carpet">
+  <programme start="20261224104000 +0000" stop="20261224122000 +0000" channel="Red Carpet">
     <title lang="pl">Złote węgorze</title>
     <desc lang="pl">Żydowski chłopiec pasjonuje się łowieniem ryb. Zaszczepiona przez ojca (Vladimír Menšík) namiętność staje się deską ratunku dla całej rodziny w dramatycznych okolicznościach II wojny światowej.</desc>
     <credits>
@@ -1058736,7 +1058900,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>7/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224121500 +0000" stop="20261224125000 +0000" channel="Red Carpet">
+  <programme start="20261224122000 +0000" stop="20261224125500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1058748,7 +1058912,7 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224125000 +0000" stop="20261224132500 +0000" channel="Red Carpet">
+  <programme start="20261224125500 +0000" stop="20261224133000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1058760,61 +1058924,60 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224132500 +0000" stop="20261224135500 +0000" channel="Red Carpet">
-    <title lang="pl">Moda na sukces 34</title>
-    <desc lang="pl">Widzowie poznają losy kolejnych pokoleń rodziny Forresterów, prowadzącej przedsiębiorstwo związane z branżą modową. W ich życiu nie brakuje romansów, intryg ani walk o władzę.</desc>
+  <programme start="20261224133000 +0000" stop="20261224150500 +0000" channel="Red Carpet">
+    <title lang="pl">Wesołych świąt</title>
+    <desc lang="pl">Corey (Ashley Newbrough) pracuje w sklepie z antykami, który prowadzi jej mama. Wraz z nadejściem okresu bożonarodzeniowego organizuje świąteczny konkurs. Chce w ten sposób uczcić pamięć swojego zmarłego ojca. Kiedy Corey poznaje Rydera (Kyle Dean Massey), który odwiedza sklep, zaczyna się zastanawiać nad poważnymi zmianami w swoim życiu. Rozważa, czy nie powinna wrócić do swoich dawnych marzeń o karierze reżyserki teatralnej. Podjęcie decyzji nie jest jednak łatwe. Aby spełnić to marzenie, Corey musiałaby wyjechać z miasta.</desc>
     <credits>
-      <actor>Ridge Forrester - Thorsten Kaye</actor>
-      <actor>Brooke Logan Forrester - Katherine Kelly Lang</actor>
-      <actor>Eric Forrester - John McCook</actor>
-      <actor>Shauna Fulton - Denise Richards</actor>
+      <director>Jake Helgren</director>
+      <actor>Corey Calvin - Ashley Newbrough</actor>
+      <actor>Ryder Donnelly - Kyle Dean Massey</actor>
+      <actor>Jillian Winters - Lindsey Gort</actor>
+      <actor>Davey Wallace - John DeLuca</actor>
+      <actor>Dorothy Calvin - Stepfanie Kramer</actor>
+      <actor>Mindy - Ashley Fink</actor>
+      <actor>Cole - Spencer Squire</actor>
+      <actor>Deanna - Alice Hunter</actor>
+      <actor>Victoria - Courtney Hope</actor>
+      <actor>Gayle Donnelly - Kathleen Kinmont</actor>
     </credits>
     <date>2019</date>
-    <category lang="pl">serial obyczajowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5624043.jpg" />
+    <category lang="pl">komedia romantyczna</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028625.jpg" />
     <country lang="pl">"USA"</country>
-    <episode-num system="onscreen">S34E8413</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+    <star-rating>
+      <value>5/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261224150500 +0000" stop="20261224153000 +0000" channel="Red Carpet">
+    <title lang="pl">Top 13 - ranking gwiazd</title>
+    <sub-title lang="pl">Przeboje świąteczne, które zarobiły krocie</sub-title>
+    <desc lang="pl">W programie znajdzie się trochę ciekawej wiedzy. Jego idea to: sprawdzanie, prześwietlanie i wybieranie - najlepszych, najgorszych, najbogatszych, najbiedniejszych oraz fascynujących znanych osób.</desc>
+    <date>2021</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4376659.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E129</episode-num>
     <rating>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224135500 +0000" stop="20261224142500 +0000" channel="Red Carpet">
-    <title lang="pl">Moda na sukces 34</title>
-    <desc lang="pl">Widzowie poznają losy kolejnych pokoleń rodziny Forresterów, prowadzącej przedsiębiorstwo związane z branżą modową. W ich życiu nie brakuje romansów, intryg ani walk o władzę.</desc>
-    <credits>
-      <actor>Ridge Forrester - Thorsten Kaye</actor>
-      <actor>Brooke Logan Forrester - Katherine Kelly Lang</actor>
-      <actor>Eric Forrester - John McCook</actor>
-      <actor>Shauna Fulton - Denise Richards</actor>
-    </credits>
-    <date>2019</date>
-    <category lang="pl">serial obyczajowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5624043.jpg" />
-    <country lang="pl">"USA"</country>
-    <episode-num system="onscreen">S34E8414</episode-num>
+  <programme start="20261224153000 +0000" stop="20261224154500 +0000" channel="Red Carpet">
+    <title lang="pl">Dziesięć najlepszych</title>
+    <sub-title lang="pl">Świąteczne hity filmowe</sub-title>
+    <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
+    <date>2018</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4104936.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E4</episode-num>
     <rating>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224142500 +0000" stop="20261224150000 +0000" channel="Red Carpet">
-    <title lang="pl">Moda na sukces 34</title>
-    <desc lang="pl">Widzowie poznają losy kolejnych pokoleń rodziny Forresterów, prowadzącej przedsiębiorstwo związane z branżą modową. W ich życiu nie brakuje romansów, intryg ani walk o władzę.</desc>
-    <credits>
-      <actor>Ridge Forrester - Thorsten Kaye</actor>
-      <actor>Brooke Logan Forrester - Katherine Kelly Lang</actor>
-      <actor>Eric Forrester - John McCook</actor>
-      <actor>Shauna Fulton - Denise Richards</actor>
-    </credits>
-    <date>2019</date>
-    <category lang="pl">serial obyczajowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5624043.jpg" />
-    <country lang="pl">"USA"</country>
-    <episode-num system="onscreen">S34E8415</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261224150000 +0000" stop="20261224165500 +0000" channel="Red Carpet">
+  <programme start="20261224154500 +0000" stop="20261224174500 +0000" channel="Red Carpet">
     <title lang="pl">Gigi</title>
     <desc lang="pl">Paryż, przełom XIX i XX wieku. Młodziutka Gigi (Leslie Caron) jest sierotą. Uroczą dziewczynę wychowują babcia i ciotka. Chcą, by ich podopieczna zrobiła karierę w wyższych sferach i wyszła bogato za mąż. Idealnym kandydatem wydaje się bratanek przyjaciela domu Honoré Lachaille'a (Maurice Chevalier), bardzo zamożny Gaston (Louis Jourdan). Mężczyzna negocjuje z ciotką Gigi kontrakt zabezpieczający przyszłość dziewczyny. Gdy ona się o tym dowiaduje, wpada w złość. Sprzeciwia się planom rodziny, choć kocha Gastona. Wkrótce on uświadamia sobie, że Gigi znaczy dla niego więcej, niż sądził... Muzyczna komedia w reżyserii twórcy "Amerykanina w Paryżu" nagrodzona aż dziewięcioma Oscarami. Scenariusz filmu powstał na podstawie powieści Colette. Kilka piosenek z "Gigi", m.in. "Thank Heaven for Little Girles", stało się ponadczasowymi przebojami.</desc>
     <credits>
@@ -1058839,487 +1059002,18 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>9/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224165500 +0000" stop="20261224172000 +0000" channel="Red Carpet">
-    <title lang="pl">Top 13 - ranking gwiazd</title>
-    <sub-title lang="pl">Przeboje świąteczne, które zarobiły krocie</sub-title>
-    <desc lang="pl">W programie znajdzie się trochę ciekawej wiedzy. Jego idea to: sprawdzanie, prześwietlanie i wybieranie - najlepszych, najgorszych, najbogatszych, najbiedniejszych oraz fascynujących znanych osób.</desc>
-    <date>2021</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4376659.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">E129</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261224172000 +0000" stop="20261224173500 +0000" channel="Red Carpet">
-    <title lang="pl">Dziesięć najlepszych</title>
-    <sub-title lang="pl">Świąteczne hity filmowe</sub-title>
-    <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
-    <date>2018</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4104936.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">E4</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261224173500 +0000" stop="20261224183000 +0000" channel="Red Carpet">
+  <programme start="20261224174500 +0000" stop="20261224185000 +0000" channel="Red Carpet">
     <title lang="pl">Koncert kolęd</title>
     <desc lang="pl">Widzowie usłyszą tradycyjne polskie kolędy w nieco odświeżonej aranżacji. Utwory bożonarodzeniowe wykonuje utalentowana młodzież z Kęt.</desc>
     <date>2021</date>
     <category lang="pl">koncert</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984469.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984464.jpg" />
     <country lang="pl">"Polska"</country>
     <rating>
       <value>7</value>
     </rating>
   </programme>
-  <programme start="20261224183000 +0000" stop="20261224201500 +0000" channel="Red Carpet">
-    <title lang="pl">Żona dla Mikołaja</title>
-    <desc lang="pl">Los Angeles. Od śmierci męża Beth (Crystal Bernard) samotnie wychowuje synka, Jake'a (Dominic Scott Kay). Pracująca w branży reklamowej kobieta utraciła wiarę w miłość. Zbliża się Boże Narodzenie. Beth szykuje kampanię promującą najnowszy produkt. Chce do niej zaangażować kogoś, kto wcieli się w postać Świętego Mikołaja. Sama Beth nie wierzy w niego i usiłuje wytłumaczyć Jake'owi, że ktoś taki naprawdę nie istnieje. Mimo to jej syn pisze do Mikołaja list z prośbą o nowego tatę. Tymczasem na biegunie północnym syn Świętego Mikołaja, Nick (Steve Guttenberg), szykuje się do przejęcia obowiązków ojca. Najpierw musi jednak znaleźć sobie żonę. Wkrótce Nick otrzymuje list Jake'a i zaczyna interesować się Beth. Niestety, przywrócenie kobiecie wiary w miłość wcale nie będzie łatwe.</desc>
-    <credits>
-      <director>Harvey Frost</director>
-      <actor>Nick - Steve Guttenberg</actor>
-      <actor>Beth - Crystal Bernard</actor>
-      <actor>Jake - Dominic Scott Kay</actor>
-      <actor>Andrew - Thomas Calabro</actor>
-      <actor>Ernst - Armin Shimerman</actor>
-      <actor>Hennesy - Sebastian Tillinger</actor>
-      <actor>Amy - Wendy Braun</actor>
-      <actor>Christian - Cody Arens</actor>
-      <actor>Marilyn - Samantha Bennett</actor>
-      <actor>Mrs. Claus - Marcia Ann Burrs</actor>
-    </credits>
-    <date>2004</date>
-    <category lang="pl">film familijny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa480064.jpg" />
-    <country lang="pl">"USA"</country>
-    <rating>
-      <value>12</value>
-    </rating>
-    <star-rating>
-      <value>5/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261224201500 +0000" stop="20261224230000 +0000" channel="Red Carpet">
-    <title lang="pl">Prawdziwe kłamstwa</title>
-    <desc lang="pl">Harry Tasker (Arnold Schwarzenegger), zapracowany handlowiec, jest w rzeczywistości superagentem tajnej komórki kontrwywiadu USA. O prawdziwej profesji Taskera nie wie nikt, nawet jego żona, Helen (Jamie Lee Curtis), która - znudzona szczęśliwym, ale monotonnym małżeństwem - marzy o ekscytującej przygodzie. Na razie emocje zapewnia jej Simon (Bill Paxton) - sprzedawca samochodów, który uwodzi panią Tasker, podając się za szpiega. Gdy Harry dowiaduje się o tej znajomości, postanawia zaaranżować intrygę, która zdemaskuje Simona, zapewniając Helen emocje, o których tak marzy. W misterny plan Taskera włączają się jednak dowodzeni przez Salima Abu Aziza (Art Malik) arabscy terroryści. Efektownie zrealizowany, dowcipny i trzymający w napięciu film.</desc>
-    <credits>
-      <director>James Cameron</director>
-      <actor>Harry - Arnold Schwarzenegger</actor>
-      <actor>Helen - Jamie Lee Curtis</actor>
-      <actor>Gib - Tom Arnold</actor>
-      <actor>Simon - Bill Paxton</actor>
-      <actor>Juno - Tia Carrere</actor>
-      <actor>Aziz - Art Malik</actor>
-      <actor>Dana - Eliza Dushku</actor>
-      <actor>Faisil - Grant Heslov</actor>
-      <actor>Khaled - Marshall Manesh</actor>
-      <actor>Colonel - James Allen</actor>
-    </credits>
-    <date>1994</date>
-    <category lang="pl">komedia sensacyjna</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa19043.jpg" />
-    <country lang="pl">"USA"</country>
-    <rating>
-      <value>16</value>
-    </rating>
-    <star-rating>
-      <value>6/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261224230000 +0000" stop="20261224234000 +0000" channel="Red Carpet">
-    <title lang="pl">Kabaret bez granic</title>
-    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
-    <date>2024</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">S1E27</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261224234000 +0000" stop="20261225013500 +0000" channel="Red Carpet">
-    <title lang="pl">Czarne święta</title>
-    <desc lang="pl">Wigilia Bożego Narodzenia. Do żeńskiego akademika, w którym mieszkają m.in. Jess (Olivia Husse) oraz Clare Harrison (Lynne Griffin), włamuje się niebezpieczny psychopata. Znajduje kryjówkę na strychu. Żadna z dziewczyn nie zdaje sobie sprawy z tego, co się stało. Nikt też nie zauważa śmierci pierwszej z nich. Śledztwo zostaje wszczęte dopiero, gdy nie pojawia się na spotkaniu z ojcem. Jakiś czas później studentki zaczynają otrzymywać tajemnicze telefony - ze słuchawki dobiegają nieludzkie jęki, piski, krzyki. Tymczasem giną kolejne osoby. Trop wiedzie do partnera jednej z ofiar.</desc>
-    <credits>
-      <director>Bob Clark</director>
-      <actor>Jess - Olivia Hussey</actor>
-      <actor>Peter - Keir Dullea</actor>
-      <actor>Barb - Margot Kidder</actor>
-      <actor>Lt. Ken Fuller - John Saxon</actor>
-      <actor>Mrs. Mac - Marian Waldman</actor>
-      <actor>Phyl - Andrea Martin</actor>
-      <actor>Mr. Harrison - James Edmond</actor>
-      <actor>Sargeant Nash - Douglas McGrath</actor>
-      <actor>Chris Hayden - Art Hindle</actor>
-      <actor>Clare Harrison - Lynne Griffin</actor>
-    </credits>
-    <date>1974</date>
-    <category lang="pl">horror</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028504.jpg" />
-    <country lang="pl">"Kanada"</country>
-    <rating>
-      <value>18</value>
-    </rating>
-    <star-rating>
-      <value>6/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261225013500 +0000" stop="20261225021000 +0000" channel="Red Carpet">
-    <title lang="pl">Kabaret bez granic</title>
-    <sub-title lang="pl">Kabaret Trzecia Strona Medalu 2</sub-title>
-    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
-    <date>2024</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4113729.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">S1E2</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225021000 +0000" stop="20261225024500 +0000" channel="Red Carpet">
-    <title lang="pl">Kabaret bez granic</title>
-    <sub-title lang="pl">Kabaret z Konopi 1</sub-title>
-    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
-    <date>2024</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa2087669.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">S1E10</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225024500 +0000" stop="20261225032000 +0000" channel="Red Carpet">
-    <title lang="pl">Kabaret bez granic</title>
-    <sub-title lang="pl">Kabaret z Konopi 2</sub-title>
-    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
-    <date>2024</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa2087669.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">S1E11</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225032000 +0000" stop="20261225035000 +0000" channel="Red Carpet">
-    <title lang="pl">Kabaret bez granic</title>
-    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
-    <date>2024</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">S1E29</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225035000 +0000" stop="20261225042500 +0000" channel="Red Carpet">
-    <title lang="pl">Kabaret bez granic</title>
-    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
-    <date>2024</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">S1E33</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225042500 +0000" stop="20261225050000 +0000" channel="Red Carpet">
-    <title lang="pl">Kabaret bez granic</title>
-    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
-    <date>2024</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">S1E34</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225050000 +0000" stop="20261225053500 +0000" channel="Red Carpet">
-    <title lang="pl">Kabaret bez granic</title>
-    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
-    <date>2024</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">S1E35</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225053500 +0000" stop="20261225054500 +0000" channel="Red Carpet">
-    <title lang="pl">Cannes 2024</title>
-    <desc lang="pl">Relacje z 77. Festiwalu Filmowego w Cannes 2024.</desc>
-    <date>2024</date>
-    <category lang="pl">magazyn kulturalny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5950681.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">E11</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225054500 +0000" stop="20261225060000 +0000" channel="Red Carpet">
-    <title lang="pl">Dziesięć najlepszych</title>
-    <sub-title lang="pl">Świąteczne hity filmowe</sub-title>
-    <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
-    <date>2018</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4104936.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">E4</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225060000 +0000" stop="20261225064500 +0000" channel="Red Carpet">
-    <title lang="pl">Everest</title>
-    <desc lang="pl">Młoda kobieta desperacko pragnie zdobyć sympatię i uznanie swojego ojca. Wyrusza na pełną niebezpieczeństw wyprawę, której celem jest zdobycie najwyższego szczytu świata.</desc>
-    <credits>
-      <actor>Anjali - Shamata Anchan</actor>
-      <actor>Arjun Sabharwal - Sahil Salathia</actor>
-      <actor>Aakash Joshi - Rohan Gandotra</actor>
-      <actor>Major Sameer Khanna - Mohan Kapur</actor>
-      <actor>Colonel Arun Abhyankar - Milind Gunaji</actor>
-      <actor>Ramesh Rungta - Rajat Kapoor</actor>
-      <actor>Pashang - Buddya Sunari Magar</actor>
-      <actor>Sarita Rawat - Kishori Shahane</actor>
-      <actor>Brigadier Jagat Singh Rawat - Manish Chaudhari</actor>
-      <actor>Shikha Amma - Suhasini Mulay</actor>
-    </credits>
-    <date>2014</date>
-    <category lang="pl">serial katastroficzny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5808335.jpg" />
-    <country lang="pl">"Indie"</country>
-    <episode-num system="onscreen">S1E28</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225064500 +0000" stop="20261225071500 +0000" channel="Red Carpet">
-    <title lang="pl">Everest</title>
-    <desc lang="pl">Młoda kobieta desperacko pragnie zdobyć sympatię i uznanie swojego ojca. Wyrusza na pełną niebezpieczeństw wyprawę, której celem jest zdobycie najwyższego szczytu świata.</desc>
-    <credits>
-      <actor>Anjali - Shamata Anchan</actor>
-      <actor>Arjun Sabharwal - Sahil Salathia</actor>
-      <actor>Aakash Joshi - Rohan Gandotra</actor>
-      <actor>Major Sameer Khanna - Mohan Kapur</actor>
-      <actor>Colonel Arun Abhyankar - Milind Gunaji</actor>
-      <actor>Ramesh Rungta - Rajat Kapoor</actor>
-      <actor>Pashang - Buddya Sunari Magar</actor>
-      <actor>Sarita Rawat - Kishori Shahane</actor>
-      <actor>Brigadier Jagat Singh Rawat - Manish Chaudhari</actor>
-      <actor>Shikha Amma - Suhasini Mulay</actor>
-    </credits>
-    <date>2014</date>
-    <category lang="pl">serial katastroficzny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5808335.jpg" />
-    <country lang="pl">"Indie"</country>
-    <episode-num system="onscreen">S1E29</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225071500 +0000" stop="20261225075000 +0000" channel="Red Carpet">
-    <title lang="pl">Kabaret bez granic</title>
-    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
-    <date>2024</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">S1E23</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225075000 +0000" stop="20261225082000 +0000" channel="Red Carpet">
-    <title lang="pl">Kabaret bez granic</title>
-    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
-    <date>2024</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">S1E48</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225082000 +0000" stop="20261225085000 +0000" channel="Red Carpet">
-    <title lang="pl">Kabaret bez granic</title>
-    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
-    <date>2024</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">S1E47</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225085000 +0000" stop="20261225090500 +0000" channel="Red Carpet">
-    <title lang="pl">Vidocówka</title>
-    <desc lang="pl">Pasjonujący program, ukazujący zapierające dech w piersiach widoki z perspektywy drona. Widzowie podziwiają piękno przyrody i malownicze krajobrazy.</desc>
-    <date>2024</date>
-    <category lang="pl">magazyn przyrodniczy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5950678.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">E17</episode-num>
-    <rating>
-      <value>7</value>
-    </rating>
-  </programme>
-  <programme start="20261225090500 +0000" stop="20261225105000 +0000" channel="Red Carpet">
-    <title lang="pl">Stary Testament</title>
-    <desc lang="pl">Król Syrii wygnał Żydów z Ziemi Świętej. Nie mogąc się z tym pogodzić, zbierają oni wojska, by powrócić do Jeruzalem.</desc>
-    <credits>
-      <director>Gianfranco Parolini</director>
-      <actor>Simone - Brad Harris</actor>
-      <actor>Miza - Margaret Taylor</actor>
-      <actor>Diotima - Mara Lane</actor>
-      <actor>Namele - Philippe Hersent</actor>
-      <actor>Mattatia - Carlo Tamberlani</actor>
-      <actor>Apollonio - Jacques Berthier</actor>
-      <actor>Gionata - Enzo Doria</actor>
-    </credits>
-    <date>1962</date>
-    <category lang="pl">film przygodowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028615.jpg" />
-    <country lang="pl">"Włochy","Francja"</country>
-    <rating>
-      <value>12</value>
-    </rating>
-    <star-rating>
-      <value>3/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261225105000 +0000" stop="20261225121000 +0000" channel="Red Carpet">
-    <title lang="pl">Dziadek do orzechów</title>
-    <desc lang="pl">Po wigilijnym przyjęciu Marie marzy o świecie, w którym zabawki ożywają. Jej ukochany Dziadek do Orzechów walczy o nią z Królem Myszy. Zostaje przemieniony w księcia, gdy Marie ratuje mu życie.</desc>
-    <credits>
-      <director>Emile Ardolino</director>
-      <actor>The Nutcracker - Macaulay Culkin</actor>
-      <actor>Marie Stahlbaum - Jessica Lynn Cohen</actor>
-      <actor>The Sugarplum Fairy - Darci Kistler</actor>
-      <actor>The Sugarplum Fairy's Cavalier - Damian Woetzel</actor>
-      <actor>Dewdrop - Kyra Nichols</actor>
-      <actor>Coffee - Wendy Whelan</actor>
-      <actor>Marzipan - Margaret Tracey</actor>
-      <actor>Tea - Gen Horiuchi</actor>
-      <actor>Candy Cane - Tom Gold</actor>
-      <actor>Hot Chocolate - Lourdes López</actor>
-    </credits>
-    <date>1993</date>
-    <category lang="pl">baśń filmowa</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa2012030.jpg" />
-    <country lang="pl">"USA"</country>
-    <rating>
-      <value>12</value>
-    </rating>
-    <star-rating>
-      <value>5/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261225121000 +0000" stop="20261225124000 +0000" channel="Red Carpet">
-    <title lang="pl">Kabaret bez granic</title>
-    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
-    <date>2024</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">S1E27</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225124000 +0000" stop="20261225131500 +0000" channel="Red Carpet">
-    <title lang="pl">Kabaret bez granic</title>
-    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
-    <date>2024</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">S1E29</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225131500 +0000" stop="20261225133000 +0000" channel="Red Carpet">
-    <title lang="pl">Top 13 - ranking gwiazd</title>
-    <sub-title lang="pl">Najpiękniejszych zakątki świata z klimatem Bożego narodzenia</sub-title>
-    <desc lang="pl">W programie znajdzie się trochę ciekawej wiedzy. Jego idea to: sprawdzanie, prześwietlanie i wybieranie - najlepszych, najgorszych, najbogatszych, najbiedniejszych oraz fascynujących znanych osób.</desc>
-    <date>2021</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4376659.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">E126</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225133000 +0000" stop="20261225140000 +0000" channel="Red Carpet">
-    <title lang="pl">Moda na sukces 34</title>
-    <desc lang="pl">Widzowie poznają losy kolejnych pokoleń rodziny Forresterów, prowadzącej przedsiębiorstwo związane z branżą modową. W ich życiu nie brakuje romansów, intryg ani walk o władzę.</desc>
-    <credits>
-      <actor>Ridge Forrester - Thorsten Kaye</actor>
-      <actor>Brooke Logan Forrester - Katherine Kelly Lang</actor>
-      <actor>Eric Forrester - John McCook</actor>
-      <actor>Shauna Fulton - Denise Richards</actor>
-    </credits>
-    <date>2019</date>
-    <category lang="pl">serial obyczajowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5624043.jpg" />
-    <country lang="pl">"USA"</country>
-    <episode-num system="onscreen">S34E8414</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225140000 +0000" stop="20261225143500 +0000" channel="Red Carpet">
-    <title lang="pl">Moda na sukces 34</title>
-    <desc lang="pl">Widzowie poznają losy kolejnych pokoleń rodziny Forresterów, prowadzącej przedsiębiorstwo związane z branżą modową. W ich życiu nie brakuje romansów, intryg ani walk o władzę.</desc>
-    <credits>
-      <actor>Ridge Forrester - Thorsten Kaye</actor>
-      <actor>Brooke Logan Forrester - Katherine Kelly Lang</actor>
-      <actor>Eric Forrester - John McCook</actor>
-      <actor>Shauna Fulton - Denise Richards</actor>
-    </credits>
-    <date>2019</date>
-    <category lang="pl">serial obyczajowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5624043.jpg" />
-    <country lang="pl">"USA"</country>
-    <episode-num system="onscreen">S34E8415</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225143500 +0000" stop="20261225150500 +0000" channel="Red Carpet">
-    <title lang="pl">Moda na sukces 34</title>
-    <desc lang="pl">Widzowie poznają losy kolejnych pokoleń rodziny Forresterów, prowadzącej przedsiębiorstwo związane z branżą modową. W ich życiu nie brakuje romansów, intryg ani walk o władzę.</desc>
-    <credits>
-      <actor>Ridge Forrester - Thorsten Kaye</actor>
-      <actor>Brooke Logan Forrester - Katherine Kelly Lang</actor>
-      <actor>Eric Forrester - John McCook</actor>
-      <actor>Shauna Fulton - Denise Richards</actor>
-    </credits>
-    <date>2019</date>
-    <category lang="pl">serial obyczajowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5624043.jpg" />
-    <country lang="pl">"USA"</country>
-    <episode-num system="onscreen">S34E8416</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20261225150500 +0000" stop="20261225165000 +0000" channel="Red Carpet">
+  <programme start="20261224185000 +0000" stop="20261224204000 +0000" channel="Red Carpet">
     <title lang="pl">Świąteczny romans</title>
     <desc lang="pl">Właścicielka kwiaciarni, Poppy, próbując ratować swój upadający biznes, startuje w konkursie florystycznym. W trakcie rywalizacji orientuje się, że główny konkurent Garrett nie jest jej obojętny.</desc>
     <credits>
@@ -1059346,7 +1059040,339 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>5/10</value>
     </star-rating>
   </programme>
-  <programme start="20261225165000 +0000" stop="20261225205000 +0000" channel="Red Carpet">
+  <programme start="20261224204000 +0000" stop="20261224232500 +0000" channel="Red Carpet">
+    <title lang="pl">Prawdziwe kłamstwa</title>
+    <desc lang="pl">Harry Tasker (Arnold Schwarzenegger), zapracowany handlowiec, jest w rzeczywistości superagentem tajnej komórki kontrwywiadu USA. O prawdziwej profesji Taskera nie wie nikt, nawet jego żona, Helen (Jamie Lee Curtis), która - znudzona szczęśliwym, ale monotonnym małżeństwem - marzy o ekscytującej przygodzie. Na razie emocje zapewnia jej Simon (Bill Paxton) - sprzedawca samochodów, który uwodzi panią Tasker, podając się za szpiega. Gdy Harry dowiaduje się o tej znajomości, postanawia zaaranżować intrygę, która zdemaskuje Simona, zapewniając Helen emocje, o których tak marzy. W misterny plan Taskera włączają się jednak dowodzeni przez Salima Abu Aziza (Art Malik) arabscy terroryści. Efektownie zrealizowany, dowcipny i trzymający w napięciu film.</desc>
+    <credits>
+      <director>James Cameron</director>
+      <actor>Harry - Arnold Schwarzenegger</actor>
+      <actor>Helen - Jamie Lee Curtis</actor>
+      <actor>Gib - Tom Arnold</actor>
+      <actor>Simon - Bill Paxton</actor>
+      <actor>Juno - Tia Carrere</actor>
+      <actor>Aziz - Art Malik</actor>
+      <actor>Dana - Eliza Dushku</actor>
+      <actor>Faisil - Grant Heslov</actor>
+      <actor>Khaled - Marshall Manesh</actor>
+      <actor>Colonel - James Allen</actor>
+    </credits>
+    <date>1994</date>
+    <category lang="pl">komedia sensacyjna</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa19043.jpg" />
+    <country lang="pl">"USA"</country>
+    <rating>
+      <value>16</value>
+    </rating>
+    <star-rating>
+      <value>6/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261224232500 +0000" stop="20261225012500 +0000" channel="Red Carpet">
+    <title lang="pl">Czarne święta</title>
+    <desc lang="pl">Wigilia Bożego Narodzenia. Do żeńskiego akademika, w którym mieszkają m.in. Jess (Olivia Husse) oraz Clare Harrison (Lynne Griffin), włamuje się niebezpieczny psychopata. Znajduje kryjówkę na strychu. Żadna z dziewczyn nie zdaje sobie sprawy z tego, co się stało. Nikt też nie zauważa śmierci pierwszej z nich. Śledztwo zostaje wszczęte dopiero, gdy nie pojawia się na spotkaniu z ojcem. Jakiś czas później studentki zaczynają otrzymywać tajemnicze telefony - ze słuchawki dobiegają nieludzkie jęki, piski, krzyki. Tymczasem giną kolejne osoby. Trop wiedzie do partnera jednej z ofiar.</desc>
+    <credits>
+      <director>Bob Clark</director>
+      <actor>Jess - Olivia Hussey</actor>
+      <actor>Peter - Keir Dullea</actor>
+      <actor>Barb - Margot Kidder</actor>
+      <actor>Lt. Ken Fuller - John Saxon</actor>
+      <actor>Mrs. Mac - Marian Waldman</actor>
+      <actor>Phyl - Andrea Martin</actor>
+      <actor>Mr. Harrison - James Edmond</actor>
+      <actor>Sargeant Nash - Douglas McGrath</actor>
+      <actor>Chris Hayden - Art Hindle</actor>
+      <actor>Clare Harrison - Lynne Griffin</actor>
+    </credits>
+    <date>1974</date>
+    <category lang="pl">horror</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028504.jpg" />
+    <country lang="pl">"Kanada"</country>
+    <rating>
+      <value>18</value>
+    </rating>
+    <star-rating>
+      <value>6/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225012500 +0000" stop="20261225020000 +0000" channel="Red Carpet">
+    <title lang="pl">Kabaret bez granic</title>
+    <sub-title lang="pl">Kabaret Trzecia Strona Medalu 2</sub-title>
+    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
+    <date>2024</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4113729.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">S1E2</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261225020000 +0000" stop="20261225023500 +0000" channel="Red Carpet">
+    <title lang="pl">Kabaret bez granic</title>
+    <sub-title lang="pl">Kabaret z Konopi 1</sub-title>
+    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
+    <date>2024</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa2087669.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">S1E10</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261225023500 +0000" stop="20261225031000 +0000" channel="Red Carpet">
+    <title lang="pl">Kabaret bez granic</title>
+    <sub-title lang="pl">Kabaret z Konopi 2</sub-title>
+    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
+    <date>2024</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa2087669.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">S1E11</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261225031000 +0000" stop="20261225034500 +0000" channel="Red Carpet">
+    <title lang="pl">Kabaret bez granic</title>
+    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
+    <date>2024</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">S1E29</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261225034500 +0000" stop="20261225042000 +0000" channel="Red Carpet">
+    <title lang="pl">Kabaret bez granic</title>
+    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
+    <date>2024</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">S1E33</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261225042000 +0000" stop="20261225045500 +0000" channel="Red Carpet">
+    <title lang="pl">Kabaret bez granic</title>
+    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
+    <date>2024</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">S1E34</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261225045500 +0000" stop="20261225053000 +0000" channel="Red Carpet">
+    <title lang="pl">Kabaret bez granic</title>
+    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
+    <date>2024</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">S1E35</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261225053000 +0000" stop="20261225060000 +0000" channel="Red Carpet">
+    <title lang="pl">Cannes 2024</title>
+    <desc lang="pl">Relacje z 77. Festiwalu Filmowego w Cannes 2024.</desc>
+    <date>2024</date>
+    <category lang="pl">magazyn kulturalny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5950681.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E11</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261225060000 +0000" stop="20261225063500 +0000" channel="Red Carpet">
+    <title lang="pl">Everest</title>
+    <desc lang="pl">Młoda kobieta desperacko pragnie zdobyć sympatię i uznanie swojego ojca. Wyrusza na pełną niebezpieczeństw wyprawę, której celem jest zdobycie najwyższego szczytu świata.</desc>
+    <credits>
+      <actor>Anjali - Shamata Anchan</actor>
+      <actor>Arjun Sabharwal - Sahil Salathia</actor>
+      <actor>Aakash Joshi - Rohan Gandotra</actor>
+      <actor>Major Sameer Khanna - Mohan Kapur</actor>
+      <actor>Colonel Arun Abhyankar - Milind Gunaji</actor>
+      <actor>Ramesh Rungta - Rajat Kapoor</actor>
+      <actor>Pashang - Buddya Sunari Magar</actor>
+      <actor>Sarita Rawat - Kishori Shahane</actor>
+      <actor>Brigadier Jagat Singh Rawat - Manish Chaudhari</actor>
+      <actor>Shikha Amma - Suhasini Mulay</actor>
+    </credits>
+    <date>2014</date>
+    <category lang="pl">serial katastroficzny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5808335.jpg" />
+    <country lang="pl">"Indie"</country>
+    <episode-num system="onscreen">S1E28</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261225063500 +0000" stop="20261225071000 +0000" channel="Red Carpet">
+    <title lang="pl">Everest</title>
+    <desc lang="pl">Młoda kobieta desperacko pragnie zdobyć sympatię i uznanie swojego ojca. Wyrusza na pełną niebezpieczeństw wyprawę, której celem jest zdobycie najwyższego szczytu świata.</desc>
+    <credits>
+      <actor>Anjali - Shamata Anchan</actor>
+      <actor>Arjun Sabharwal - Sahil Salathia</actor>
+      <actor>Aakash Joshi - Rohan Gandotra</actor>
+      <actor>Major Sameer Khanna - Mohan Kapur</actor>
+      <actor>Colonel Arun Abhyankar - Milind Gunaji</actor>
+      <actor>Ramesh Rungta - Rajat Kapoor</actor>
+      <actor>Pashang - Buddya Sunari Magar</actor>
+      <actor>Sarita Rawat - Kishori Shahane</actor>
+      <actor>Brigadier Jagat Singh Rawat - Manish Chaudhari</actor>
+      <actor>Shikha Amma - Suhasini Mulay</actor>
+    </credits>
+    <date>2014</date>
+    <category lang="pl">serial katastroficzny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5808335.jpg" />
+    <country lang="pl">"Indie"</country>
+    <episode-num system="onscreen">S1E29</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261225071000 +0000" stop="20261225075000 +0000" channel="Red Carpet">
+    <title lang="pl">Kabaret bez granic</title>
+    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
+    <date>2024</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">S1E23</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261225075000 +0000" stop="20261225082000 +0000" channel="Red Carpet">
+    <title lang="pl">Kabaret bez granic</title>
+    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
+    <date>2024</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">S1E48</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261225082000 +0000" stop="20261225090000 +0000" channel="Red Carpet">
+    <title lang="pl">Kabaret bez granic</title>
+    <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
+    <date>2024</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">S1E47</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261225090000 +0000" stop="20261225104500 +0000" channel="Red Carpet">
+    <title lang="pl">Stary Testament</title>
+    <desc lang="pl">Król Syrii wygnał Żydów z Ziemi Świętej. Nie mogąc się z tym pogodzić, zbierają oni wojska, by powrócić do Jeruzalem.</desc>
+    <credits>
+      <director>Gianfranco Parolini</director>
+      <actor>Simone - Brad Harris</actor>
+      <actor>Miza - Margaret Taylor</actor>
+      <actor>Diotima - Mara Lane</actor>
+      <actor>Namele - Philippe Hersent</actor>
+      <actor>Mattatia - Carlo Tamberlani</actor>
+      <actor>Apollonio - Jacques Berthier</actor>
+      <actor>Gionata - Enzo Doria</actor>
+    </credits>
+    <date>1962</date>
+    <category lang="pl">film przygodowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028615.jpg" />
+    <country lang="pl">"Włochy","Francja"</country>
+    <rating>
+      <value>12</value>
+    </rating>
+    <star-rating>
+      <value>3/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225104500 +0000" stop="20261225121000 +0000" channel="Red Carpet">
+    <title lang="pl">Dziadek do orzechów</title>
+    <desc lang="pl">Po wigilijnym przyjęciu Marie marzy o świecie, w którym zabawki ożywają. Jej ukochany Dziadek do Orzechów walczy o nią z Królem Myszy. Zostaje przemieniony w księcia, gdy Marie ratuje mu życie.</desc>
+    <credits>
+      <director>Emile Ardolino</director>
+      <actor>The Nutcracker - Macaulay Culkin</actor>
+      <actor>Marie Stahlbaum - Jessica Lynn Cohen</actor>
+      <actor>The Sugarplum Fairy - Darci Kistler</actor>
+      <actor>The Sugarplum Fairy's Cavalier - Damian Woetzel</actor>
+      <actor>Dewdrop - Kyra Nichols</actor>
+      <actor>Coffee - Wendy Whelan</actor>
+      <actor>Marzipan - Margaret Tracey</actor>
+      <actor>Tea - Gen Horiuchi</actor>
+      <actor>Candy Cane - Tom Gold</actor>
+      <actor>Hot Chocolate - Lourdes López</actor>
+    </credits>
+    <date>1993</date>
+    <category lang="pl">baśń filmowa</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa2012030.jpg" />
+    <country lang="pl">"USA"</country>
+    <rating>
+      <value>12</value>
+    </rating>
+    <star-rating>
+      <value>5/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225121000 +0000" stop="20261225134000 +0000" channel="Red Carpet">
+    <title lang="pl">Pali się, moja panno</title>
+    <desc lang="pl">Członkowie straży pożarnej z prowincji urządzają bal karnawałowy. Chcą w ten sposób uczcić swego 86-letniego byłego naczelnika, Alojza Vranę. Podczas imprezy staruszek ma dostać prezent, zaplanowana jest też loteria fantowa i wybory królowej piękności. Niestety, od początku wszystko układa się inaczej, niż zaplanowano. Kolejno giną nagrody w loterii, a na sali wybucha mały pożar. Konkurs na najładniejszą miejscową dziewczynę również okazuje się niedobrym pomysłem. Kolejne kandydatki wstydzą się bowiem wystąpić i ukrywają się w damskiej toalecie. Niespodziewanie do strażaków dociera wiadomość, że we wsi pali się chałupa starego Havelki. Mimo prób nie udaje się zapobiec rozprzestrzenianiu się ognia. Balowi goście przyglądają się akcji gaśniczej, traktując ją jak ciekawe widowisko. Komitet postanawia przeznaczyć dla pogorzelca losy loterii fantowej. Havelka nie może ich jednak wymienić na nagrody, bo wszystkie skradziono. Film w 1969 roku otrzymał nominację do Oscara. Trzeci film Miloša Formana, a zarazem jego ostatnim zrealizowanym w Czechosłowacji.</desc>
+    <credits>
+      <director>Miloš Forman</director>
+      <actor>Josef - Josef Kolb</actor>
+    </credits>
+    <date>1967</date>
+    <category lang="pl">komedia obyczajowa</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4744348.jpg" />
+    <country lang="pl">"Czechosłowacja","Włochy"</country>
+    <rating>
+      <value>12</value>
+    </rating>
+    <star-rating>
+      <value>8/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225134000 +0000" stop="20261225140000 +0000" channel="Red Carpet">
+    <title lang="pl">Muzyczny express gold</title>
+    <sub-title lang="pl">Świąteczne przeboje</sub-title>
+    <desc lang="pl">W programie pojawią się największe gwiazdy muzyki i klasyczne przeboje. Poświęcony jest również fenomenom w światowej muzyce rozrywkowej.</desc>
+    <date>2018</date>
+    <category lang="pl">program muzyczny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5950677.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E5</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261225140000 +0000" stop="20261225141500 +0000" channel="Red Carpet">
+    <title lang="pl">Top 13 - ranking gwiazd</title>
+    <sub-title lang="pl">Najpiękniejszych zakątki świata z klimatem Bożego narodzenia</sub-title>
+    <desc lang="pl">W programie znajdzie się trochę ciekawej wiedzy. Jego idea to: sprawdzanie, prześwietlanie i wybieranie - najlepszych, najgorszych, najbogatszych, najbiedniejszych oraz fascynujących znanych osób.</desc>
+    <date>2021</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4376659.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E126</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261225141500 +0000" stop="20261225181000 +0000" channel="Red Carpet">
     <title lang="pl">Ben Hur</title>
     <desc lang="pl">W 30 roku naszej ery przyjeżdża do Judei trybun Messala (Stephen Boyd) w celu objęcia dowództwa nad rzymskimi legionami. Nieoczekiwanie spotyka przyjaciela z lat dziecinnych - dumnego żydowskiego księcia Ben Hura (Charlton Heston). Przybysz bardzo życzliwie zostaje przyjęty przez jego rodzinę, a książę ofiarowuje mu wspaniałego wierzchowca. Nie chcąc pozostać dłużnym, Messala obiecuje pozyskać dla Ben Hura życzliwość cesarza Tyberiusza (George Relph), ale najpierw prosi go o pomoc w stłumieniu żydowskiej rebelii. Ten kategorycznie odmawia. Tymczasem w Jerozolimie wybuchają krwawe zamieszki. Znakomitą okazją do zemsty na dawnych przyjaciołach staje się wypadek, kiedy dachówka spadająca z dachu domu Ben Hura przypadkowo rani przejeżdżającego gubernatora Gratiusa. Gospodarze zostają oskarżeni o zamach na życie dostojnika. Chociaż Messala wie, że był to tylko przypadek, wysyła Ben Hura na galery, a jego matkę (Martha Scott) i siostrę (Cathy O'Donnel) osadza w więzieniu. Ben Hur przyrzeka zemstę... Ekranizacja historycznej powieści Lewisa Wallace'a, nagrodzona jedenastoma Oscarami.</desc>
     <credits>
@@ -1059373,7 +1059399,34 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261225205000 +0000" stop="20261225233500 +0000" channel="Red Carpet">
+  <programme start="20261225181000 +0000" stop="20261225195500 +0000" channel="Red Carpet">
+    <title lang="pl">Wesołych świąt</title>
+    <desc lang="pl">Corey (Ashley Newbrough) pracuje w sklepie z antykami, który prowadzi jej mama. Wraz z nadejściem okresu bożonarodzeniowego organizuje świąteczny konkurs. Chce w ten sposób uczcić pamięć swojego zmarłego ojca. Kiedy Corey poznaje Rydera (Kyle Dean Massey), który odwiedza sklep, zaczyna się zastanawiać nad poważnymi zmianami w swoim życiu. Rozważa, czy nie powinna wrócić do swoich dawnych marzeń o karierze reżyserki teatralnej. Podjęcie decyzji nie jest jednak łatwe. Aby spełnić to marzenie, Corey musiałaby wyjechać z miasta.</desc>
+    <credits>
+      <director>Jake Helgren</director>
+      <actor>Corey Calvin - Ashley Newbrough</actor>
+      <actor>Ryder Donnelly - Kyle Dean Massey</actor>
+      <actor>Jillian Winters - Lindsey Gort</actor>
+      <actor>Davey Wallace - John DeLuca</actor>
+      <actor>Dorothy Calvin - Stepfanie Kramer</actor>
+      <actor>Mindy - Ashley Fink</actor>
+      <actor>Cole - Spencer Squire</actor>
+      <actor>Deanna - Alice Hunter</actor>
+      <actor>Victoria - Courtney Hope</actor>
+      <actor>Gayle Donnelly - Kathleen Kinmont</actor>
+    </credits>
+    <date>2019</date>
+    <category lang="pl">komedia romantyczna</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028625.jpg" />
+    <country lang="pl">"USA"</country>
+    <rating>
+      <value>12</value>
+    </rating>
+    <star-rating>
+      <value>5/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225195500 +0000" stop="20261225223000 +0000" channel="Red Carpet">
     <title lang="pl">Siedmiu wspaniałych</title>
     <desc lang="pl">Pogranicze Meksyku i USA. Ubodzy mieszkańcy niewielkiej wioski są terroryzowani przez bandę Calvery (Eli Wallach). Zdesperowani i coraz bardziej przerażeni wieśniacy postanawiają zdobyć broń. W sennym miasteczku spotykają rewolwerowca, Chrisa (Yul Brynner), którego proszą o pomoc. On przekonuje ich, by wynajęli ludzi, którzy rozprawią się z bandytami. Wraz ze swoimi towarzyszami, m.in. Vinem (Steve McQueen), rozpoczyna przygotowania do "powitania" przestępców. Uczy chłopów posługiwania się bronią i opracowuje plan zasadzki.</desc>
     <credits>
@@ -1059400,31 +1059453,31 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
       <value>8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261225233500 +0000" stop="20261226012000 +0000" channel="Red Carpet">
-    <title lang="pl">Lody na patyku 2</title>
-    <desc lang="pl">Druga część kultowej serii. Izrael, lata 50. XX w. Troje nieodłącznych, szkolnych przyjaciół - Benji (Yftach Katzur), Huey (Zachi Noy) i Bobby (Jonathan Sagall) spędza czas głównie na podrywaniu dziewczyn. Wrażliwy i romantyczny Benji znowu się zakochuje. Tym razem wybranką jego serca jest Tammy (Yvonne Michaels). Chłopak zupełnie traci dla niej głowę. W końcu udaje mu się zaprosić dziewczynę na randkę. Podczas imprezy u Hueya Benji próbuje namówić Tammy na seks. Ta obrażona wychodzi, a sytuacje wykorzystuje Martha (Rachel Steiner), dziewczyna gospodarza imprezy. Ostatecznie między przyjaciółmi dochodzi do kłótni - trójka oskarża się kolejno o zdradę i kłamstwa.</desc>
+  <programme start="20261225223000 +0000" stop="20261226002000 +0000" channel="Red Carpet">
+    <title lang="pl">Legionista</title>
+    <desc lang="pl">Rok 1925, Marsylia. Alain Lefevre ma przegrać walkę z zawodnikiem wystawionym przez wpływowego mafiosa Luciena Galganiego. Pięściarzowi udaje się przekonać kochankę gangstera, by porzuciła przestępcę i uciekła wraz z nim. Wbrew umowie zawartej z bossem wygrywa pojedynek na ringu. Następnie udaje się na dworzec, gdzie umówił się z dziewczyną. Na miejscu czekają na nich ludzie bandyty. Lefevre, aby ratować życie, postanawia zaciągnąć się do Legii Cudzoziemskiej. Niebawem zostaje wysłany do północnej Afryki. Stopniowo zaprzyjaźnia się z kilkoma innymi ochotnikami. Spokój nie trwa jednak długo. Do fortu przybywają bowiem nowi rekruci, w tym dawny rywal Lefevre'a z ringu oraz organizator feralnego starcia. Pragną oni wyrównać rachunki.</desc>
     <credits>
-      <director>Boaz Davidson</director>
-      <actor>Benzi / Benji - Yftach Katzur</actor>
-      <actor>Tammy - Yvonne Michaels</actor>
-      <actor>Yudale / Huey - Zachi Noy</actor>
-      <actor>Bracha / Martha - Rachel Steiner</actor>
-      <actor>Momo / Bobby - Jonathan Segal</actor>
-      <actor>Shelly - Dafna Armoni</actor>
-      <actor>Benji's Mother - Dvora Kedar</actor>
-      <actor>Benji's Father - Menashe Warshavsky</actor>
-      <actor>Tammy's Mother - Judith Koren</actor>
-      <actor>Tammy's Father - Yasha Katz</actor>
+      <director>Peter MacDonald</director>
+      <actor>Alain Lefevre - Jean-Claude Van Damme</actor>
+      <actor>Luther - Adewale Akinnuoye-Agbaje</actor>
+      <actor>Mackintosh - Nicholas Farrell</actor>
+      <actor>sierżant Steinkampf - Steven Berkoff</actor>
+      <actor>Lucien Galgani - Jim Carter</actor>
+      <actor>Katrina - Ana Sofrenovic</actor>
+      <actor>Guido Rosetti - Daniel Caltagirone</actor>
+      <actor>Maxim - Joseph Long</actor>
+      <actor>René Galgano - Mario Kalli</actor>
+      <actor>Julot - Joe Montana</actor>
     </credits>
-    <date>1979</date>
-    <category lang="pl">komedia obyczajowa</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028617.jpg" />
-    <country lang="pl">"Izrael","RFN"</country>
+    <date>1998</date>
+    <category lang="pl">film przygodowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa19519.jpg" />
+    <country lang="pl">"USA"</country>
     <rating>
-      <value>18</value>
+      <value>16</value>
     </rating>
     <star-rating>
-      <value>3/10</value>
+      <value>6/10</value>
     </star-rating>
   </programme>
 </tv>
