@@ -7505,6 +7505,12 @@
     <icon src="http://epg.ovh/logo/Red+Carpet.png" />
     <url>http://www.epg.ovh</url>
   <display-name>(PL) Red Carpet</display-name><display-name>(PL) Red Carpet 4K+</display-name><display-name>(PL) Red Carpet HD+</display-name><display-name>(PL) Red Carpet Int</display-name><display-name>(PL) Red Carpet Int 4K+</display-name><display-name>(PL) Red Carpet Int HD+</display-name><display-name>(PL) Red Carpet TV International</display-name><display-name>(PL) Red Carpet TV International 4K+</display-name><display-name>(PL) Red Carpet TV International HD+</display-name></channel>
+  <channel id="Eleven Extra">
+    <display-name lang="pl">Eleven Extra</display-name>
+    <display-name lang="pl">Eleven Extra HD</display-name>
+    <icon src="http://epg.ovh/logo/Eleven+Extra.png" />
+    <url>http://www.epg.ovh</url>
+  <display-name>(PL) Eleven Extra</display-name><display-name>(PL) Eleven Extra 4K+</display-name><display-name>(PL) Eleven Extra HD+</display-name><display-name>(PL) Eleven Extra HD</display-name><display-name>(PL) Eleven Extra HD 4K+</display-name><display-name>(PL) Eleven Extra HD HD+</display-name></channel>
   <programme start="20261221005000 +0100" stop="20261221024500 +0100" channel="TVP 1">
     <title lang="pl">Strzelby dla San Sebastian</title>
     <desc lang="pl">Meksyk, rok 1746. Poszukiwany przez władze rewolwerowiec Leon Alastray (Anthony Quinn) znajduje schronienie u franciszkanina, ojca Josepha (Sam Jaffe). Gdy mieszkańcy miejscowości dowiadują się, że duchowny ukrywa u siebie bandytę, wypędzają ich obu z miasta. Joseph i przebrany za duchownego Leon trafiają do pozornie opuszczonej osady. Czai się tu na nich snajper, który śmiertelnie rani Josepha. Leon dowiaduje się od półkrwi Indianina Teclo (Charles Bronson), że miasteczko jest regularnie napadane przez plemię Yaqui. Indianie chcą wymordować wszystkich chrześcijan. Mieszkańcy, biorąc Leona za duchownego, proszą go, by został z nimi. On stara się zgromadzić ilość broni, która pozwoli odeprzeć kolejny atak Indian. Kiedy do niego dochodzi, okazuje się, że jedynym sposobem obrony będzie wysadzenie w powietrze niedawno zbudowanej tamy.</desc>
@@ -1036834,6 +1036840,28 @@ Sezon: 2026/27.</desc>
     <date>2026</date>
     <episode-num system="onscreen">S2</episode-num>
   </programme>
+  <programme start="20261223144000 +0100" stop="20261223155000 +0100" channel="Super Express">
+    <title lang="pl">RISERCZ</title>
+    <desc lang="pl">Wiktor Świetlik i Rafał Ziemkiewicz komentują najważniejsze wydarzenia polityczne na całym świecie.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S3</episode-num>
+  </programme>
+  <programme start="20261223155000 +0100" stop="20261223165500 +0100" channel="Super Express">
+    <title lang="pl">SUPER RING</title>
+    <desc lang="pl">Artur Jarząbek zaprasza do studia ekspertów oraz gości, by wspólnie przeanalizować najnowsze informacje wpływające na codzienne życie widzów.</desc>
+    <date>2026</date>
+  </programme>
+  <programme start="20261223165500 +0100" stop="20261223175500 +0100" channel="Super Express">
+    <title lang="pl">PORANNY RING</title>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20261223175500 +0100" stop="20261223190500 +0100" channel="Super Express">
+    <title lang="pl">RISERCZ</title>
+    <desc lang="pl">Znani publicyści - Joanna Miziołek i Łukasz Warzecha co tydzień podsumują najważniejsze i najgorętsze wydarzenia społeczno-polityczne. Bezkompromisowo, krytycznie i ironicznie będą też recenzować postaci życia publicznego, tworząc autorską Ligę Porażek.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
   <programme start="20261221000500 +0000" stop="20261221010000 +0000" channel="Pogoda24 TV">
     <title lang="pl">77 TV 2: Katastrofy lotnicze, część 1</title>
   </programme>
@@ -1045391,5 +1045419,117 @@ Damián udaje się do rodziców Esthercity, by porozmawiać z nimi o ślubie. De
     <star-rating>
       <value>3/10</value>
     </star-rating>
+  </programme>
+  <programme start="20261222050000 +0000" stop="20261222110000 +0000" channel="Eleven Extra">
+    <title lang="pl">Kanał startuje 01.01.2027</title>
+    <sub-title lang="pl">Program publicystyczny</sub-title>
+    <date>2026</date>
+    <category lang="pl">Informacyjne</category>
+    <category lang="pl">Program publicystyczny</category>
+  </programme>
+  <programme start="20261222110000 +0000" stop="20261222170000 +0000" channel="Eleven Extra">
+    <title lang="pl">Kanał startuje 01.01.2027</title>
+    <sub-title lang="pl">Program publicystyczny</sub-title>
+    <date>2026</date>
+    <category lang="pl">Informacyjne</category>
+    <category lang="pl">Program publicystyczny</category>
+  </programme>
+  <programme start="20261222170000 +0000" stop="20261222230000 +0000" channel="Eleven Extra">
+    <title lang="pl">Kanał startuje 01.01.2027</title>
+    <sub-title lang="pl">Program publicystyczny</sub-title>
+    <date>2026</date>
+    <category lang="pl">Informacyjne</category>
+    <category lang="pl">Program publicystyczny</category>
+  </programme>
+  <programme start="20261222230000 +0000" stop="20261223050000 +0000" channel="Eleven Extra">
+    <title lang="pl">Kanał startuje 01.01.2027</title>
+    <sub-title lang="pl">Program publicystyczny</sub-title>
+    <date>2026</date>
+    <category lang="pl">Informacyjne</category>
+    <category lang="pl">Program publicystyczny</category>
+  </programme>
+  <programme start="20261223050000 +0000" stop="20261223110000 +0000" channel="Eleven Extra">
+    <title lang="pl">Kanał startuje 01.01.2027</title>
+    <sub-title lang="pl">Program publicystyczny</sub-title>
+    <date>2026</date>
+    <category lang="pl">Informacyjne</category>
+    <category lang="pl">Program publicystyczny</category>
+  </programme>
+  <programme start="20261223110000 +0000" stop="20261223170000 +0000" channel="Eleven Extra">
+    <title lang="pl">Kanał startuje 01.01.2027</title>
+    <sub-title lang="pl">Program publicystyczny</sub-title>
+    <date>2026</date>
+    <category lang="pl">Informacyjne</category>
+    <category lang="pl">Program publicystyczny</category>
+  </programme>
+  <programme start="20261223170000 +0000" stop="20261223230000 +0000" channel="Eleven Extra">
+    <title lang="pl">Kanał startuje 01.01.2027</title>
+    <sub-title lang="pl">Program publicystyczny</sub-title>
+    <date>2026</date>
+    <category lang="pl">Informacyjne</category>
+    <category lang="pl">Program publicystyczny</category>
+  </programme>
+  <programme start="20261223230000 +0000" stop="20261224050000 +0000" channel="Eleven Extra">
+    <title lang="pl">Kanał startuje 01.01.2027</title>
+    <sub-title lang="pl">Program publicystyczny</sub-title>
+    <date>2026</date>
+    <category lang="pl">Informacyjne</category>
+    <category lang="pl">Program publicystyczny</category>
+  </programme>
+  <programme start="20261224050000 +0000" stop="20261224110000 +0000" channel="Eleven Extra">
+    <title lang="pl">Kanał startuje 01.01.2027</title>
+    <sub-title lang="pl">Program publicystyczny</sub-title>
+    <date>2026</date>
+    <category lang="pl">Informacyjne</category>
+    <category lang="pl">Program publicystyczny</category>
+  </programme>
+  <programme start="20261224110000 +0000" stop="20261224170000 +0000" channel="Eleven Extra">
+    <title lang="pl">Kanał startuje 01.01.2027</title>
+    <sub-title lang="pl">Program publicystyczny</sub-title>
+    <date>2026</date>
+    <category lang="pl">Informacyjne</category>
+    <category lang="pl">Program publicystyczny</category>
+  </programme>
+  <programme start="20261224170000 +0000" stop="20261224230000 +0000" channel="Eleven Extra">
+    <title lang="pl">Kanał startuje 01.01.2027</title>
+    <sub-title lang="pl">Program publicystyczny</sub-title>
+    <date>2026</date>
+    <category lang="pl">Informacyjne</category>
+    <category lang="pl">Program publicystyczny</category>
+  </programme>
+  <programme start="20261224230000 +0000" stop="20261225050000 +0000" channel="Eleven Extra">
+    <title lang="pl">Kanał startuje 01.01.2027</title>
+    <sub-title lang="pl">Program publicystyczny</sub-title>
+    <date>2026</date>
+    <category lang="pl">Informacyjne</category>
+    <category lang="pl">Program publicystyczny</category>
+  </programme>
+  <programme start="20261225050000 +0000" stop="20261225110000 +0000" channel="Eleven Extra">
+    <title lang="pl">Kanał startuje 01.01.2027</title>
+    <sub-title lang="pl">Program publicystyczny</sub-title>
+    <date>2026</date>
+    <category lang="pl">Informacyjne</category>
+    <category lang="pl">Program publicystyczny</category>
+  </programme>
+  <programme start="20261225110000 +0000" stop="20261225170000 +0000" channel="Eleven Extra">
+    <title lang="pl">Kanał startuje 01.01.2027</title>
+    <sub-title lang="pl">Program publicystyczny</sub-title>
+    <date>2026</date>
+    <category lang="pl">Informacyjne</category>
+    <category lang="pl">Program publicystyczny</category>
+  </programme>
+  <programme start="20261225170000 +0000" stop="20261225230000 +0000" channel="Eleven Extra">
+    <title lang="pl">Kanał startuje 01.01.2027</title>
+    <sub-title lang="pl">Program publicystyczny</sub-title>
+    <date>2026</date>
+    <category lang="pl">Informacyjne</category>
+    <category lang="pl">Program publicystyczny</category>
+  </programme>
+  <programme start="20261225230000 +0000" stop="20261226050000 +0000" channel="Eleven Extra">
+    <title lang="pl">Kanał startuje 01.01.2027</title>
+    <sub-title lang="pl">Program publicystyczny</sub-title>
+    <date>2026</date>
+    <category lang="pl">Informacyjne</category>
+    <category lang="pl">Program publicystyczny</category>
   </programme>
 </tv>
