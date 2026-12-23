@@ -1034064,14 +1034064,8 @@ Sezon: 2026/27.</desc>
     <title lang="pl">Muzyka do rana</title>
     <category lang="pl">Radio</category>
   </programme>
-  <programme start="20261223050100 +0000" stop="20261223090000 +0000" channel="Radio Nowy Swiat">
-    <title lang="pl">Nowy świt</title>
-    <desc lang="pl">Mateusz Andruszkiewicz. .. Dalej &gt;&gt; Zuzanna Iłenda | Klaudia Kowalczyk: Świąteczne rozmowy na trudne tematy Jerzy Wójcik: Akcja “Ciepło z Polski dla Kijowa” CZESKI KĄCIK - Tomasz Ławnicki: Karp na czeskim stole wigilijnym Mateusz Galica: Jak rozmawiać przy wigilijnym stole, by się nie pokłócić FINANSE OSOBISTE: Paweł Orlikowski.</desc>
-    <category lang="pl">Radio</category>
-  </programme>
-  <programme start="20261223090000 +0000" stop="20261223090100 +0000" channel="Radio Nowy Swiat">
-    <title lang="pl">Nowy świt</title>
-    <desc lang="pl">Mateusz Andruszkiewicz. .. Dalej &gt;&gt; Zuzanna Iłenda.</desc>
+  <programme start="20261223050100 +0000" stop="20261223090100 +0000" channel="Radio Nowy Swiat">
+    <title lang="pl">LIVE - 06:00 - Nowy świt</title>
     <category lang="pl">Radio</category>
   </programme>
   <programme start="20261223090100 +0000" stop="20261223100000 +0000" channel="Radio Nowy Swiat">
@@ -1036291,12 +1036285,12 @@ Sezon: 2026/27.</desc>
     <date>2026</date>
     <episode-num system="onscreen">S2</episode-num>
   </programme>
-  <programme start="20261223110500 +0100" stop="20261223120500 +0100" channel="Super Express">
+  <programme start="20261223110500 +0100" stop="20261223120000 +0100" channel="Super Express">
     <title lang="pl">PORANNY RING</title>
     <date>2026</date>
     <episode-num system="onscreen">S2</episode-num>
   </programme>
-  <programme start="20261223120500 +0100" stop="20261223133500 +0100" channel="Super Express">
+  <programme start="20261223120000 +0100" stop="20261223133500 +0100" channel="Super Express">
     <title lang="pl">EXPRESS BIEDRZYCKIEJ</title>
     <desc lang="pl">Express Biedrzyckiej to serwis publicystyczno - informacyjny przedstawiający najważniejsze wydarzenia polityczne w kraju i za granicą.</desc>
     <date>2026</date>
@@ -1036308,60 +1036302,61 @@ Sezon: 2026/27.</desc>
     <date>2026</date>
     <episode-num system="onscreen">S2</episode-num>
   </programme>
-  <programme start="20261223143500 +0100" stop="20261223155000 +0100" channel="Super Express">
+  <programme start="20261223143500 +0100" stop="20261223154500 +0100" channel="Super Express">
     <title lang="pl">RISERCZ</title>
     <desc lang="pl">Wiktor Świetlik i Rafał Ziemkiewicz komentują najważniejsze wydarzenia polityczne na całym świecie.</desc>
     <date>2026</date>
     <episode-num system="onscreen">S3</episode-num>
   </programme>
-  <programme start="20261223155000 +0100" stop="20261223165000 +0100" channel="Super Express">
-    <title lang="pl">SUPER RING</title>
-    <desc lang="pl">Artur Jarząbek zaprasza do studia ekspertów oraz gości, by wspólnie przeanalizować najnowsze informacje wpływające na codzienne życie widzów.</desc>
-    <date>2026</date>
+  <programme start="20261223154500 +0100" stop="20261223171000 +0100" channel="Super Express">
+    <title lang="pl">Co nas czeka?</title>
+    <desc lang="pl">Cykl wywiadów z ekspertami, dziennikarzami i pasjonatami otwierający widzowi świat, który może być dla niego zupełnie obcy.</desc>
+    <date>2024</date>
+    <episode-num system="onscreen">S1E41</episode-num>
   </programme>
-  <programme start="20261223165000 +0100" stop="20261223175500 +0100" channel="Super Express">
+  <programme start="20261223171000 +0100" stop="20261223181000 +0100" channel="Super Express">
     <title lang="pl">PORANNY RING</title>
     <date>2026</date>
     <episode-num system="onscreen">S2</episode-num>
   </programme>
-  <programme start="20261223175500 +0100" stop="20261223185500 +0100" channel="Super Express">
+  <programme start="20261223181000 +0100" stop="20261223191000 +0100" channel="Super Express">
     <title lang="pl">RISERCZ</title>
     <desc lang="pl">Znani publicyści - Joanna Miziołek i Łukasz Warzecha co tydzień podsumują najważniejsze i najgorętsze wydarzenia społeczno-polityczne. Bezkompromisowo, krytycznie i ironicznie będą też recenzować postaci życia publicznego, tworząc autorską Ligę Porażek.</desc>
     <date>2026</date>
     <episode-num system="onscreen">S2</episode-num>
   </programme>
-  <programme start="20261223185500 +0100" stop="20261223195000 +0100" channel="Super Express">
+  <programme start="20261223191000 +0100" stop="20261223200000 +0100" channel="Super Express">
     <title lang="pl">SUPER RING</title>
     <desc lang="pl">Artur Jarząbek zaprasza do studia ekspertów oraz gości, by wspólnie przeanalizować najnowsze informacje wpływające na codzienne życie widzów.</desc>
     <date>2026</date>
   </programme>
-  <programme start="20261223195000 +0100" stop="20261223213000 +0100" channel="Super Express">
+  <programme start="20261223200000 +0100" stop="20261223214500 +0100" channel="Super Express">
     <title lang="pl">NOCNA ZMIANA</title>
     <desc lang="pl">Co tydzień autorzy komentują bieżące wydarzenia polityczne, analizują zachodzące zmiany i dzielą się opiniami na najważniejsze tematy.</desc>
     <date>2026</date>
   </programme>
-  <programme start="20261223213000 +0100" stop="20261223230000 +0100" channel="Super Express">
+  <programme start="20261223214500 +0100" stop="20261223231500 +0100" channel="Super Express">
     <title lang="pl">EXPRESS BIEDRZYCKIEJ</title>
     <desc lang="pl">Express Biedrzyckiej to serwis publicystyczno - informacyjny przedstawiający najważniejsze wydarzenia polityczne w kraju i za granicą.</desc>
     <date>2026</date>
     <episode-num system="onscreen">S3</episode-num>
   </programme>
-  <programme start="20261223230000 +0100" stop="20261224000500 +0100" channel="Super Express">
+  <programme start="20261223231500 +0100" stop="20261224001500 +0100" channel="Super Express">
     <title lang="pl">PORANNY RING</title>
     <date>2026</date>
     <episode-num system="onscreen">S2</episode-num>
   </programme>
-  <programme start="20261224000500 +0100" stop="20261224010000 +0100" channel="Super Express">
+  <programme start="20261224001500 +0100" stop="20261224011000 +0100" channel="Super Express">
     <title lang="pl">SUPER RING</title>
     <desc lang="pl">Artur Jarząbek zaprasza do studia ekspertów oraz gości, by wspólnie przeanalizować najnowsze informacje wpływające na codzienne życie widzów.</desc>
     <date>2026</date>
   </programme>
-  <programme start="20261224010000 +0100" stop="20261224024000 +0100" channel="Super Express">
+  <programme start="20261224011000 +0100" stop="20261224025000 +0100" channel="Super Express">
     <title lang="pl">NOCNA ZMIANA</title>
     <desc lang="pl">Co tydzień autorzy komentują bieżące wydarzenia polityczne, analizują zachodzące zmiany i dzielą się opiniami na najważniejsze tematy.</desc>
     <date>2026</date>
   </programme>
-  <programme start="20261224024000 +0100" stop="20261224040000 +0100" channel="Super Express">
+  <programme start="20261224025000 +0100" stop="20261224040000 +0100" channel="Super Express">
     <title lang="pl">EXPRESS BIEDRZYCKIEJ</title>
     <desc lang="pl">Express Biedrzyckiej to serwis publicystyczno - informacyjny przedstawiający najważniejsze wydarzenia polityczne w kraju i za granicą.</desc>
     <date>2026</date>
@@ -1036372,11 +1036367,56 @@ Sezon: 2026/27.</desc>
     <date>2026</date>
     <episode-num system="onscreen">S2</episode-num>
   </programme>
-  <programme start="20261224050000 +0100" stop="20261224063500 +0100" channel="Super Express">
+  <programme start="20261224050000 +0100" stop="20261224063000 +0100" channel="Super Express">
     <title lang="pl">EXPRESS BIEDRZYCKIEJ</title>
     <desc lang="pl">Express Biedrzyckiej to serwis publicystyczno - informacyjny przedstawiający najważniejsze wydarzenia polityczne w kraju i za granicą.</desc>
     <date>2026</date>
     <episode-num system="onscreen">S3</episode-num>
+  </programme>
+  <programme start="20261224063000 +0100" stop="20261224072500 +0100" channel="Super Express">
+    <title lang="pl">SUPER RING</title>
+    <desc lang="pl">Artur Jarząbek zaprasza do studia ekspertów oraz gości, by wspólnie przeanalizować najnowsze informacje wpływające na codzienne życie widzów.</desc>
+    <date>2026</date>
+  </programme>
+  <programme start="20261224072500 +0100" stop="20261224083500 +0100" channel="Super Express">
+    <title lang="pl">RISERCZ</title>
+    <desc lang="pl">Wiktor Świetlik i Rafał Ziemkiewicz komentują najważniejsze wydarzenia polityczne na całym świecie.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S3</episode-num>
+  </programme>
+  <programme start="20261224083500 +0100" stop="20261224093500 +0100" channel="Super Express">
+    <title lang="pl">NIEDYSKRETNIE O POLITYKACH</title>
+    <desc lang="pl">Nowy format wideo „Niedyskretnie o Politykach” odsłoni kulisy polskiej sceny władzy, intryg i decyzji, które zapadają za zamkniętymi drzwiami.</desc>
+    <date>2025</date>
+    <episode-num system="onscreen">E59</episode-num>
+  </programme>
+  <programme start="20261224093500 +0100" stop="20261224101500 +0100" channel="Super Express">
+    <title lang="pl">NAJSZTUB PYTA</title>
+    <desc lang="pl">Piotr Najsztub co tydzień zapraszać będzie swoich gości na pogłębioną rozmowę o polityce, wyzwaniach współczesności i czekającej nas przyszłości.</desc>
+    <date>2025</date>
+    <episode-num system="onscreen">E55</episode-num>
+  </programme>
+  <programme start="20261224101500 +0100" stop="20261224112000 +0100" channel="Super Express">
+    <title lang="pl">RISERCZ</title>
+    <desc lang="pl">Znani publicyści - Joanna Miziołek i Łukasz Warzecha co tydzień podsumują najważniejsze i najgorętsze wydarzenia społeczno-polityczne. Bezkompromisowo, krytycznie i ironicznie będą też recenzować postaci życia publicznego, tworząc autorską Ligę Porażek.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20261224112000 +0100" stop="20261224121500 +0100" channel="Super Express">
+    <title lang="pl">PORANNY RING</title>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20261224121500 +0100" stop="20261224135000 +0100" channel="Super Express">
+    <title lang="pl">EXPRESS BIEDRZYCKIEJ</title>
+    <desc lang="pl">Express Biedrzyckiej to serwis publicystyczno - informacyjny przedstawiający najważniejsze wydarzenia polityczne w kraju i za granicą.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S3</episode-num>
+  </programme>
+  <programme start="20261224135000 +0100" stop="20261224144000 +0100" channel="Super Express">
+    <title lang="pl">SUPER RING</title>
+    <desc lang="pl">Artur Jarząbek zaprasza do studia ekspertów oraz gości, by wspólnie przeanalizować najnowsze informacje wpływające na codzienne życie widzów.</desc>
+    <date>2026</date>
   </programme>
   <programme start="20261222000000 +0000" stop="20261222010000 +0000" channel="Pogoda24 TV">
     <title lang="pl">77 TV 2: Przypadki rolnicze i wiejskie</title>
@@ -1037080,6 +1037120,34 @@ Sezon: 2026/27.</desc>
     <title lang="pl">Autumn Throwback</title>
     <desc lang="pl">Get in the mood for the season of falling leaves.</desc>
   </programme>
+  <programme start="20261223140000 +0000" stop="20261223150000 +0000" channel="Vevo 80s">
+    <title lang="pl">Rock Gods</title>
+    <desc lang="pl">Punk, Power Pop, Prog and everything in between.</desc>
+  </programme>
+  <programme start="20261223150000 +0000" stop="20261223160000 +0000" channel="Vevo 80s">
+    <title lang="pl">Sounds of the Seventies</title>
+    <desc lang="pl">From funk to punk, the Me Decade had a song for everyone.</desc>
+  </programme>
+  <programme start="20261223160000 +0000" stop="20261223170000 +0000" channel="Vevo 80s">
+    <title lang="pl">Soul City</title>
+    <desc lang="pl">Artists that had everyone movin' and groovin' in the '70s &amp; '80s.</desc>
+  </programme>
+  <programme start="20261223170000 +0000" stop="20261223180000 +0000" channel="Vevo 80s">
+    <title lang="pl">Classic Divas</title>
+    <desc lang="pl">Channel your inner diva with those icons from the 70s &amp; 80s.</desc>
+  </programme>
+  <programme start="20261223180000 +0000" stop="20261223190000 +0000" channel="Vevo 80s">
+    <title lang="pl">Love it Live: '70s &amp; '80s</title>
+    <desc lang="pl">Watch legendary artists on stage during their hottest moment.</desc>
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223200000 +0000" channel="Vevo 80s">
+    <title lang="pl">Ultimate Hits</title>
+    <desc lang="pl">Unforgettable hits from the '70s &amp; '80s.</desc>
+  </programme>
+  <programme start="20261223200000 +0000" stop="20261223210000 +0000" channel="Vevo 80s">
+    <title lang="pl">British Legends</title>
+    <desc lang="pl">The most influential music icons of the '70s &amp; '80s.</desc>
+  </programme>
   <programme start="20261222060000 +0000" stop="20261222070000 +0000" channel="Vevo 90s">
     <title lang="pl">Slow Jams</title>
     <desc lang="pl">Nuthin' but slow jams.</desc>
@@ -1037163,6 +1037231,34 @@ Sezon: 2026/27.</desc>
   <programme start="20261223120000 +0000" stop="20261223130000 +0000" channel="Vevo 90s">
     <title lang="pl">Live from the '90s</title>
     <desc lang="pl">Performances from one-hit wonders to the biggest superstars of the decade.</desc>
+  </programme>
+  <programme start="20261223140000 +0000" stop="20261223150000 +0000" channel="Vevo 90s">
+    <title lang="pl">Boy vs Girl Bands</title>
+    <desc lang="pl">We're going toe-to-toe with the top boy &amp; girl bands of both decades.</desc>
+  </programme>
+  <programme start="20261223150000 +0000" stop="20261223160000 +0000" channel="Vevo 90s">
+    <title lang="pl">Feel Good Favourites</title>
+    <desc lang="pl">Let the good vibes flow with these feel good classics.</desc>
+  </programme>
+  <programme start="20261223160000 +0000" stop="20261223170000 +0000" channel="Vevo 90s">
+    <title lang="pl">R&amp;B Throwback</title>
+    <desc lang="pl">Your finest R&amp;B videos.</desc>
+  </programme>
+  <programme start="20261223170000 +0000" stop="20261223180000 +0000" channel="Vevo 90s">
+    <title lang="pl">'90s UK Number Ones</title>
+    <desc lang="pl">Every UK Number 1 from the '90s.</desc>
+  </programme>
+  <programme start="20261223180000 +0000" stop="20261223190000 +0000" channel="Vevo 90s">
+    <title lang="pl">'00s UK Number Ones</title>
+    <desc lang="pl">Every UK Number 1 from the '00s.</desc>
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223200000 +0000" channel="Vevo 90s">
+    <title lang="pl">Non-Stop Hits</title>
+    <desc lang="pl">Biggest hits from both decades.</desc>
+  </programme>
+  <programme start="20261223200000 +0000" stop="20261223210000 +0000" channel="Vevo 90s">
+    <title lang="pl">Y2K Party Essentials</title>
+    <desc lang="pl">Party to the biggest hits of the 2000s.</desc>
   </programme>
   <programme start="20261222060000 +0000" stop="20261222070000 +0000" channel="Vevo Country">
     <title lang="pl">Country Rising</title>
@@ -1037276,6 +1037372,41 @@ Sezon: 2026/27.</desc>
       <value>TV-14</value>
     </rating>
   </programme>
+  <programme start="20261223140000 +0000" stop="20261223160000 +0000" channel="Vevo Country">
+    <title lang="pl">Top Country Hits</title>
+    <desc lang="pl">The hottest country videos.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261223160000 +0000" stop="20261223170000 +0000" channel="Vevo Country">
+    <title lang="pl">DSCVR Country</title>
+    <desc lang="pl">Videos from new artists that you need to know about now.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261223170000 +0000" stop="20261223180000 +0000" channel="Vevo Country">
+    <title lang="pl">Feel Good Tunes</title>
+    <desc lang="pl">Videos to boost your mood.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261223180000 +0000" stop="20261223190000 +0000" channel="Vevo Country">
+    <title lang="pl">Country Rising</title>
+    <desc lang="pl">Fresh country videos you need to know about.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223210000 +0000" channel="Vevo Country">
+    <title lang="pl">Top Country Hits</title>
+    <desc lang="pl">The hottest country videos.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
   <programme start="20261222060000 +0000" stop="20261222070000 +0000" channel="Vevo Hip-Hop">
     <title lang="pl">100% Soul</title>
     <desc lang="pl">Les nouveaux sons et éternels classiques du R&amp;B et de la soul.</desc>
@@ -1037367,6 +1037498,34 @@ Sezon: 2026/27.</desc>
   <programme start="20261223120000 +0000" stop="20261223130000 +0000" channel="Vevo Hip-Hop">
     <title lang="pl">100% Rap Français</title>
     <desc lang="pl">Le meilleur du rap français.</desc>
+  </programme>
+  <programme start="20261223140000 +0000" stop="20261223150000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">DSCVR New Music</title>
+    <desc lang="pl">Découvrez tous les nouveaux talents de la scène Hip-Hop &amp; R&amp;B francophone.</desc>
+  </programme>
+  <programme start="20261223150000 +0000" stop="20261223160000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">CTRL sessions</title>
+    <desc lang="pl">Ctrl, c'est la série live de Vevo qui met en lumière les meilleurs talents issus de l'univers Rap, Trap, Drill, Jersey, Afrobeats, et bien d'autres encore.</desc>
+  </programme>
+  <programme start="20261223160000 +0000" stop="20261223170000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">100% Hits</title>
+    <desc lang="pl">Les hits incontournables des années 2000 et 2010.</desc>
+  </programme>
+  <programme start="20261223170000 +0000" stop="20261223180000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">Fresh Hits</title>
+    <desc lang="pl">Les sons les plus chauds du moment.</desc>
+  </programme>
+  <programme start="20261223180000 +0000" stop="20261223190000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">Essentiels Rap Français</title>
+    <desc lang="pl">Tous les essentiels du rap français.</desc>
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223200000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">100% Pop Urbaine</title>
+    <desc lang="pl">Le meilleur de la pop urbaine.</desc>
+  </programme>
+  <programme start="20261223200000 +0000" stop="20261223210000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">Afro Hits</title>
+    <desc lang="pl">De l'Afrobeat à l'Afropop, les clips les plus chauds du moment.</desc>
   </programme>
   <programme start="20261222060000 +0000" stop="20261222080000 +0000" channel="Vevo Pop">
     <title lang="pl">Today's Hits</title>
@@ -1037483,6 +1037642,48 @@ Sezon: 2026/27.</desc>
   <programme start="20261223110000 +0000" stop="20261223130000 +0000" channel="Vevo Pop">
     <title lang="pl">Coffee &amp; Chill</title>
     <desc lang="pl">The perfect soundtrack to start the day.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261223140000 +0000" stop="20261223160000 +0000" channel="Vevo Pop">
+    <title lang="pl">Today's Hits</title>
+    <desc lang="pl">All the biggest hits.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261223160000 +0000" stop="20261223170000 +0000" channel="Vevo Pop">
+    <title lang="pl">DSCVR Artists To Watch 2027</title>
+    <desc lang="pl">Presenting Vevo's DSCVR Artists To Watch for 2027.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261223170000 +0000" stop="20261223180000 +0000" channel="Vevo Pop">
+    <title lang="pl">Viral Hits</title>
+    <desc lang="pl">Videos making noise on social media.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261223180000 +0000" stop="20261223190000 +0000" channel="Vevo Pop">
+    <title lang="pl">Hot New Hits</title>
+    <desc lang="pl">The latest and greatest.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261223190000 +0000" stop="20261223200000 +0000" channel="Vevo Pop">
+    <title lang="pl">Best of 2026: Pop</title>
+    <desc lang="pl">2026's biggest pop music videos.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261223200000 +0000" stop="20261223210000 +0000" channel="Vevo Pop">
+    <title lang="pl">Today's Hits</title>
+    <desc lang="pl">All the biggest hits.</desc>
     <rating>
       <value>TV-14</value>
     </rating>
@@ -1039901,7 +1040102,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261223060000 +0100" stop="20261223063500 +0100" channel="Show TV">
+  <programme start="20261223060000 +0100" stop="20261223063000 +0100" channel="Show TV">
     <title lang="pl">Everest</title>
     <desc lang="pl">Młoda kobieta desperacko pragnie zdobyć sympatię i uznanie swojego ojca. Wyrusza na pełną niebezpieczeństw wyprawę, której celem jest zdobycie najwyższego szczytu świata.</desc>
     <credits>
@@ -1039925,7 +1040126,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261223063500 +0100" stop="20261223071000 +0100" channel="Show TV">
+  <programme start="20261223063000 +0100" stop="20261223070000 +0100" channel="Show TV">
     <title lang="pl">Everest</title>
     <desc lang="pl">Młoda kobieta desperacko pragnie zdobyć sympatię i uznanie swojego ojca. Wyrusza na pełną niebezpieczeństw wyprawę, której celem jest zdobycie najwyższego szczytu świata.</desc>
     <credits>
@@ -1039949,7 +1040150,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261223071000 +0100" stop="20261223074000 +0100" channel="Show TV">
+  <programme start="20261223070000 +0100" stop="20261223073000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1039961,7 +1040162,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261223074000 +0100" stop="20261223081500 +0100" channel="Show TV">
+  <programme start="20261223073000 +0100" stop="20261223080500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1039973,7 +1040174,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261223081500 +0100" stop="20261223084500 +0100" channel="Show TV">
+  <programme start="20261223080500 +0100" stop="20261223083500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1039981,6 +1040182,19 @@ Sezon: 2026/27.</desc>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
     <country lang="pl">"Polska"</country>
     <episode-num system="onscreen">S1E46</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261223083500 +0100" stop="20261223084500 +0100" channel="Show TV">
+    <title lang="pl">Skąd ja Cię znam</title>
+    <sub-title lang="pl">Jak Kevin został sam w domu</sub-title>
+    <desc lang="pl">Nieodkryte dotąd kulisy sławy wschodzących gwiazd. W każdym odcinku zostanie przedstawiona postać, która obecnie wspina się na szczyty popularności, ale początki jej kariery wydają się mgliste.</desc>
+    <date>2018</date>
+    <category lang="pl">cykl reportaży</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3897321.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E24</episode-num>
     <rating>
       <value>12</value>
     </rating>
@@ -1040026,7 +1040240,7 @@ Sezon: 2026/27.</desc>
       <value>4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223110500 +0100" stop="20261223113500 +0100" channel="Show TV">
+  <programme start="20261223110500 +0100" stop="20261223113000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret A JAK! 1</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1040039,7 +1040253,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261223113500 +0100" stop="20261223120500 +0100" channel="Show TV">
+  <programme start="20261223113000 +0100" stop="20261223120500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret A JAK! 3</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1040076,7 +1040290,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261223130500 +0100" stop="20261223134000 +0100" channel="Show TV">
+  <programme start="20261223130500 +0100" stop="20261223133500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1040088,7 +1040302,20 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261223134000 +0100" stop="20261223141000 +0100" channel="Show TV">
+  <programme start="20261223133500 +0100" stop="20261223135000 +0100" channel="Show TV">
+    <title lang="pl">Top 13 - ranking gwiazd</title>
+    <sub-title lang="pl">Najpiękniejsze jarmarki bożonarodzeniowe w Europie</sub-title>
+    <desc lang="pl">W programie znajdzie się trochę ciekawej wiedzy. Jego idea to: sprawdzanie, prześwietlanie i wybieranie - najlepszych, najgorszych, najbogatszych, najbiedniejszych oraz fascynujących znanych osób.</desc>
+    <date>2021</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4376659.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E50</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261223135000 +0100" stop="20261223142000 +0100" channel="Show TV">
     <title lang="pl">Moda na sukces 34</title>
     <desc lang="pl">Widzowie poznają losy kolejnych pokoleń rodziny Forresterów, prowadzącej przedsiębiorstwo związane z branżą modową. W ich życiu nie brakuje romansów, intryg ani walk o władzę.</desc>
     <credits>
@@ -1040101,12 +1040328,12 @@ Sezon: 2026/27.</desc>
     <category lang="pl">serial obyczajowy</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5624043.jpg" />
     <country lang="pl">"USA"</country>
-    <episode-num system="onscreen">S34E8413</episode-num>
+    <episode-num system="onscreen">S34E8800</episode-num>
     <rating>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261223141000 +0100" stop="20261223144000 +0100" channel="Show TV">
+  <programme start="20261223142000 +0100" stop="20261223145000 +0100" channel="Show TV">
     <title lang="pl">Moda na sukces 34</title>
     <desc lang="pl">Widzowie poznają losy kolejnych pokoleń rodziny Forresterów, prowadzącej przedsiębiorstwo związane z branżą modową. W ich życiu nie brakuje romansów, intryg ani walk o władzę.</desc>
     <credits>
@@ -1040119,12 +1040346,12 @@ Sezon: 2026/27.</desc>
     <category lang="pl">serial obyczajowy</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5624043.jpg" />
     <country lang="pl">"USA"</country>
-    <episode-num system="onscreen">S34E8414</episode-num>
+    <episode-num system="onscreen">S34E8801</episode-num>
     <rating>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261223144000 +0100" stop="20261223151000 +0100" channel="Show TV">
+  <programme start="20261223145000 +0100" stop="20261223152000 +0100" channel="Show TV">
     <title lang="pl">Moda na sukces 34</title>
     <desc lang="pl">Widzowie poznają losy kolejnych pokoleń rodziny Forresterów, prowadzącej przedsiębiorstwo związane z branżą modową. W ich życiu nie brakuje romansów, intryg ani walk o władzę.</desc>
     <credits>
@@ -1040142,7 +1040369,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261223151000 +0100" stop="20261223153500 +0100" channel="Show TV">
+  <programme start="20261223152000 +0100" stop="20261223154000 +0100" channel="Show TV">
     <title lang="pl">Dziesięć najlepszych</title>
     <sub-title lang="pl">Historia brytyjskiej monarchii</sub-title>
     <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
@@ -1040155,7 +1040382,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261223153500 +0100" stop="20261223160000 +0100" channel="Show TV">
+  <programme start="20261223154000 +0100" stop="20261223160500 +0100" channel="Show TV">
     <title lang="pl">Top 13 - ranking gwiazd</title>
     <sub-title lang="pl">Przeboje świąteczne, które zarobiły krocie</sub-title>
     <desc lang="pl">W programie znajdzie się trochę ciekawej wiedzy. Jego idea to: sprawdzanie, prześwietlanie i wybieranie - najlepszych, najgorszych, najbogatszych, najbiedniejszych oraz fascynujących znanych osób.</desc>
@@ -1040168,7 +1040395,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261223160000 +0100" stop="20261223174500 +0100" channel="Show TV">
+  <programme start="20261223160500 +0100" stop="20261223175000 +0100" channel="Show TV">
     <title lang="pl">Dick</title>
     <desc lang="pl">Nastoletnie Betsy i Arlene jadą na szkolną wycieczkę do Białego Domu. Podczas zwiedzania nieoczekiwanie spotykają samego prezydenta USA, Dicka. Mężczyzna składa im zaskakującą propozycję.</desc>
     <credits>
@@ -1040186,7 +1040413,7 @@ Sezon: 2026/27.</desc>
     </credits>
     <date>1999</date>
     <category lang="pl">komedia</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028562.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5047861.jpg" />
     <country lang="pl">"USA","Kanada","Francja"</country>
     <rating>
       <value>12</value>
@@ -1040195,7 +1040422,7 @@ Sezon: 2026/27.</desc>
       <value>5/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223174500 +0100" stop="20261223200500 +0100" channel="Show TV">
+  <programme start="20261223175000 +0100" stop="20261223200500 +0100" channel="Show TV">
     <title lang="pl">SOS Titanic</title>
     <desc lang="pl">Rok 1912. Nowy ogromny statek Titanic wyrusza w swój dziewiczy rejs przez Ocean Atlantycki. W nocy z 14 na 15 kwietnia zderza się z ogromną górą lodową. Zniszczenia są bardzo poważne.</desc>
     <credits>
@@ -1040213,7 +1040440,7 @@ Sezon: 2026/27.</desc>
     </credits>
     <date>1958</date>
     <category lang="pl">dramat katastroficzny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028501.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028568.jpg" />
     <country lang="pl">"Wielka Brytania"</country>
     <rating>
       <value>12</value>
@@ -1040249,7 +1040476,7 @@ Sezon: 2026/27.</desc>
       <value>6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223220000 +0100" stop="20261223223500 +0100" channel="Show TV">
+  <programme start="20261223220000 +0100" stop="20261223224000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1040261,7 +1040488,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261223223500 +0100" stop="20261223231500 +0100" channel="Show TV">
+  <programme start="20261223224000 +0100" stop="20261223231500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1040313,7 +1040540,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224014500 +0100" stop="20261224022000 +0100" channel="Show TV">
+  <programme start="20261224014500 +0100" stop="20261224021500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret z Konopi 1</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1040326,7 +1040553,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224022000 +0100" stop="20261224025500 +0100" channel="Show TV">
+  <programme start="20261224021500 +0100" stop="20261224025000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret z Konopi 2</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1040339,20 +1040566,20 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224025500 +0100" stop="20261224033000 +0100" channel="Show TV">
+  <programme start="20261224025000 +0100" stop="20261224032500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
-    <sub-title lang="pl">Antonii Gorgoń Grucha</sub-title>
+    <sub-title lang="pl">Antoni Gorgoń-Grucha 3</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
     <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4902063.jpg" />
     <country lang="pl">"Polska"</country>
     <episode-num system="onscreen">S1E9</episode-num>
     <rating>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224033000 +0100" stop="20261224040500 +0100" channel="Show TV">
+  <programme start="20261224032500 +0100" stop="20261224040000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1040364,7 +1040591,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224040500 +0100" stop="20261224044000 +0100" channel="Show TV">
+  <programme start="20261224040000 +0100" stop="20261224043000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1040376,7 +1040603,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224044000 +0100" stop="20261224051500 +0100" channel="Show TV">
+  <programme start="20261224043000 +0100" stop="20261224050500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1040388,7 +1040615,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224051500 +0100" stop="20261224054000 +0100" channel="Show TV">
+  <programme start="20261224050500 +0100" stop="20261224053000 +0100" channel="Show TV">
     <title lang="pl">Cannes 2024</title>
     <desc lang="pl">Relacje z 77. Festiwalu Filmowego w Cannes 2024.</desc>
     <date>2024</date>
@@ -1040400,7 +1040627,20 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224054000 +0100" stop="20261224060000 +0100" channel="Show TV">
+  <programme start="20261224053000 +0100" stop="20261224054500 +0100" channel="Show TV">
+    <title lang="pl">Ikony</title>
+    <sub-title lang="pl">Sean Connery</sub-title>
+    <desc lang="pl">Poszczególne odcinki są poświęcone legendom, których biografie do dziś budzą zainteresowanie widzów. Ich twórczość zyskała miano ponadczasowej, zaś twarze są rozpoznawalne w Polsce i na świecie.</desc>
+    <date>2021</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3897318.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E60</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261224054500 +0100" stop="20261224060000 +0100" channel="Show TV">
     <title lang="pl">Dziesięć najlepszych</title>
     <sub-title lang="pl">Świąteczne hity filmowe</sub-title>
     <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
@@ -1042544,7 +1042784,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261223060000 +0000" stop="20261223063500 +0000" channel="Red Carpet">
+  <programme start="20261223060000 +0000" stop="20261223063000 +0000" channel="Red Carpet">
     <title lang="pl">Everest</title>
     <desc lang="pl">Młoda kobieta desperacko pragnie zdobyć sympatię i uznanie swojego ojca. Wyrusza na pełną niebezpieczeństw wyprawę, której celem jest zdobycie najwyższego szczytu świata.</desc>
     <credits>
@@ -1042568,7 +1042808,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261223063500 +0000" stop="20261223071000 +0000" channel="Red Carpet">
+  <programme start="20261223063000 +0000" stop="20261223070000 +0000" channel="Red Carpet">
     <title lang="pl">Everest</title>
     <desc lang="pl">Młoda kobieta desperacko pragnie zdobyć sympatię i uznanie swojego ojca. Wyrusza na pełną niebezpieczeństw wyprawę, której celem jest zdobycie najwyższego szczytu świata.</desc>
     <credits>
@@ -1042592,7 +1042832,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261223071000 +0000" stop="20261223074000 +0000" channel="Red Carpet">
+  <programme start="20261223070000 +0000" stop="20261223073000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1042604,7 +1042844,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261223074000 +0000" stop="20261223081500 +0000" channel="Red Carpet">
+  <programme start="20261223073000 +0000" stop="20261223080500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1042616,7 +1042856,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261223081500 +0000" stop="20261223084500 +0000" channel="Red Carpet">
+  <programme start="20261223080500 +0000" stop="20261223083500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1042624,6 +1042864,19 @@ Sezon: 2026/27.</desc>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
     <country lang="pl">"Polska"</country>
     <episode-num system="onscreen">S1E46</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261223083500 +0000" stop="20261223084500 +0000" channel="Red Carpet">
+    <title lang="pl">Skąd ja Cię znam</title>
+    <sub-title lang="pl">Jak Kevin został sam w domu</sub-title>
+    <desc lang="pl">Nieodkryte dotąd kulisy sławy wschodzących gwiazd. W każdym odcinku zostanie przedstawiona postać, która obecnie wspina się na szczyty popularności, ale początki jej kariery wydają się mgliste.</desc>
+    <date>2018</date>
+    <category lang="pl">cykl reportaży</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3897321.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E24</episode-num>
     <rating>
       <value>12</value>
     </rating>
@@ -1042669,7 +1042922,7 @@ Sezon: 2026/27.</desc>
       <value>4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223110500 +0000" stop="20261223113500 +0000" channel="Red Carpet">
+  <programme start="20261223110500 +0000" stop="20261223113000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret A JAK! 1</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1042682,7 +1042935,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261223113500 +0000" stop="20261223120500 +0000" channel="Red Carpet">
+  <programme start="20261223113000 +0000" stop="20261223120500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret A JAK! 3</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1042719,7 +1042972,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261223130500 +0000" stop="20261223134000 +0000" channel="Red Carpet">
+  <programme start="20261223130500 +0000" stop="20261223133500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1042731,7 +1042984,20 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261223134000 +0000" stop="20261223141000 +0000" channel="Red Carpet">
+  <programme start="20261223133500 +0000" stop="20261223135000 +0000" channel="Red Carpet">
+    <title lang="pl">Top 13 - ranking gwiazd</title>
+    <sub-title lang="pl">Najpiękniejsze jarmarki bożonarodzeniowe w Europie</sub-title>
+    <desc lang="pl">W programie znajdzie się trochę ciekawej wiedzy. Jego idea to: sprawdzanie, prześwietlanie i wybieranie - najlepszych, najgorszych, najbogatszych, najbiedniejszych oraz fascynujących znanych osób.</desc>
+    <date>2021</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4376659.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E50</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261223135000 +0000" stop="20261223142000 +0000" channel="Red Carpet">
     <title lang="pl">Moda na sukces 34</title>
     <desc lang="pl">Widzowie poznają losy kolejnych pokoleń rodziny Forresterów, prowadzącej przedsiębiorstwo związane z branżą modową. W ich życiu nie brakuje romansów, intryg ani walk o władzę.</desc>
     <credits>
@@ -1042744,12 +1043010,12 @@ Sezon: 2026/27.</desc>
     <category lang="pl">serial obyczajowy</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5624043.jpg" />
     <country lang="pl">"USA"</country>
-    <episode-num system="onscreen">S34E8413</episode-num>
+    <episode-num system="onscreen">S34E8800</episode-num>
     <rating>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261223141000 +0000" stop="20261223144000 +0000" channel="Red Carpet">
+  <programme start="20261223142000 +0000" stop="20261223145000 +0000" channel="Red Carpet">
     <title lang="pl">Moda na sukces 34</title>
     <desc lang="pl">Widzowie poznają losy kolejnych pokoleń rodziny Forresterów, prowadzącej przedsiębiorstwo związane z branżą modową. W ich życiu nie brakuje romansów, intryg ani walk o władzę.</desc>
     <credits>
@@ -1042762,12 +1043028,12 @@ Sezon: 2026/27.</desc>
     <category lang="pl">serial obyczajowy</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5624043.jpg" />
     <country lang="pl">"USA"</country>
-    <episode-num system="onscreen">S34E8414</episode-num>
+    <episode-num system="onscreen">S34E8801</episode-num>
     <rating>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261223144000 +0000" stop="20261223151000 +0000" channel="Red Carpet">
+  <programme start="20261223145000 +0000" stop="20261223152000 +0000" channel="Red Carpet">
     <title lang="pl">Moda na sukces 34</title>
     <desc lang="pl">Widzowie poznają losy kolejnych pokoleń rodziny Forresterów, prowadzącej przedsiębiorstwo związane z branżą modową. W ich życiu nie brakuje romansów, intryg ani walk o władzę.</desc>
     <credits>
@@ -1042785,7 +1043051,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261223151000 +0000" stop="20261223153500 +0000" channel="Red Carpet">
+  <programme start="20261223152000 +0000" stop="20261223154000 +0000" channel="Red Carpet">
     <title lang="pl">Dziesięć najlepszych</title>
     <sub-title lang="pl">Historia brytyjskiej monarchii</sub-title>
     <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
@@ -1042798,7 +1043064,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261223153500 +0000" stop="20261223160000 +0000" channel="Red Carpet">
+  <programme start="20261223154000 +0000" stop="20261223160500 +0000" channel="Red Carpet">
     <title lang="pl">Top 13 - ranking gwiazd</title>
     <sub-title lang="pl">Przeboje świąteczne, które zarobiły krocie</sub-title>
     <desc lang="pl">W programie znajdzie się trochę ciekawej wiedzy. Jego idea to: sprawdzanie, prześwietlanie i wybieranie - najlepszych, najgorszych, najbogatszych, najbiedniejszych oraz fascynujących znanych osób.</desc>
@@ -1042811,7 +1043077,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261223160000 +0000" stop="20261223174500 +0000" channel="Red Carpet">
+  <programme start="20261223160500 +0000" stop="20261223175000 +0000" channel="Red Carpet">
     <title lang="pl">Dick</title>
     <desc lang="pl">Nastoletnie Betsy i Arlene jadą na szkolną wycieczkę do Białego Domu. Podczas zwiedzania nieoczekiwanie spotykają samego prezydenta USA, Dicka. Mężczyzna składa im zaskakującą propozycję.</desc>
     <credits>
@@ -1042829,7 +1043095,7 @@ Sezon: 2026/27.</desc>
     </credits>
     <date>1999</date>
     <category lang="pl">komedia</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028562.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5047861.jpg" />
     <country lang="pl">"USA","Kanada","Francja"</country>
     <rating>
       <value>12</value>
@@ -1042838,7 +1043104,7 @@ Sezon: 2026/27.</desc>
       <value>5/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223174500 +0000" stop="20261223200500 +0000" channel="Red Carpet">
+  <programme start="20261223175000 +0000" stop="20261223200500 +0000" channel="Red Carpet">
     <title lang="pl">SOS Titanic</title>
     <desc lang="pl">Rok 1912. Nowy ogromny statek Titanic wyrusza w swój dziewiczy rejs przez Ocean Atlantycki. W nocy z 14 na 15 kwietnia zderza się z ogromną górą lodową. Zniszczenia są bardzo poważne.</desc>
     <credits>
@@ -1042856,7 +1043122,7 @@ Sezon: 2026/27.</desc>
     </credits>
     <date>1958</date>
     <category lang="pl">dramat katastroficzny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028501.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028568.jpg" />
     <country lang="pl">"Wielka Brytania"</country>
     <rating>
       <value>12</value>
@@ -1042892,7 +1043158,7 @@ Sezon: 2026/27.</desc>
       <value>6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223220000 +0000" stop="20261223223500 +0000" channel="Red Carpet">
+  <programme start="20261223220000 +0000" stop="20261223224000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1042904,7 +1043170,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261223223500 +0000" stop="20261223231500 +0000" channel="Red Carpet">
+  <programme start="20261223224000 +0000" stop="20261223231500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1042956,7 +1043222,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224014500 +0000" stop="20261224022000 +0000" channel="Red Carpet">
+  <programme start="20261224014500 +0000" stop="20261224021500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret z Konopi 1</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1042969,7 +1043235,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224022000 +0000" stop="20261224025500 +0000" channel="Red Carpet">
+  <programme start="20261224021500 +0000" stop="20261224025000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret z Konopi 2</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1042982,20 +1043248,20 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224025500 +0000" stop="20261224033000 +0000" channel="Red Carpet">
+  <programme start="20261224025000 +0000" stop="20261224032500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
-    <sub-title lang="pl">Antonii Gorgoń Grucha</sub-title>
+    <sub-title lang="pl">Antoni Gorgoń-Grucha 3</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
     <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4902063.jpg" />
     <country lang="pl">"Polska"</country>
     <episode-num system="onscreen">S1E9</episode-num>
     <rating>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224033000 +0000" stop="20261224040500 +0000" channel="Red Carpet">
+  <programme start="20261224032500 +0000" stop="20261224040000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1043007,7 +1043273,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224040500 +0000" stop="20261224044000 +0000" channel="Red Carpet">
+  <programme start="20261224040000 +0000" stop="20261224043000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1043019,7 +1043285,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224044000 +0000" stop="20261224051500 +0000" channel="Red Carpet">
+  <programme start="20261224043000 +0000" stop="20261224050500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1043031,7 +1043297,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224051500 +0000" stop="20261224054000 +0000" channel="Red Carpet">
+  <programme start="20261224050500 +0000" stop="20261224053000 +0000" channel="Red Carpet">
     <title lang="pl">Cannes 2024</title>
     <desc lang="pl">Relacje z 77. Festiwalu Filmowego w Cannes 2024.</desc>
     <date>2024</date>
@@ -1043043,7 +1043309,20 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224054000 +0000" stop="20261224060000 +0000" channel="Red Carpet">
+  <programme start="20261224053000 +0000" stop="20261224054500 +0000" channel="Red Carpet">
+    <title lang="pl">Ikony</title>
+    <sub-title lang="pl">Sean Connery</sub-title>
+    <desc lang="pl">Poszczególne odcinki są poświęcone legendom, których biografie do dziś budzą zainteresowanie widzów. Ich twórczość zyskała miano ponadczasowej, zaś twarze są rozpoznawalne w Polsce i na świecie.</desc>
+    <date>2021</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3897318.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E60</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261224054500 +0000" stop="20261224060000 +0000" channel="Red Carpet">
     <title lang="pl">Dziesięć najlepszych</title>
     <sub-title lang="pl">Świąteczne hity filmowe</sub-title>
     <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
