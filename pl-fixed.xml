@@ -1040742,6 +1040742,46 @@ Sezon: 2026/27.</desc>
     <date>2026</date>
     <episode-num system="onscreen">S3</episode-num>
   </programme>
+  <programme start="20261225065000 +0100" stop="20261225075000 +0100" channel="Super Express">
+    <title lang="pl">RISERCZ</title>
+    <desc lang="pl">Znani publicyści - Joanna Miziołek i Łukasz Warzecha co tydzień podsumują najważniejsze i najgorętsze wydarzenia społeczno-polityczne. Bezkompromisowo, krytycznie i ironicznie będą też recenzować postaci życia publicznego, tworząc autorską Ligę Porażek.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20261225075000 +0100" stop="20261225082500 +0100" channel="Super Express">
+    <title lang="pl">ALFABET MILLERA NA ŻYWO</title>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20261225082500 +0100" stop="20261225092500 +0100" channel="Super Express">
+    <title lang="pl">DUDEK O POLITYCE</title>
+    <desc lang="pl">Antoni Dudek analizuje najważniejsze wydarzenia polityczne w Polsce i na świecie, przybliżając widzom mechanizmy decyzyjne oraz wpływ polityki na codzienne życie.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20261225092500 +0100" stop="20261225104000 +0100" channel="Super Express">
+    <title lang="pl">RISERCZ</title>
+    <desc lang="pl">Wiktor Świetlik i Rafał Ziemkiewicz komentują najważniejsze wydarzenia polityczne na całym świecie.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S3</episode-num>
+  </programme>
+  <programme start="20261225104000 +0100" stop="20261225121000 +0100" channel="Super Express">
+    <title lang="pl">EXPRESS BIEDRZYCKIEJ</title>
+    <desc lang="pl">Express Biedrzyckiej to serwis publicystyczno - informacyjny przedstawiający najważniejsze wydarzenia polityczne w kraju i za granicą.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S3</episode-num>
+  </programme>
+  <programme start="20261225121000 +0100" stop="20261225131000 +0100" channel="Super Express">
+    <title lang="pl">PORANNY RING</title>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20261225131000 +0100" stop="20261225140500 +0100" channel="Super Express">
+    <title lang="pl">NIEDYSKRETNIE O POLITYKACH</title>
+    <desc lang="pl">Nowy format wideo „Niedyskretnie o Politykach” odsłoni kulisy polskiej sceny władzy, intryg i decyzji, które zapadają za zamkniętymi drzwiami.</desc>
+    <date>2025</date>
+    <episode-num system="onscreen">E58</episode-num>
+  </programme>
   <programme start="20261223000000 +0000" stop="20261223010000 +0000" channel="Pogoda24 TV">
     <title lang="pl">77 TV 2: Fascynujące rekordy świata. Część 1</title>
   </programme>
@@ -1041444,6 +1041484,34 @@ Sezon: 2026/27.</desc>
     <title lang="pl">Feel-Good Classics</title>
     <desc lang="pl">Uplifting anthems to brighten your day.</desc>
   </programme>
+  <programme start="20261224140000 +0000" stop="20261224150000 +0000" channel="Vevo 80s">
+    <title lang="pl">Rock Gods</title>
+    <desc lang="pl">Punk, Power Pop, Prog and everything in between.</desc>
+  </programme>
+  <programme start="20261224150000 +0000" stop="20261224160000 +0000" channel="Vevo 80s">
+    <title lang="pl">Sounds of the Seventies</title>
+    <desc lang="pl">From funk to punk, the Me Decade had a song for everyone.</desc>
+  </programme>
+  <programme start="20261224160000 +0000" stop="20261224170000 +0000" channel="Vevo 80s">
+    <title lang="pl">Soul City</title>
+    <desc lang="pl">Artists that had everyone movin' and groovin' in the '70s &amp; '80s.</desc>
+  </programme>
+  <programme start="20261224170000 +0000" stop="20261224180000 +0000" channel="Vevo 80s">
+    <title lang="pl">Classic Divas</title>
+    <desc lang="pl">Channel your inner diva with those icons from the 70s &amp; 80s.</desc>
+  </programme>
+  <programme start="20261224180000 +0000" stop="20261224190000 +0000" channel="Vevo 80s">
+    <title lang="pl">'80s Black Icons</title>
+    <desc lang="pl">Celebrate Black History Month with videos from Black artists whose music helped shape an entire generation.</desc>
+  </programme>
+  <programme start="20261224190000 +0000" stop="20261224200000 +0000" channel="Vevo 80s">
+    <title lang="pl">Ultimate Hits</title>
+    <desc lang="pl">Unforgettable hits from the '70s &amp; '80s.</desc>
+  </programme>
+  <programme start="20261224200000 +0000" stop="20261224210000 +0000" channel="Vevo 80s">
+    <title lang="pl">British Legends</title>
+    <desc lang="pl">The most influential music icons of the '70s &amp; '80s.</desc>
+  </programme>
   <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="Vevo 90s">
     <title lang="pl">Slow Jams</title>
     <desc lang="pl">Nuthin' but slow jams.</desc>
@@ -1041527,6 +1041595,34 @@ Sezon: 2026/27.</desc>
   <programme start="20261224120000 +0000" stop="20261224130000 +0000" channel="Vevo 90s">
     <title lang="pl">Live from the '90s</title>
     <desc lang="pl">Performances from one-hit wonders to the biggest superstars of the decade.</desc>
+  </programme>
+  <programme start="20261224140000 +0000" stop="20261224150000 +0000" channel="Vevo 90s">
+    <title lang="pl">Boy vs Girl Bands</title>
+    <desc lang="pl">We're going toe-to-toe with the top boy &amp; girl bands of both decades.</desc>
+  </programme>
+  <programme start="20261224150000 +0000" stop="20261224160000 +0000" channel="Vevo 90s">
+    <title lang="pl">Feel Good Favourites</title>
+    <desc lang="pl">Let the good vibes flow with these feel good classics.</desc>
+  </programme>
+  <programme start="20261224160000 +0000" stop="20261224170000 +0000" channel="Vevo 90s">
+    <title lang="pl">R&amp;B Throwback</title>
+    <desc lang="pl">Your finest R&amp;B videos.</desc>
+  </programme>
+  <programme start="20261224170000 +0000" stop="20261224180000 +0000" channel="Vevo 90s">
+    <title lang="pl">'90s UK Number Ones</title>
+    <desc lang="pl">Every UK Number 1 from the '90s.</desc>
+  </programme>
+  <programme start="20261224180000 +0000" stop="20261224190000 +0000" channel="Vevo 90s">
+    <title lang="pl">'00s UK Number Ones</title>
+    <desc lang="pl">Every UK Number 1 from the '00s.</desc>
+  </programme>
+  <programme start="20261224190000 +0000" stop="20261224200000 +0000" channel="Vevo 90s">
+    <title lang="pl">Non-Stop Hits</title>
+    <desc lang="pl">Biggest hits from both decades.</desc>
+  </programme>
+  <programme start="20261224200000 +0000" stop="20261224210000 +0000" channel="Vevo 90s">
+    <title lang="pl">Y2K Party Essentials</title>
+    <desc lang="pl">Party to the biggest hits of the 2000s.</desc>
   </programme>
   <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="Vevo Country">
     <title lang="pl">Country Rising</title>
@@ -1041633,6 +1041729,48 @@ Sezon: 2026/27.</desc>
       <value>TV-14</value>
     </rating>
   </programme>
+  <programme start="20261224140000 +0000" stop="20261224150000 +0000" channel="Vevo Country">
+    <title lang="pl">Top Country Hits</title>
+    <desc lang="pl">The hottest country videos.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261224150000 +0000" stop="20261224160000 +0000" channel="Vevo Country">
+    <title lang="pl">2026 Country Hits</title>
+    <desc lang="pl">The biggest country music videos of 2026.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261224160000 +0000" stop="20261224170000 +0000" channel="Vevo Country">
+    <title lang="pl">DSCVR Country</title>
+    <desc lang="pl">Videos from new artists that you need to know about now.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261224170000 +0000" stop="20261224180000 +0000" channel="Vevo Country">
+    <title lang="pl">Feel Good Tunes</title>
+    <desc lang="pl">Videos to boost your mood.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261224180000 +0000" stop="20261224190000 +0000" channel="Vevo Country">
+    <title lang="pl">Country Rising</title>
+    <desc lang="pl">Fresh country videos you need to know about.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261224190000 +0000" stop="20261224210000 +0000" channel="Vevo Country">
+    <title lang="pl">Top Country Hits</title>
+    <desc lang="pl">The hottest country videos.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
   <programme start="20261223060000 +0000" stop="20261223070000 +0000" channel="Vevo Hip-Hop">
     <title lang="pl">100% Soul</title>
     <desc lang="pl">Les nouveaux sons et éternels classiques du R&amp;B et de la soul.</desc>
@@ -1041724,6 +1041862,34 @@ Sezon: 2026/27.</desc>
   <programme start="20261224120000 +0000" stop="20261224130000 +0000" channel="Vevo Hip-Hop">
     <title lang="pl">100% Rap Français</title>
     <desc lang="pl">Le meilleur du rap français.</desc>
+  </programme>
+  <programme start="20261224140000 +0000" stop="20261224150000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">DSCVR New Music</title>
+    <desc lang="pl">Découvrez tous les nouveaux talents de la scène Hip-Hop &amp; R&amp;B francophone.</desc>
+  </programme>
+  <programme start="20261224150000 +0000" stop="20261224160000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">CTRL sessions</title>
+    <desc lang="pl">Ctrl, c'est la série live de Vevo qui met en lumière les meilleurs talents issus de l'univers Rap, Trap, Drill, Jersey, Afrobeats, et bien d'autres encore.</desc>
+  </programme>
+  <programme start="20261224160000 +0000" stop="20261224170000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">100% Hits</title>
+    <desc lang="pl">Les hits incontournables des années 2000 et 2010.</desc>
+  </programme>
+  <programme start="20261224170000 +0000" stop="20261224180000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">Fresh Hits</title>
+    <desc lang="pl">Les sons les plus chauds du moment.</desc>
+  </programme>
+  <programme start="20261224180000 +0000" stop="20261224190000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">Essentiels Rap Français</title>
+    <desc lang="pl">Tous les essentiels du rap français.</desc>
+  </programme>
+  <programme start="20261224190000 +0000" stop="20261224200000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">100% Pop Urbaine</title>
+    <desc lang="pl">Le meilleur de la pop urbaine.</desc>
+  </programme>
+  <programme start="20261224200000 +0000" stop="20261224210000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">Afro Hits</title>
+    <desc lang="pl">De l'Afrobeat à l'Afropop, les clips les plus chauds du moment.</desc>
   </programme>
   <programme start="20261223060000 +0000" stop="20261223080000 +0000" channel="Vevo Pop">
     <title lang="pl">Today's Hits</title>
@@ -1041833,6 +1041999,55 @@ Sezon: 2026/27.</desc>
   <programme start="20261224110000 +0000" stop="20261224130000 +0000" channel="Vevo Pop">
     <title lang="pl">Coffee &amp; Chill</title>
     <desc lang="pl">The perfect soundtrack to start the day.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261224140000 +0000" stop="20261224150000 +0000" channel="Vevo Pop">
+    <title lang="pl">Today's Hits</title>
+    <desc lang="pl">All the biggest hits.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261224150000 +0000" stop="20261224160000 +0000" channel="Vevo Pop">
+    <title lang="pl">2026 Hit List</title>
+    <desc lang="pl">The biggest music videos of 2026.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261224160000 +0000" stop="20261224170000 +0000" channel="Vevo Pop">
+    <title lang="pl">DSCVR Pop</title>
+    <desc lang="pl">Videos from artists on the rise.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261224170000 +0000" stop="20261224180000 +0000" channel="Vevo Pop">
+    <title lang="pl">Viral Hits</title>
+    <desc lang="pl">Videos making noise on social media.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261224180000 +0000" stop="20261224190000 +0000" channel="Vevo Pop">
+    <title lang="pl">Hot New Hits</title>
+    <desc lang="pl">The latest and greatest.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261224190000 +0000" stop="20261224200000 +0000" channel="Vevo Pop">
+    <title lang="pl">Best of 2026: Pop</title>
+    <desc lang="pl">2026's biggest pop music videos.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261224200000 +0000" stop="20261224210000 +0000" channel="Vevo Pop">
+    <title lang="pl">Today's Hits</title>
+    <desc lang="pl">All the biggest hits.</desc>
     <rating>
       <value>TV-14</value>
     </rating>
@@ -1044248,7 +1044463,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224063500 +0100" stop="20261224071000 +0100" channel="Show TV">
+  <programme start="20261224063500 +0100" stop="20261224070500 +0100" channel="Show TV">
     <title lang="pl">Everest</title>
     <desc lang="pl">Młoda kobieta desperacko pragnie zdobyć sympatię i uznanie swojego ojca. Wyrusza na pełną niebezpieczeństw wyprawę, której celem jest zdobycie najwyższego szczytu świata.</desc>
     <credits>
@@ -1044272,7 +1044487,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224071000 +0100" stop="20261224074500 +0100" channel="Show TV">
+  <programme start="20261224070500 +0100" stop="20261224074000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1044284,7 +1044499,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224074500 +0100" stop="20261224082000 +0100" channel="Show TV">
+  <programme start="20261224074000 +0100" stop="20261224081500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1044296,7 +1044511,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224082000 +0100" stop="20261224085500 +0100" channel="Show TV">
+  <programme start="20261224081500 +0100" stop="20261224084500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1044308,7 +1044523,20 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224085500 +0100" stop="20261224104000 +0100" channel="Show TV">
+  <programme start="20261224084500 +0100" stop="20261224090000 +0100" channel="Show TV">
+    <title lang="pl">Muzyczny express</title>
+    <sub-title lang="pl">Święta 2</sub-title>
+    <desc lang="pl">Przegląd twórczości najbardziej znanych gwiazd muzyki. W programie pojawią się wielokrotnie nagradzani artyści, a także utwory, które zajmują wysokie miejsca na listach przebojów.</desc>
+    <date>2018</date>
+    <category lang="pl">program muzyczny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5598743.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E125</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261224090000 +0100" stop="20261224104500 +0100" channel="Show TV">
     <title lang="pl">Herod Wielki</title>
     <desc lang="pl">Władca Judei, Herod (Edmund Purdom), przebywa w niewoli u Rzymian. Jego oddany porucznik, Aaron (Alberto Lupo), jest przekonany, że monarcha nie żyje. W tej sytuacji musi spełnić obietnicę, którą kiedyś dał swemu panu, i zabić królową. Nie potrafi jednak zamordować kobiety, zamiast tego pomaga jej przejść bezpiecznie przez pustynię, a następnie pozwala odejść. Niebawem wróg zwraca Herodowi wolność. Po powrocie do pałacu dowiaduje się od syna, Antypasa (Corrado Pani), o zdradzie wiernego żołnierza.</desc>
     <credits>
@@ -1044326,7 +1044554,7 @@ Sezon: 2026/27.</desc>
     </credits>
     <date>1959</date>
     <category lang="pl">dramat historyczny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4777477.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984495.jpg" />
     <country lang="pl">"Włochy","Francja"</country>
     <rating>
       <value>12</value>
@@ -1044335,7 +1044563,7 @@ Sezon: 2026/27.</desc>
       <value>5/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224104000 +0100" stop="20261224122000 +0100" channel="Show TV">
+  <programme start="20261224104500 +0100" stop="20261224122000 +0100" channel="Show TV">
     <title lang="pl">Złote węgorze</title>
     <desc lang="pl">Żydowski chłopiec pasjonuje się łowieniem ryb. Zaszczepiona przez ojca (Vladimír Menšík) namiętność staje się deską ratunku dla całej rodziny w dramatycznych okolicznościach II wojny światowej.</desc>
     <credits>
@@ -1044343,7 +1044571,7 @@ Sezon: 2026/27.</desc>
     </credits>
     <date>1979</date>
     <category lang="pl">film obyczajowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4777374.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028574.jpg" />
     <country lang="pl">"Czechosłowacja"</country>
     <rating>
       <value>12</value>
@@ -1044416,7 +1044644,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224153000 +0100" stop="20261224154500 +0100" channel="Show TV">
+  <programme start="20261224153000 +0100" stop="20261224155000 +0100" channel="Show TV">
     <title lang="pl">Dziesięć najlepszych</title>
     <sub-title lang="pl">Świąteczne hity filmowe</sub-title>
     <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
@@ -1044429,7 +1044657,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224154500 +0100" stop="20261224174500 +0100" channel="Show TV">
+  <programme start="20261224155000 +0100" stop="20261224174500 +0100" channel="Show TV">
     <title lang="pl">Gigi</title>
     <desc lang="pl">Paryż, przełom XIX i XX wieku. Młodziutka Gigi (Leslie Caron) jest sierotą. Uroczą dziewczynę wychowują babcia i ciotka. Chcą, by ich podopieczna zrobiła karierę w wyższych sferach i wyszła bogato za mąż. Idealnym kandydatem wydaje się bratanek przyjaciela domu Honoré Lachaille'a (Maurice Chevalier), bardzo zamożny Gaston (Louis Jourdan). Mężczyzna negocjuje z ciotką Gigi kontrakt zabezpieczający przyszłość dziewczyny. Gdy ona się o tym dowiaduje, wpada w złość. Sprzeciwia się planom rodziny, choć kocha Gastona. Wkrótce on uświadamia sobie, że Gigi znaczy dla niego więcej, niż sądził... Muzyczna komedia w reżyserii twórcy "Amerykanina w Paryżu" nagrodzona aż dziewięcioma Oscarami. Scenariusz filmu powstał na podstawie powieści Colette. Kilka piosenek z "Gigi", m.in. "Thank Heaven for Little Girles", stało się ponadczasowymi przebojami.</desc>
     <credits>
@@ -1044519,7 +1044747,7 @@ Sezon: 2026/27.</desc>
       <value>6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224232500 +0100" stop="20261225012500 +0100" channel="Show TV">
+  <programme start="20261224232500 +0100" stop="20261225012000 +0100" channel="Show TV">
     <title lang="pl">Czarne święta</title>
     <desc lang="pl">Wigilia Bożego Narodzenia. Do żeńskiego akademika, w którym mieszkają m.in. Jess (Olivia Husse) oraz Clare Harrison (Lynne Griffin), włamuje się niebezpieczny psychopata. Znajduje kryjówkę na strychu. Żadna z dziewczyn nie zdaje sobie sprawy z tego, co się stało. Nikt też nie zauważa śmierci pierwszej z nich. Śledztwo zostaje wszczęte dopiero, gdy nie pojawia się na spotkaniu z ojcem. Jakiś czas później studentki zaczynają otrzymywać tajemnicze telefony - ze słuchawki dobiegają nieludzkie jęki, piski, krzyki. Tymczasem giną kolejne osoby. Trop wiedzie do partnera jednej z ofiar.</desc>
     <credits>
@@ -1044537,7 +1044765,7 @@ Sezon: 2026/27.</desc>
     </credits>
     <date>1974</date>
     <category lang="pl">horror</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028504.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028567.jpg" />
     <country lang="pl">"Kanada"</country>
     <rating>
       <value>18</value>
@@ -1044546,7 +1044774,7 @@ Sezon: 2026/27.</desc>
       <value>6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261225012500 +0100" stop="20261225020000 +0100" channel="Show TV">
+  <programme start="20261225012000 +0100" stop="20261225015500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret Trzecia Strona Medalu 2</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1044559,7 +1044787,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261225020000 +0100" stop="20261225023500 +0100" channel="Show TV">
+  <programme start="20261225015500 +0100" stop="20261225023000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret z Konopi 1</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1044572,7 +1044800,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261225023500 +0100" stop="20261225031000 +0100" channel="Show TV">
+  <programme start="20261225023000 +0100" stop="20261225030500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret z Konopi 2</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1044585,7 +1044813,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261225031000 +0100" stop="20261225034500 +0100" channel="Show TV">
+  <programme start="20261225030500 +0100" stop="20261225033500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1044597,7 +1044825,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261225034500 +0100" stop="20261225042000 +0100" channel="Show TV">
+  <programme start="20261225033500 +0100" stop="20261225041000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1044609,7 +1044837,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261225042000 +0100" stop="20261225045500 +0100" channel="Show TV">
+  <programme start="20261225041000 +0100" stop="20261225044500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1044621,7 +1044849,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261225045500 +0100" stop="20261225053000 +0100" channel="Show TV">
+  <programme start="20261225044500 +0100" stop="20261225052000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1044633,7 +1044861,7 @@ Sezon: 2026/27.</desc>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261225053000 +0100" stop="20261225060000 +0100" channel="Show TV">
+  <programme start="20261225052000 +0100" stop="20261225054500 +0100" channel="Show TV">
     <title lang="pl">Cannes 2024</title>
     <desc lang="pl">Relacje z 77. Festiwalu Filmowego w Cannes 2024.</desc>
     <date>2024</date>
@@ -1044641,6 +1044869,19 @@ Sezon: 2026/27.</desc>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5950681.jpg" />
     <country lang="pl">"Polska"</country>
     <episode-num system="onscreen">E11</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261225054500 +0100" stop="20261225060000 +0100" channel="Show TV">
+    <title lang="pl">Muzyczny express</title>
+    <sub-title lang="pl">Święta 1</sub-title>
+    <desc lang="pl">Przegląd twórczości najbardziej znanych gwiazd muzyki. W programie pojawią się wielokrotnie nagradzani artyści, a także utwory, które zajmują wysokie miejsca na listach przebojów.</desc>
+    <date>2018</date>
+    <category lang="pl">program muzyczny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5598743.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E124</episode-num>
     <rating>
       <value>12</value>
     </rating>
@@ -1046783,7 +1047024,7 @@ Pan Karol Majer, opowiadający dzieciom bajki na dobranoc, znajduje przypadkowo 
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224063500 +0000" stop="20261224071000 +0000" channel="Red Carpet">
+  <programme start="20261224063500 +0000" stop="20261224070500 +0000" channel="Red Carpet">
     <title lang="pl">Everest</title>
     <desc lang="pl">Młoda kobieta desperacko pragnie zdobyć sympatię i uznanie swojego ojca. Wyrusza na pełną niebezpieczeństw wyprawę, której celem jest zdobycie najwyższego szczytu świata.</desc>
     <credits>
@@ -1046807,7 +1047048,7 @@ Pan Karol Majer, opowiadający dzieciom bajki na dobranoc, znajduje przypadkowo 
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224071000 +0000" stop="20261224074500 +0000" channel="Red Carpet">
+  <programme start="20261224070500 +0000" stop="20261224074000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1046819,7 +1047060,7 @@ Pan Karol Majer, opowiadający dzieciom bajki na dobranoc, znajduje przypadkowo 
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224074500 +0000" stop="20261224082000 +0000" channel="Red Carpet">
+  <programme start="20261224074000 +0000" stop="20261224081500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1046831,7 +1047072,7 @@ Pan Karol Majer, opowiadający dzieciom bajki na dobranoc, znajduje przypadkowo 
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224082000 +0000" stop="20261224085500 +0000" channel="Red Carpet">
+  <programme start="20261224081500 +0000" stop="20261224084500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1046843,7 +1047084,20 @@ Pan Karol Majer, opowiadający dzieciom bajki na dobranoc, znajduje przypadkowo 
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224085500 +0000" stop="20261224104000 +0000" channel="Red Carpet">
+  <programme start="20261224084500 +0000" stop="20261224090000 +0000" channel="Red Carpet">
+    <title lang="pl">Muzyczny express</title>
+    <sub-title lang="pl">Święta 2</sub-title>
+    <desc lang="pl">Przegląd twórczości najbardziej znanych gwiazd muzyki. W programie pojawią się wielokrotnie nagradzani artyści, a także utwory, które zajmują wysokie miejsca na listach przebojów.</desc>
+    <date>2018</date>
+    <category lang="pl">program muzyczny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5598743.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E125</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261224090000 +0000" stop="20261224104500 +0000" channel="Red Carpet">
     <title lang="pl">Herod Wielki</title>
     <desc lang="pl">Władca Judei, Herod (Edmund Purdom), przebywa w niewoli u Rzymian. Jego oddany porucznik, Aaron (Alberto Lupo), jest przekonany, że monarcha nie żyje. W tej sytuacji musi spełnić obietnicę, którą kiedyś dał swemu panu, i zabić królową. Nie potrafi jednak zamordować kobiety, zamiast tego pomaga jej przejść bezpiecznie przez pustynię, a następnie pozwala odejść. Niebawem wróg zwraca Herodowi wolność. Po powrocie do pałacu dowiaduje się od syna, Antypasa (Corrado Pani), o zdradzie wiernego żołnierza.</desc>
     <credits>
@@ -1046861,7 +1047115,7 @@ Pan Karol Majer, opowiadający dzieciom bajki na dobranoc, znajduje przypadkowo 
     </credits>
     <date>1959</date>
     <category lang="pl">dramat historyczny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4777477.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984495.jpg" />
     <country lang="pl">"Włochy","Francja"</country>
     <rating>
       <value>12</value>
@@ -1046870,7 +1047124,7 @@ Pan Karol Majer, opowiadający dzieciom bajki na dobranoc, znajduje przypadkowo 
       <value>5/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224104000 +0000" stop="20261224122000 +0000" channel="Red Carpet">
+  <programme start="20261224104500 +0000" stop="20261224122000 +0000" channel="Red Carpet">
     <title lang="pl">Złote węgorze</title>
     <desc lang="pl">Żydowski chłopiec pasjonuje się łowieniem ryb. Zaszczepiona przez ojca (Vladimír Menšík) namiętność staje się deską ratunku dla całej rodziny w dramatycznych okolicznościach II wojny światowej.</desc>
     <credits>
@@ -1046878,7 +1047132,7 @@ Pan Karol Majer, opowiadający dzieciom bajki na dobranoc, znajduje przypadkowo 
     </credits>
     <date>1979</date>
     <category lang="pl">film obyczajowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4777374.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028574.jpg" />
     <country lang="pl">"Czechosłowacja"</country>
     <rating>
       <value>12</value>
@@ -1046951,7 +1047205,7 @@ Pan Karol Majer, opowiadający dzieciom bajki na dobranoc, znajduje przypadkowo 
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224153000 +0000" stop="20261224154500 +0000" channel="Red Carpet">
+  <programme start="20261224153000 +0000" stop="20261224155000 +0000" channel="Red Carpet">
     <title lang="pl">Dziesięć najlepszych</title>
     <sub-title lang="pl">Świąteczne hity filmowe</sub-title>
     <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
@@ -1046964,7 +1047218,7 @@ Pan Karol Majer, opowiadający dzieciom bajki na dobranoc, znajduje przypadkowo 
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261224154500 +0000" stop="20261224174500 +0000" channel="Red Carpet">
+  <programme start="20261224155000 +0000" stop="20261224174500 +0000" channel="Red Carpet">
     <title lang="pl">Gigi</title>
     <desc lang="pl">Paryż, przełom XIX i XX wieku. Młodziutka Gigi (Leslie Caron) jest sierotą. Uroczą dziewczynę wychowują babcia i ciotka. Chcą, by ich podopieczna zrobiła karierę w wyższych sferach i wyszła bogato za mąż. Idealnym kandydatem wydaje się bratanek przyjaciela domu Honoré Lachaille'a (Maurice Chevalier), bardzo zamożny Gaston (Louis Jourdan). Mężczyzna negocjuje z ciotką Gigi kontrakt zabezpieczający przyszłość dziewczyny. Gdy ona się o tym dowiaduje, wpada w złość. Sprzeciwia się planom rodziny, choć kocha Gastona. Wkrótce on uświadamia sobie, że Gigi znaczy dla niego więcej, niż sądził... Muzyczna komedia w reżyserii twórcy "Amerykanina w Paryżu" nagrodzona aż dziewięcioma Oscarami. Scenariusz filmu powstał na podstawie powieści Colette. Kilka piosenek z "Gigi", m.in. "Thank Heaven for Little Girles", stało się ponadczasowymi przebojami.</desc>
     <credits>
@@ -1047054,7 +1047308,7 @@ Pan Karol Majer, opowiadający dzieciom bajki na dobranoc, znajduje przypadkowo 
       <value>6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224232500 +0000" stop="20261225012500 +0000" channel="Red Carpet">
+  <programme start="20261224232500 +0000" stop="20261225012000 +0000" channel="Red Carpet">
     <title lang="pl">Czarne święta</title>
     <desc lang="pl">Wigilia Bożego Narodzenia. Do żeńskiego akademika, w którym mieszkają m.in. Jess (Olivia Husse) oraz Clare Harrison (Lynne Griffin), włamuje się niebezpieczny psychopata. Znajduje kryjówkę na strychu. Żadna z dziewczyn nie zdaje sobie sprawy z tego, co się stało. Nikt też nie zauważa śmierci pierwszej z nich. Śledztwo zostaje wszczęte dopiero, gdy nie pojawia się na spotkaniu z ojcem. Jakiś czas później studentki zaczynają otrzymywać tajemnicze telefony - ze słuchawki dobiegają nieludzkie jęki, piski, krzyki. Tymczasem giną kolejne osoby. Trop wiedzie do partnera jednej z ofiar.</desc>
     <credits>
@@ -1047072,7 +1047326,7 @@ Pan Karol Majer, opowiadający dzieciom bajki na dobranoc, znajduje przypadkowo 
     </credits>
     <date>1974</date>
     <category lang="pl">horror</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028504.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028567.jpg" />
     <country lang="pl">"Kanada"</country>
     <rating>
       <value>18</value>
@@ -1047081,7 +1047335,7 @@ Pan Karol Majer, opowiadający dzieciom bajki na dobranoc, znajduje przypadkowo 
       <value>6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261225012500 +0000" stop="20261225020000 +0000" channel="Red Carpet">
+  <programme start="20261225012000 +0000" stop="20261225015500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret Trzecia Strona Medalu 2</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1047094,7 +1047348,7 @@ Pan Karol Majer, opowiadający dzieciom bajki na dobranoc, znajduje przypadkowo 
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261225020000 +0000" stop="20261225023500 +0000" channel="Red Carpet">
+  <programme start="20261225015500 +0000" stop="20261225023000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret z Konopi 1</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1047107,7 +1047361,7 @@ Pan Karol Majer, opowiadający dzieciom bajki na dobranoc, znajduje przypadkowo 
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261225023500 +0000" stop="20261225031000 +0000" channel="Red Carpet">
+  <programme start="20261225023000 +0000" stop="20261225030500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret z Konopi 2</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1047120,7 +1047374,7 @@ Pan Karol Majer, opowiadający dzieciom bajki na dobranoc, znajduje przypadkowo 
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261225031000 +0000" stop="20261225034500 +0000" channel="Red Carpet">
+  <programme start="20261225030500 +0000" stop="20261225033500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1047132,7 +1047386,7 @@ Pan Karol Majer, opowiadający dzieciom bajki na dobranoc, znajduje przypadkowo 
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261225034500 +0000" stop="20261225042000 +0000" channel="Red Carpet">
+  <programme start="20261225033500 +0000" stop="20261225041000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1047144,7 +1047398,7 @@ Pan Karol Majer, opowiadający dzieciom bajki na dobranoc, znajduje przypadkowo 
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261225042000 +0000" stop="20261225045500 +0000" channel="Red Carpet">
+  <programme start="20261225041000 +0000" stop="20261225044500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1047156,7 +1047410,7 @@ Pan Karol Majer, opowiadający dzieciom bajki na dobranoc, znajduje przypadkowo 
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261225045500 +0000" stop="20261225053000 +0000" channel="Red Carpet">
+  <programme start="20261225044500 +0000" stop="20261225052000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1047168,7 +1047422,7 @@ Pan Karol Majer, opowiadający dzieciom bajki na dobranoc, znajduje przypadkowo 
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261225053000 +0000" stop="20261225060000 +0000" channel="Red Carpet">
+  <programme start="20261225052000 +0000" stop="20261225054500 +0000" channel="Red Carpet">
     <title lang="pl">Cannes 2024</title>
     <desc lang="pl">Relacje z 77. Festiwalu Filmowego w Cannes 2024.</desc>
     <date>2024</date>
@@ -1047176,6 +1047430,19 @@ Pan Karol Majer, opowiadający dzieciom bajki na dobranoc, znajduje przypadkowo 
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5950681.jpg" />
     <country lang="pl">"Polska"</country>
     <episode-num system="onscreen">E11</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261225054500 +0000" stop="20261225060000 +0000" channel="Red Carpet">
+    <title lang="pl">Muzyczny express</title>
+    <sub-title lang="pl">Święta 1</sub-title>
+    <desc lang="pl">Przegląd twórczości najbardziej znanych gwiazd muzyki. W programie pojawią się wielokrotnie nagradzani artyści, a także utwory, które zajmują wysokie miejsca na listach przebojów.</desc>
+    <date>2018</date>
+    <category lang="pl">program muzyczny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5598743.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E124</episode-num>
     <rating>
       <value>12</value>
     </rating>
