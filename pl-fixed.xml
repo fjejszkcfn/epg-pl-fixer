@@ -1065712,6 +1065712,58 @@ Sezon: 2026/27
     <date>2026</date>
     <episode-num system="onscreen">S3</episode-num>
   </programme>
+  <programme start="20261228063500 +0100" stop="20261228073500 +0100" channel="Super Express">
+    <title lang="pl">DUDEK O POLITYCE</title>
+    <desc lang="pl">Antoni Dudek analizuje najważniejsze wydarzenia polityczne w Polsce i na świecie, przybliżając widzom mechanizmy decyzyjne oraz wpływ polityki na codzienne życie.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20261228073500 +0100" stop="20261228083000 +0100" channel="Super Express">
+    <title lang="pl">WARZECHA KONTRA</title>
+    <desc lang="pl">Program, dzięki, któremu będziesz na bieżąco z informacjami ze Świata. Usłyszysz opinie cenionych specjalistów w danej dziedzinie. Nie zabraknie również zaciętych dyskusji i ostrej wymiany zdań.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S3</episode-num>
+  </programme>
+  <programme start="20261228083000 +0100" stop="20261228090500 +0100" channel="Super Express">
+    <title lang="pl">ALFABET MILLERA NA ŻYWO</title>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20261228090500 +0100" stop="20261228101500 +0100" channel="Super Express">
+    <title lang="pl">RISERCZ</title>
+    <desc lang="pl">Wiktor Świetlik i Rafał Ziemkiewicz komentują najważniejsze wydarzenia polityczne na całym świecie.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S3</episode-num>
+  </programme>
+  <programme start="20261228101500 +0100" stop="20261228111500 +0100" channel="Super Express">
+    <title lang="pl">NIEDYSKRETNIE O POLITYKACH</title>
+    <desc lang="pl">Nowy format wideo „Niedyskretnie o Politykach” odsłoni kulisy polskiej sceny władzy, intryg i decyzji, które zapadają za zamkniętymi drzwiami.</desc>
+    <date>2025</date>
+    <episode-num system="onscreen">E59</episode-num>
+  </programme>
+  <programme start="20261228111500 +0100" stop="20261228120000 +0100" channel="Super Express">
+    <title lang="pl">NAJSZTUB PYTA</title>
+    <desc lang="pl">Piotr Najsztub co tydzień zapraszać będzie swoich gości na pogłębioną rozmowę o polityce, wyzwaniach współczesności i czekającej nas przyszłości.</desc>
+    <date>2025</date>
+    <episode-num system="onscreen">E55</episode-num>
+  </programme>
+  <programme start="20261228120000 +0100" stop="20261228130000 +0100" channel="Super Express">
+    <title lang="pl">RISERCZ</title>
+    <desc lang="pl">Znani publicyści - Joanna Miziołek i Łukasz Warzecha co tydzień podsumują najważniejsze i najgorętsze wydarzenia społeczno-polityczne. Bezkompromisowo, krytycznie i ironicznie będą też recenzować postaci życia publicznego, tworząc autorską Ligę Porażek.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20261228130000 +0100" stop="20261228131500 +0100" channel="Super Express">
+    <title lang="pl">KOMMENTERY</title>
+    <desc lang="pl">Doświadczony dziennikarz Adam Feder pyta przechodniów o aktualne tematy polityczne, społeczne i kulturowe.</desc>
+    <date>2026</date>
+  </programme>
+  <programme start="20261228131500 +0100" stop="20261228143000 +0100" channel="Super Express">
+    <title lang="pl">EXPRESS BIEDRZYCKIEJ</title>
+    <desc lang="pl">Express Biedrzyckiej to serwis publicystyczno - informacyjny przedstawiający najważniejsze wydarzenia polityczne w kraju i za granicą.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S3</episode-num>
+  </programme>
   <programme start="20261226000000 +0000" stop="20261226000500 +0000" channel="Pogoda24 TV">
     <title lang="pl">77 TV 3: Przypadki mrożące krew w żyłach</title>
   </programme>
@@ -1066546,6 +1066598,34 @@ Sezon: 2026/27
     <title lang="pl">Feel-Good Classics</title>
     <desc lang="pl">Uplifting anthems to brighten your day.</desc>
   </programme>
+  <programme start="20261227140000 +0000" stop="20261227150000 +0000" channel="Vevo 80s">
+    <title lang="pl">Rock Gods</title>
+    <desc lang="pl">Punk, Power Pop, Prog and everything in between.</desc>
+  </programme>
+  <programme start="20261227150000 +0000" stop="20261227160000 +0000" channel="Vevo 80s">
+    <title lang="pl">Sounds of the Seventies</title>
+    <desc lang="pl">From funk to punk, the Me Decade had a song for everyone.</desc>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227170000 +0000" channel="Vevo 80s">
+    <title lang="pl">Soul City</title>
+    <desc lang="pl">Artists that had everyone movin' and groovin' in the '70s &amp; '80s.</desc>
+  </programme>
+  <programme start="20261227170000 +0000" stop="20261227180000 +0000" channel="Vevo 80s">
+    <title lang="pl">Classic Divas</title>
+    <desc lang="pl">Channel your inner diva with those icons from the 70s &amp; 80s.</desc>
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227190000 +0000" channel="Vevo 80s">
+    <title lang="pl">Love it Live: '70s &amp; '80s</title>
+    <desc lang="pl">Watch legendary artists on stage during their hottest moment.</desc>
+  </programme>
+  <programme start="20261227190000 +0000" stop="20261227200000 +0000" channel="Vevo 80s">
+    <title lang="pl">Ultimate Hits</title>
+    <desc lang="pl">Unforgettable hits from the '70s &amp; '80s.</desc>
+  </programme>
+  <programme start="20261227200000 +0000" stop="20261227210000 +0000" channel="Vevo 80s">
+    <title lang="pl">British Legends</title>
+    <desc lang="pl">The most influential music icons of the '70s &amp; '80s.</desc>
+  </programme>
   <programme start="20261226060000 +0000" stop="20261226070000 +0000" channel="Vevo 90s">
     <title lang="pl">Slow Jams</title>
     <desc lang="pl">Nuthin' but slow jams.</desc>
@@ -1066629,6 +1066709,34 @@ Sezon: 2026/27
   <programme start="20261227120000 +0000" stop="20261227130000 +0000" channel="Vevo 90s">
     <title lang="pl">Live from the '90s</title>
     <desc lang="pl">Performances from one-hit wonders to the biggest superstars of the decade.</desc>
+  </programme>
+  <programme start="20261227140000 +0000" stop="20261227150000 +0000" channel="Vevo 90s">
+    <title lang="pl">Boy vs Girl Bands</title>
+    <desc lang="pl">We're going toe-to-toe with the top boy &amp; girl bands of both decades.</desc>
+  </programme>
+  <programme start="20261227150000 +0000" stop="20261227160000 +0000" channel="Vevo 90s">
+    <title lang="pl">Feel Good Favourites</title>
+    <desc lang="pl">Let the good vibes flow with these feel good classics.</desc>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227170000 +0000" channel="Vevo 90s">
+    <title lang="pl">R&amp;B Throwback</title>
+    <desc lang="pl">Your finest R&amp;B videos.</desc>
+  </programme>
+  <programme start="20261227170000 +0000" stop="20261227180000 +0000" channel="Vevo 90s">
+    <title lang="pl">'90s UK Number Ones</title>
+    <desc lang="pl">Every UK Number 1 from the '90s.</desc>
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227190000 +0000" channel="Vevo 90s">
+    <title lang="pl">'00s UK Number Ones</title>
+    <desc lang="pl">Every UK Number 1 from the '00s.</desc>
+  </programme>
+  <programme start="20261227190000 +0000" stop="20261227200000 +0000" channel="Vevo 90s">
+    <title lang="pl">Non-Stop Hits</title>
+    <desc lang="pl">Biggest hits from both decades.</desc>
+  </programme>
+  <programme start="20261227200000 +0000" stop="20261227210000 +0000" channel="Vevo 90s">
+    <title lang="pl">Y2K Party Essentials</title>
+    <desc lang="pl">Party to the biggest hits of the 2000s.</desc>
   </programme>
   <programme start="20261226060000 +0000" stop="20261226070000 +0000" channel="Vevo Country">
     <title lang="pl">Country Rising</title>
@@ -1066742,6 +1066850,41 @@ Sezon: 2026/27
       <value>TV-14</value>
     </rating>
   </programme>
+  <programme start="20261227140000 +0000" stop="20261227160000 +0000" channel="Vevo Country">
+    <title lang="pl">Top Country Hits</title>
+    <desc lang="pl">The hottest country videos.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227170000 +0000" channel="Vevo Country">
+    <title lang="pl">DSCVR Country</title>
+    <desc lang="pl">Videos from new artists that you need to know about now.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261227170000 +0000" stop="20261227180000 +0000" channel="Vevo Country">
+    <title lang="pl">Feel Good Tunes</title>
+    <desc lang="pl">Videos to boost your mood.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227190000 +0000" channel="Vevo Country">
+    <title lang="pl">Country Rising</title>
+    <desc lang="pl">Fresh country videos you need to know about.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261227190000 +0000" stop="20261227210000 +0000" channel="Vevo Country">
+    <title lang="pl">Top Country Hits</title>
+    <desc lang="pl">The hottest country videos.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
   <programme start="20261226060000 +0000" stop="20261226070000 +0000" channel="Vevo Hip-Hop">
     <title lang="pl">100% Soul</title>
     <desc lang="pl">Les nouveaux sons et éternels classiques du R&amp;B et de la soul.</desc>
@@ -1066829,6 +1066972,34 @@ Sezon: 2026/27
   <programme start="20261227120000 +0000" stop="20261227130000 +0000" channel="Vevo Hip-Hop">
     <title lang="pl">100% Rap Français</title>
     <desc lang="pl">Le meilleur du rap français.</desc>
+  </programme>
+  <programme start="20261227140000 +0000" stop="20261227150000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">DSCVR New Music</title>
+    <desc lang="pl">Découvrez tous les nouveaux talents de la scène Hip-Hop &amp; R&amp;B francophone.</desc>
+  </programme>
+  <programme start="20261227150000 +0000" stop="20261227160000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">CTRL sessions</title>
+    <desc lang="pl">Ctrl, c'est la série live de Vevo qui met en lumière les meilleurs talents issus de l'univers Rap, Trap, Drill, Jersey, Afrobeats, et bien d'autres encore.</desc>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227170000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">100% Hits</title>
+    <desc lang="pl">Les hits incontournables des années 2000 et 2010.</desc>
+  </programme>
+  <programme start="20261227170000 +0000" stop="20261227180000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">Fresh Hits</title>
+    <desc lang="pl">Les sons les plus chauds du moment.</desc>
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227190000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">Essentiels Rap Français</title>
+    <desc lang="pl">Tous les essentiels du rap français.</desc>
+  </programme>
+  <programme start="20261227190000 +0000" stop="20261227200000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">100% Pop Urbaine</title>
+    <desc lang="pl">Le meilleur de la pop urbaine.</desc>
+  </programme>
+  <programme start="20261227200000 +0000" stop="20261227210000 +0000" channel="Vevo Hip-Hop">
+    <title lang="pl">Afro Hits</title>
+    <desc lang="pl">De l'Afrobeat à l'Afropop, les clips les plus chauds du moment.</desc>
   </programme>
   <programme start="20261226060000 +0000" stop="20261226080000 +0000" channel="Vevo Pop">
     <title lang="pl">Today's Hits</title>
@@ -1066945,6 +1067116,41 @@ Sezon: 2026/27
   <programme start="20261227110000 +0000" stop="20261227130000 +0000" channel="Vevo Pop">
     <title lang="pl">Coffee &amp; Chill</title>
     <desc lang="pl">The perfect soundtrack to start the day.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261227140000 +0000" stop="20261227160000 +0000" channel="Vevo Pop">
+    <title lang="pl">Today's Hits</title>
+    <desc lang="pl">All the biggest hits.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261227160000 +0000" stop="20261227170000 +0000" channel="Vevo Pop">
+    <title lang="pl">DSCVR Pop</title>
+    <desc lang="pl">Videos from artists on the rise.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261227170000 +0000" stop="20261227180000 +0000" channel="Vevo Pop">
+    <title lang="pl">Viral Hits</title>
+    <desc lang="pl">Videos making noise on social media.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261227180000 +0000" stop="20261227190000 +0000" channel="Vevo Pop">
+    <title lang="pl">Hot New Hits</title>
+    <desc lang="pl">The latest and greatest.</desc>
+    <rating>
+      <value>TV-14</value>
+    </rating>
+  </programme>
+  <programme start="20261227190000 +0000" stop="20261227210000 +0000" channel="Vevo Pop">
+    <title lang="pl">Today's Hits</title>
+    <desc lang="pl">All the biggest hits.</desc>
     <rating>
       <value>TV-14</value>
     </rating>
@@ -1069300,7 +1069506,7 @@ Sezon: 2026/27
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261227060000 +0100" stop="20261227064000 +0100" channel="Show TV">
+  <programme start="20261227060000 +0100" stop="20261227063500 +0100" channel="Show TV">
     <title lang="pl">Everest</title>
     <desc lang="pl">Młoda kobieta desperacko pragnie zdobyć sympatię i uznanie swojego ojca. Wyrusza na pełną niebezpieczeństw wyprawę, której celem jest zdobycie najwyższego szczytu świata.</desc>
     <credits>
@@ -1069319,12 +1069525,12 @@ Sezon: 2026/27
     <category lang="pl">serial katastroficzny</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5808335.jpg" />
     <country lang="pl">"Indie"</country>
-    <episode-num system="onscreen">S1E30</episode-num>
+    <episode-num system="onscreen">S1E31</episode-num>
     <rating>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261227064000 +0100" stop="20261227071000 +0100" channel="Show TV">
+  <programme start="20261227063500 +0100" stop="20261227070500 +0100" channel="Show TV">
     <title lang="pl">Żyjąca planeta - Portret Ziemi</title>
     <desc lang="pl">Przyrodnik David Attenborough opowiada o mieszkańcach różnych ekosystemów. Pokazuje florę i faunę między innymi mroźnych zakątków globu, iglastych lasów północy, tropików, wysp i oceanów. Dokument jest kontynuacją pionierskiego serialu "Życie na Ziemi". Jego powstanie wiązało się z pokonaniem licznych wyzwań - takich jak kręcenie niedźwiedzi polarnych z niewielkich odległości czy czasochłonnych przygotowań do filmowania lotu gęsi rdzawoszyjej. Twórcy korzystali też z pomocy NASA i przełomowego wyposażenia nurków.</desc>
     <credits>
@@ -1069342,7 +1069548,7 @@ Sezon: 2026/27
       <value>9/10</value>
     </star-rating>
   </programme>
-  <programme start="20261227071000 +0100" stop="20261227073500 +0100" channel="Show TV">
+  <programme start="20261227070500 +0100" stop="20261227073000 +0100" channel="Show TV">
     <title lang="pl">Vidocówka</title>
     <desc lang="pl">Pasjonujący program, ukazujący zapierające dech w piersiach widoki z perspektywy drona. Widzowie podziwiają piękno przyrody i malownicze krajobrazy.</desc>
     <date>2024</date>
@@ -1069354,7 +1069560,7 @@ Sezon: 2026/27
       <value>7</value>
     </rating>
   </programme>
-  <programme start="20261227073500 +0100" stop="20261227081000 +0100" channel="Show TV">
+  <programme start="20261227073000 +0100" stop="20261227080500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1069366,18 +1069572,18 @@ Sezon: 2026/27
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261227081000 +0100" stop="20261227091000 +0100" channel="Show TV">
+  <programme start="20261227080500 +0100" stop="20261227090500 +0100" channel="Show TV">
     <title lang="pl">Koncert kolęd</title>
     <desc lang="pl">Widzowie usłyszą tradycyjne polskie kolędy w nieco odświeżonej aranżacji. Utwory bożonarodzeniowe wykonuje utalentowana młodzież z Kęt.</desc>
     <date>2021</date>
     <category lang="pl">koncert</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984464.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4419708.jpg" />
     <country lang="pl">"Polska"</country>
     <rating>
       <value>7</value>
     </rating>
   </programme>
-  <programme start="20261227091000 +0100" stop="20261227093000 +0100" channel="Show TV">
+  <programme start="20261227090500 +0100" stop="20261227092000 +0100" channel="Show TV">
     <title lang="pl">Dziesięć najlepszych</title>
     <sub-title lang="pl">Filmy, które przypomną uroki zimy</sub-title>
     <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
@@ -1069386,6 +1069592,19 @@ Sezon: 2026/27
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4104936.jpg" />
     <country lang="pl">"Polska"</country>
     <episode-num system="onscreen">E37</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261227092000 +0100" stop="20261227093000 +0100" channel="Show TV">
+    <title lang="pl">Muzyczny express gold</title>
+    <sub-title lang="pl">Świąteczne przeboje</sub-title>
+    <desc lang="pl">W programie pojawią się największe gwiazdy muzyki i klasyczne przeboje. Poświęcony jest również fenomenom w światowej muzyce rozrywkowej.</desc>
+    <date>2018</date>
+    <category lang="pl">program muzyczny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5950677.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E5</episode-num>
     <rating>
       <value>12</value>
     </rating>
@@ -1069457,7 +1069676,7 @@ Sezon: 2026/27
       <value>7/10</value>
     </star-rating>
   </programme>
-  <programme start="20261227140500 +0100" stop="20261227174000 +0100" channel="Show TV">
+  <programme start="20261227140500 +0100" stop="20261227173500 +0100" channel="Show TV">
     <title lang="pl">Upadek cesarstwa rzymskiego</title>
     <desc lang="pl">Rok 180. Cesarz Marek Aureliusz (Alec Guinness) prowadzi swe legiony przeciwko wojskom germańskim. Po 17 latach wojen jego zdrowie zostało poważnie nadszarpnięte. Zwierza się swojej córce Lucylli (Sophia Loren) i adoptowanemu synowi Liwiuszowi (Stephen Boyd), że właśnie jego zamierza ogłosić swoim następcą. Rozmowę jednak podsłuchuje Kleander (Mel Ferrer), który jest poplecznikiem syna wodza, okrutnego Kommodusa (Christopher Plummer). Wkrótce władca ginie przez niego otruty. Pomny tej tragedii Liwiusz pozwala, by przybrany brat samozwańczo ogłosił się cezarem. Początkowo po jego wstąpieniu na tron Liwiusz wiernie przy nim trwa. Z czasem jednak, widząc niedoskonałość prowadzonej przez niego polityki, wypowiada mu posłuszeństwo.</desc>
     <credits>
@@ -1069484,7 +1069703,7 @@ Sezon: 2026/27
       <value>6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261227174000 +0100" stop="20261227200000 +0100" channel="Show TV">
+  <programme start="20261227173500 +0100" stop="20261227195500 +0100" channel="Show TV">
     <title lang="pl">Ucieczka na Atenę</title>
     <desc lang="pl">Druga wojna światowa. Niemiecki major Otto Hecht (Roger Moore) jest komendantem obozu jenieckiego na greckiej wyspie. Marzy o zdobyciu cennej kolekcji talerzy, przechowywanej w klasztorze w pobliskich górach. Pewnego dnia hitlerowcy dowiadują się, że w miasteczku działa konspiracyjna radiostacja przekazująca aliantom tajne informacje. Aparatura, obsługiwana przez Greka Zeno (Telly Savalas) i jego przyjaciółkę Eleanę (Claudia Cardinale), znajduje się w domu publicznym. Tymczasem jeńcy przygotowują plan opanowania obozu. Nawiązują kontakt z Zeno, który ma dostarczyć im broń. Gdy akcja kończy się pomyślnie, dawni więźniowie chcą zdobyć zabytkowe talerze.</desc>
     <credits>
@@ -1069510,6 +1069729,16 @@ Sezon: 2026/27
     <star-rating>
       <value>6/10</value>
     </star-rating>
+  </programme>
+  <programme start="20261227195500 +0100" stop="20261227200000 +0100" channel="Show TV">
+    <title lang="pl">Margarita</title>
+    <credits>
+      <director>Stas Mareev</director>
+    </credits>
+    <date>2026</date>
+    <category lang="pl">serial sensacyjny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028496.jpg" />
+    <country lang="pl">"USA"</country>
   </programme>
   <programme start="20261227200000 +0100" stop="20261227233000 +0100" channel="Show TV">
     <title lang="pl">Most na rzece Kwai</title>
@@ -1069565,7 +1069794,7 @@ Sezon: 2026/27
       <value>4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261228012500 +0100" stop="20261228032500 +0100" channel="Show TV">
+  <programme start="20261228012500 +0100" stop="20261228032000 +0100" channel="Show TV">
     <title lang="pl">Lody na patyku 2</title>
     <desc lang="pl">Druga część kultowej serii. Izrael, lata 50. XX w. Troje nieodłącznych, szkolnych przyjaciół - Benji (Yftach Katzur), Huey (Zachi Noy) i Bobby (Jonathan Sagall) spędza czas głównie na podrywaniu dziewczyn. Wrażliwy i romantyczny Benji znowu się zakochuje. Tym razem wybranką jego serca jest Tammy (Yvonne Michaels). Chłopak zupełnie traci dla niej głowę. W końcu udaje mu się zaprosić dziewczynę na randkę. Podczas imprezy u Hueya Benji próbuje namówić Tammy na seks. Ta obrażona wychodzi, a sytuacje wykorzystuje Martha (Rachel Steiner), dziewczyna gospodarza imprezy. Ostatecznie między przyjaciółmi dochodzi do kłótni - trójka oskarża się kolejno o zdradę i kłamstwa.</desc>
     <credits>
@@ -1069592,7 +1069821,7 @@ Sezon: 2026/27
       <value>3/10</value>
     </star-rating>
   </programme>
-  <programme start="20261228032500 +0100" stop="20261228052000 +0100" channel="Show TV">
+  <programme start="20261228032000 +0100" stop="20261228051500 +0100" channel="Show TV">
     <title lang="pl">Lody na patyku 3</title>
     <desc lang="pl">Benji (Yftach Katzur) ponownie jest szczęśliwie zakochany, tym razem w Doris (Ariella Rabinovich). Wspólne randki, spacery i romantyczne kolacje zbliżają ich do siebie coraz bardziej. Chłopak jednak liczy na coś więcej. Tymczasem w mieście pojawia się jego dawna miłość, Nikki (Orna Dagan). Benji znowu traci dla niej głowę i rozpoczyna niebezpieczną grę na dwa fronty, spotykając się z obiema dziewczynami. W końcu postanawia powiedzieć o wszystkim Doris. Okazuje się jednak, że ona już wie... Trzecia część słynnej serii.</desc>
     <credits>
@@ -1069610,7 +1069839,7 @@ Sezon: 2026/27
     </credits>
     <date>1981</date>
     <category lang="pl">komedia</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5047861.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028617.jpg" />
     <country lang="pl">"Izrael","RFN"</country>
     <rating>
       <value>18</value>
@@ -1069619,18 +1069848,27 @@ Sezon: 2026/27
       <value>3/10</value>
     </star-rating>
   </programme>
-  <programme start="20261228052000 +0100" stop="20261228060000 +0100" channel="Show TV">
+  <programme start="20261228051500 +0100" stop="20261228055500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
-    <sub-title lang="pl">Kabaret A JAK! 1</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
     <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4113685.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
     <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">S1E4</episode-num>
+    <episode-num system="onscreen">S1E48</episode-num>
     <rating>
       <value>12</value>
     </rating>
+  </programme>
+  <programme start="20261228055500 +0100" stop="20261228060000 +0100" channel="Show TV">
+    <title lang="pl">Z archiwum czerwonego dywanu</title>
+    <sub-title lang="pl">13 - FRYDERYKI 2019 1</sub-title>
+    <desc lang="pl">Niezwykła podróż w czasie po najważniejszych wydarzeniach ze świata show-biznesu, kultury i rozrywki. Program prezentuje unikalne materiały archiwalne. Przypomina dawne gale czy premiery.</desc>
+    <date>2025</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984477.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">S1E13</episode-num>
   </programme>
   <programme start="20261228060000 +0100" stop="20261228063500 +0100" channel="Show TV">
     <title lang="pl">Everest</title>
@@ -1071964,7 +1072202,7 @@ Abril mówi Mercedes, że Magdalena jest bliska wybaczenia jej. Radzi, by powied
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261227060000 +0000" stop="20261227064000 +0000" channel="Red Carpet">
+  <programme start="20261227060000 +0000" stop="20261227063500 +0000" channel="Red Carpet">
     <title lang="pl">Everest</title>
     <desc lang="pl">Młoda kobieta desperacko pragnie zdobyć sympatię i uznanie swojego ojca. Wyrusza na pełną niebezpieczeństw wyprawę, której celem jest zdobycie najwyższego szczytu świata.</desc>
     <credits>
@@ -1071983,12 +1072221,12 @@ Abril mówi Mercedes, że Magdalena jest bliska wybaczenia jej. Radzi, by powied
     <category lang="pl">serial katastroficzny</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5808335.jpg" />
     <country lang="pl">"Indie"</country>
-    <episode-num system="onscreen">S1E30</episode-num>
+    <episode-num system="onscreen">S1E31</episode-num>
     <rating>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261227064000 +0000" stop="20261227071000 +0000" channel="Red Carpet">
+  <programme start="20261227063500 +0000" stop="20261227070500 +0000" channel="Red Carpet">
     <title lang="pl">Żyjąca planeta - Portret Ziemi</title>
     <desc lang="pl">Przyrodnik David Attenborough opowiada o mieszkańcach różnych ekosystemów. Pokazuje florę i faunę między innymi mroźnych zakątków globu, iglastych lasów północy, tropików, wysp i oceanów. Dokument jest kontynuacją pionierskiego serialu "Życie na Ziemi". Jego powstanie wiązało się z pokonaniem licznych wyzwań - takich jak kręcenie niedźwiedzi polarnych z niewielkich odległości czy czasochłonnych przygotowań do filmowania lotu gęsi rdzawoszyjej. Twórcy korzystali też z pomocy NASA i przełomowego wyposażenia nurków.</desc>
     <credits>
@@ -1072006,7 +1072244,7 @@ Abril mówi Mercedes, że Magdalena jest bliska wybaczenia jej. Radzi, by powied
       <value>9/10</value>
     </star-rating>
   </programme>
-  <programme start="20261227071000 +0000" stop="20261227073500 +0000" channel="Red Carpet">
+  <programme start="20261227070500 +0000" stop="20261227073000 +0000" channel="Red Carpet">
     <title lang="pl">Vidocówka</title>
     <desc lang="pl">Pasjonujący program, ukazujący zapierające dech w piersiach widoki z perspektywy drona. Widzowie podziwiają piękno przyrody i malownicze krajobrazy.</desc>
     <date>2024</date>
@@ -1072018,7 +1072256,7 @@ Abril mówi Mercedes, że Magdalena jest bliska wybaczenia jej. Radzi, by powied
       <value>7</value>
     </rating>
   </programme>
-  <programme start="20261227073500 +0000" stop="20261227081000 +0000" channel="Red Carpet">
+  <programme start="20261227073000 +0000" stop="20261227080500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1072030,18 +1072268,18 @@ Abril mówi Mercedes, że Magdalena jest bliska wybaczenia jej. Radzi, by powied
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20261227081000 +0000" stop="20261227091000 +0000" channel="Red Carpet">
+  <programme start="20261227080500 +0000" stop="20261227090500 +0000" channel="Red Carpet">
     <title lang="pl">Koncert kolęd</title>
     <desc lang="pl">Widzowie usłyszą tradycyjne polskie kolędy w nieco odświeżonej aranżacji. Utwory bożonarodzeniowe wykonuje utalentowana młodzież z Kęt.</desc>
     <date>2021</date>
     <category lang="pl">koncert</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984464.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4419708.jpg" />
     <country lang="pl">"Polska"</country>
     <rating>
       <value>7</value>
     </rating>
   </programme>
-  <programme start="20261227091000 +0000" stop="20261227093000 +0000" channel="Red Carpet">
+  <programme start="20261227090500 +0000" stop="20261227092000 +0000" channel="Red Carpet">
     <title lang="pl">Dziesięć najlepszych</title>
     <sub-title lang="pl">Filmy, które przypomną uroki zimy</sub-title>
     <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
@@ -1072050,6 +1072288,19 @@ Abril mówi Mercedes, że Magdalena jest bliska wybaczenia jej. Radzi, by powied
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4104936.jpg" />
     <country lang="pl">"Polska"</country>
     <episode-num system="onscreen">E37</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20261227092000 +0000" stop="20261227093000 +0000" channel="Red Carpet">
+    <title lang="pl">Muzyczny express gold</title>
+    <sub-title lang="pl">Świąteczne przeboje</sub-title>
+    <desc lang="pl">W programie pojawią się największe gwiazdy muzyki i klasyczne przeboje. Poświęcony jest również fenomenom w światowej muzyce rozrywkowej.</desc>
+    <date>2018</date>
+    <category lang="pl">program muzyczny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5950677.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E5</episode-num>
     <rating>
       <value>12</value>
     </rating>
@@ -1072121,7 +1072372,7 @@ Abril mówi Mercedes, że Magdalena jest bliska wybaczenia jej. Radzi, by powied
       <value>7/10</value>
     </star-rating>
   </programme>
-  <programme start="20261227140500 +0000" stop="20261227174000 +0000" channel="Red Carpet">
+  <programme start="20261227140500 +0000" stop="20261227173500 +0000" channel="Red Carpet">
     <title lang="pl">Upadek cesarstwa rzymskiego</title>
     <desc lang="pl">Rok 180. Cesarz Marek Aureliusz (Alec Guinness) prowadzi swe legiony przeciwko wojskom germańskim. Po 17 latach wojen jego zdrowie zostało poważnie nadszarpnięte. Zwierza się swojej córce Lucylli (Sophia Loren) i adoptowanemu synowi Liwiuszowi (Stephen Boyd), że właśnie jego zamierza ogłosić swoim następcą. Rozmowę jednak podsłuchuje Kleander (Mel Ferrer), który jest poplecznikiem syna wodza, okrutnego Kommodusa (Christopher Plummer). Wkrótce władca ginie przez niego otruty. Pomny tej tragedii Liwiusz pozwala, by przybrany brat samozwańczo ogłosił się cezarem. Początkowo po jego wstąpieniu na tron Liwiusz wiernie przy nim trwa. Z czasem jednak, widząc niedoskonałość prowadzonej przez niego polityki, wypowiada mu posłuszeństwo.</desc>
     <credits>
@@ -1072148,7 +1072399,7 @@ Abril mówi Mercedes, że Magdalena jest bliska wybaczenia jej. Radzi, by powied
       <value>6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261227174000 +0000" stop="20261227200000 +0000" channel="Red Carpet">
+  <programme start="20261227173500 +0000" stop="20261227195500 +0000" channel="Red Carpet">
     <title lang="pl">Ucieczka na Atenę</title>
     <desc lang="pl">Druga wojna światowa. Niemiecki major Otto Hecht (Roger Moore) jest komendantem obozu jenieckiego na greckiej wyspie. Marzy o zdobyciu cennej kolekcji talerzy, przechowywanej w klasztorze w pobliskich górach. Pewnego dnia hitlerowcy dowiadują się, że w miasteczku działa konspiracyjna radiostacja przekazująca aliantom tajne informacje. Aparatura, obsługiwana przez Greka Zeno (Telly Savalas) i jego przyjaciółkę Eleanę (Claudia Cardinale), znajduje się w domu publicznym. Tymczasem jeńcy przygotowują plan opanowania obozu. Nawiązują kontakt z Zeno, który ma dostarczyć im broń. Gdy akcja kończy się pomyślnie, dawni więźniowie chcą zdobyć zabytkowe talerze.</desc>
     <credits>
@@ -1072174,6 +1072425,16 @@ Abril mówi Mercedes, że Magdalena jest bliska wybaczenia jej. Radzi, by powied
     <star-rating>
       <value>6/10</value>
     </star-rating>
+  </programme>
+  <programme start="20261227195500 +0000" stop="20261227200000 +0000" channel="Red Carpet">
+    <title lang="pl">Margarita</title>
+    <credits>
+      <director>Stas Mareev</director>
+    </credits>
+    <date>2026</date>
+    <category lang="pl">serial sensacyjny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028496.jpg" />
+    <country lang="pl">"USA"</country>
   </programme>
   <programme start="20261227200000 +0000" stop="20261227233000 +0000" channel="Red Carpet">
     <title lang="pl">Most na rzece Kwai</title>
@@ -1072229,7 +1072490,7 @@ Abril mówi Mercedes, że Magdalena jest bliska wybaczenia jej. Radzi, by powied
       <value>4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261228012500 +0000" stop="20261228032500 +0000" channel="Red Carpet">
+  <programme start="20261228012500 +0000" stop="20261228032000 +0000" channel="Red Carpet">
     <title lang="pl">Lody na patyku 2</title>
     <desc lang="pl">Druga część kultowej serii. Izrael, lata 50. XX w. Troje nieodłącznych, szkolnych przyjaciół - Benji (Yftach Katzur), Huey (Zachi Noy) i Bobby (Jonathan Sagall) spędza czas głównie na podrywaniu dziewczyn. Wrażliwy i romantyczny Benji znowu się zakochuje. Tym razem wybranką jego serca jest Tammy (Yvonne Michaels). Chłopak zupełnie traci dla niej głowę. W końcu udaje mu się zaprosić dziewczynę na randkę. Podczas imprezy u Hueya Benji próbuje namówić Tammy na seks. Ta obrażona wychodzi, a sytuacje wykorzystuje Martha (Rachel Steiner), dziewczyna gospodarza imprezy. Ostatecznie między przyjaciółmi dochodzi do kłótni - trójka oskarża się kolejno o zdradę i kłamstwa.</desc>
     <credits>
@@ -1072256,7 +1072517,7 @@ Abril mówi Mercedes, że Magdalena jest bliska wybaczenia jej. Radzi, by powied
       <value>3/10</value>
     </star-rating>
   </programme>
-  <programme start="20261228032500 +0000" stop="20261228052000 +0000" channel="Red Carpet">
+  <programme start="20261228032000 +0000" stop="20261228051500 +0000" channel="Red Carpet">
     <title lang="pl">Lody na patyku 3</title>
     <desc lang="pl">Benji (Yftach Katzur) ponownie jest szczęśliwie zakochany, tym razem w Doris (Ariella Rabinovich). Wspólne randki, spacery i romantyczne kolacje zbliżają ich do siebie coraz bardziej. Chłopak jednak liczy na coś więcej. Tymczasem w mieście pojawia się jego dawna miłość, Nikki (Orna Dagan). Benji znowu traci dla niej głowę i rozpoczyna niebezpieczną grę na dwa fronty, spotykając się z obiema dziewczynami. W końcu postanawia powiedzieć o wszystkim Doris. Okazuje się jednak, że ona już wie... Trzecia część słynnej serii.</desc>
     <credits>
@@ -1072274,7 +1072535,7 @@ Abril mówi Mercedes, że Magdalena jest bliska wybaczenia jej. Radzi, by powied
     </credits>
     <date>1981</date>
     <category lang="pl">komedia</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5047861.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028617.jpg" />
     <country lang="pl">"Izrael","RFN"</country>
     <rating>
       <value>18</value>
@@ -1072283,18 +1072544,27 @@ Abril mówi Mercedes, że Magdalena jest bliska wybaczenia jej. Radzi, by powied
       <value>3/10</value>
     </star-rating>
   </programme>
-  <programme start="20261228052000 +0000" stop="20261228060000 +0000" channel="Red Carpet">
+  <programme start="20261228051500 +0000" stop="20261228055500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
-    <sub-title lang="pl">Kabaret A JAK! 1</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
     <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4113685.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4903698.jpg" />
     <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">S1E4</episode-num>
+    <episode-num system="onscreen">S1E48</episode-num>
     <rating>
       <value>12</value>
     </rating>
+  </programme>
+  <programme start="20261228055500 +0000" stop="20261228060000 +0000" channel="Red Carpet">
+    <title lang="pl">Z archiwum czerwonego dywanu</title>
+    <sub-title lang="pl">13 - FRYDERYKI 2019 1</sub-title>
+    <desc lang="pl">Niezwykła podróż w czasie po najważniejszych wydarzeniach ze świata show-biznesu, kultury i rozrywki. Program prezentuje unikalne materiały archiwalne. Przypomina dawne gale czy premiery.</desc>
+    <date>2025</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4984477.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">S1E13</episode-num>
   </programme>
   <programme start="20261228060000 +0000" stop="20261228063500 +0000" channel="Red Carpet">
     <title lang="pl">Everest</title>
