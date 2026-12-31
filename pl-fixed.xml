@@ -1067602,6 +1067602,22 @@ Sezon: 2027
     <date>2025</date>
     <episode-num system="onscreen">E59</episode-num>
   </programme>
+  <programme start="20270101105000 +0100" stop="20270101123500 +0100" channel="Super Express">
+    <title lang="pl">NOCNA ZMIANA</title>
+    <desc lang="pl">Co tydzień autorzy komentują bieżące wydarzenia polityczne, analizują zachodzące zmiany i dzielą się opiniami na najważniejsze tematy.</desc>
+    <date>2026</date>
+  </programme>
+  <programme start="20270101123500 +0100" stop="20270101133000 +0100" channel="Super Express">
+    <title lang="pl">WARZECHA KONTRA</title>
+    <desc lang="pl">Program, dzięki, któremu będziesz na bieżąco z informacjami ze Świata. Usłyszysz opinie cenionych specjalistów w danej dziedzinie. Nie zabraknie również zaciętych dyskusji i ostrej wymiany zdań.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S3</episode-num>
+  </programme>
+  <programme start="20270101133000 +0100" stop="20270101140500 +0100" channel="Super Express">
+    <title lang="pl">ALFABET MILLERA NA ŻYWO</title>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
   <programme start="20261230000000 +0000" stop="20261230010000 +0000" channel="Pogoda24 TV">
     <title lang="pl">77 TV 4: Przypadki zaskakującej rozrywki</title>
   </programme>
@@ -1071367,7 +1071383,7 @@ Cała Kraina Baśni czeka z niecierpliwością na kolejną dobranockę, którą 
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20270101060000 +0100" stop="20270101063500 +0100" channel="Show TV">
+  <programme start="20270101060000 +0100" stop="20270101063000 +0100" channel="Show TV">
     <title lang="pl">Everest</title>
     <desc lang="pl">Młoda kobieta desperacko pragnie zdobyć sympatię i uznanie swojego ojca. Wyrusza na pełną niebezpieczeństw wyprawę, której celem jest zdobycie najwyższego szczytu świata.</desc>
     <credits>
@@ -1071391,7 +1071407,7 @@ Cała Kraina Baśni czeka z niecierpliwością na kolejną dobranockę, którą 
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20270101063500 +0100" stop="20270101071000 +0100" channel="Show TV">
+  <programme start="20270101063000 +0100" stop="20270101070500 +0100" channel="Show TV">
     <title lang="pl">Everest</title>
     <desc lang="pl">Młoda kobieta desperacko pragnie zdobyć sympatię i uznanie swojego ojca. Wyrusza na pełną niebezpieczeństw wyprawę, której celem jest zdobycie najwyższego szczytu świata.</desc>
     <credits>
@@ -1071415,7 +1071431,7 @@ Cała Kraina Baśni czeka z niecierpliwością na kolejną dobranockę, którą 
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20270101071000 +0100" stop="20270101074000 +0100" channel="Show TV">
+  <programme start="20270101070500 +0100" stop="20270101073500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1071427,7 +1071443,7 @@ Cała Kraina Baśni czeka z niecierpliwością na kolejną dobranockę, którą 
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20270101074000 +0100" stop="20270101081500 +0100" channel="Show TV">
+  <programme start="20270101073500 +0100" stop="20270101081000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret A JAK! 1</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1071440,7 +1071456,19 @@ Cała Kraina Baśni czeka z niecierpliwością na kolejną dobranockę, którą 
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20270101081500 +0100" stop="20270101085500 +0100" channel="Show TV">
+  <programme start="20270101081000 +0100" stop="20270101082000 +0100" channel="Show TV">
+    <title lang="pl">Gwiazdy amerykańskiego kina</title>
+    <sub-title lang="pl">Sandra Bullock</sub-title>
+    <date>2024</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4419712.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">S1E2</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20270101082000 +0100" stop="20270101090000 +0100" channel="Show TV">
     <title lang="pl">Arabela</title>
     <sub-title lang="pl">Ucieczka Arabeli</sub-title>
     <desc lang="pl">Córka władcy Krainy Baśni, księżniczka Arabela (Jana Nagyová), jest ścigana przez chytrego i zarozumiałego czarodzieja Rumburaka (Jirzí Lábus). Ucieka przed nim do rzeczywistego świata. Spotyka tu Petra Majera (Vladimír Dlouhý), obywatela Czechosłowacji. Z biegiem czasu zakochuje się w nim. Losy bohaterów tego serialu często zależą od użycia magicznych przedmiotów. Najważniejszym z nich jest pierścień życzeń. Akcja serialu dzieje się w świecie baśniowych postaci, a także w realiach socjalistycznej Czechosłowacji. Fantastycznym elementom towarzyszy humorystyczna krytyka obyczajów czechosłowackich w dobie przełomu lat 70. i 80. XX w.</desc>
@@ -1071466,7 +1071494,7 @@ Cała Kraina Baśni czeka z niecierpliwością na kolejną dobranockę, którą 
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20270101085500 +0100" stop="20270101093500 +0100" channel="Show TV">
+  <programme start="20270101090000 +0100" stop="20270101093500 +0100" channel="Show TV">
     <title lang="pl">Arabela</title>
     <sub-title lang="pl">Zniknięcie Piotra</sub-title>
     <desc lang="pl">Córka władcy Krainy Baśni, księżniczka Arabela (Jana Nagyová), jest ścigana przez chytrego i zarozumiałego czarodzieja Rumburaka (Jirzí Lábus). Ucieka przed nim do rzeczywistego świata. Spotyka tu Petra Majera (Vladimír Dlouhý), obywatela Czechosłowacji. Z biegiem czasu zakochuje się w nim. Losy bohaterów tego serialu często zależą od użycia magicznych przedmiotów. Najważniejszym z nich jest pierścień życzeń. Akcja serialu dzieje się w świecie baśniowych postaci, a także w realiach socjalistycznej Czechosłowacji. Fantastycznym elementom towarzyszy humorystyczna krytyka obyczajów czechosłowackich w dobie przełomu lat 70. i 80. XX w.</desc>
@@ -1071505,7 +1071533,7 @@ Cała Kraina Baśni czeka z niecierpliwością na kolejną dobranockę, którą 
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20270101095000 +0100" stop="20270101113000 +0100" channel="Show TV">
+  <programme start="20270101095000 +0100" stop="20270101112500 +0100" channel="Show TV">
     <title lang="pl">Jak wyrwać ząb wielorybowi</title>
     <desc lang="pl">Anna (Jana Preissová) jest tancerką baletową, samotnie wychowującą ośmioletniego syna, Vaszka (Tomáš Holý). Mimo że balet zajmuje jej mnóstwo czasu, Anna stara się nie zaniedbywać syna i poświęcać mu wiele uwagi. Chłopiec jest impulsywny i ma głowę pełną pomysłów, które często wprawiają ją w zakłopotanie. Vaszko bardzo kocha matkę i zrobiłby wszystko, by była szczęśliwa, dlatego też postanawia znaleźć dla niej odpowiedniego kandydata na męża. Pewnego dnia za radą gosposi Anna bierze kilka dni wolnego i zabiera syna na wycieczkę w góry. Jednak zaraz po przyjeździe do schroniska okazuje się, że musi wracać do miasta. Kobieta postanawia zostawić Vaszka z dawnym znajomym, Luboszem (František Němec), który jest tam ratownikiem górskim. Mężczyzna spędzając czas z Vaszkiem uświadamia sobie, że chłopiec może być jego synem. Anna jednak temu zaprzecza. Mimo to Lubosz zrobi wszystko, by odzyskać jej miłość i poświęcić się Annie i jej synowi, bez którego nie wyobraża już sobie życia.</desc>
     <credits>
@@ -1071523,7 +1071551,7 @@ Cała Kraina Baśni czeka z niecierpliwością na kolejną dobranockę, którą 
     </credits>
     <date>1977</date>
     <category lang="pl">komedia</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028562.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5047861.jpg" />
     <country lang="pl">"Czechosłowacja"</country>
     <rating>
       <value>12</value>
@@ -1071532,33 +1071560,7 @@ Cała Kraina Baśni czeka z niecierpliwością na kolejną dobranockę, którą 
       <value>7/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101113000 +0100" stop="20270101114500 +0100" channel="Show TV">
-    <title lang="pl">Muzyczny express gold</title>
-    <sub-title lang="pl">Sylwestrowe hity</sub-title>
-    <desc lang="pl">W programie pojawią się największe gwiazdy muzyki i klasyczne przeboje. Poświęcony jest również fenomenom w światowej muzyce rozrywkowej.</desc>
-    <date>2018</date>
-    <category lang="pl">program muzyczny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5950677.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">E6</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20270101114500 +0100" stop="20270101120000 +0100" channel="Show TV">
-    <title lang="pl">Dziesięć najlepszych</title>
-    <sub-title lang="pl">Święty Mikołaj na wielkim ekranie</sub-title>
-    <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
-    <date>2018</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4104936.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">E36</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20270101120000 +0100" stop="20270101122500 +0100" channel="Show TV">
+  <programme start="20270101112500 +0100" stop="20270101114500 +0100" channel="Show TV">
     <title lang="pl">Top 13 - ranking gwiazd</title>
     <sub-title lang="pl">Najpiękniejsze jarmarki bożonarodzeniowe w Europie</sub-title>
     <desc lang="pl">W programie znajdzie się trochę ciekawej wiedzy. Jego idea to: sprawdzanie, prześwietlanie i wybieranie - najlepszych, najgorszych, najbogatszych, najbiedniejszych oraz fascynujących znanych osób.</desc>
@@ -1071571,7 +1071573,46 @@ Cała Kraina Baśni czeka z niecierpliwością na kolejną dobranockę, którą 
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20270101122500 +0100" stop="20270101143500 +0100" channel="Show TV">
+  <programme start="20270101114500 +0100" stop="20270101120000 +0100" channel="Show TV">
+    <title lang="pl">Muzyczny express gold</title>
+    <sub-title lang="pl">Sylwestrowe hity</sub-title>
+    <desc lang="pl">W programie pojawią się największe gwiazdy muzyki i klasyczne przeboje. Poświęcony jest również fenomenom w światowej muzyce rozrywkowej.</desc>
+    <date>2018</date>
+    <category lang="pl">program muzyczny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5950677.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E6</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20270101120000 +0100" stop="20270101122000 +0100" channel="Show TV">
+    <title lang="pl">Dziesięć najlepszych</title>
+    <sub-title lang="pl">Święty Mikołaj na wielkim ekranie</sub-title>
+    <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
+    <date>2018</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4104936.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E36</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20270101122000 +0100" stop="20270101123000 +0100" channel="Show TV">
+    <title lang="pl">Dziesięć najlepszych</title>
+    <sub-title lang="pl">Filmy, które przypomną uroki zimy</sub-title>
+    <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
+    <date>2018</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4104936.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E37</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20270101123000 +0100" stop="20270101144000 +0100" channel="Show TV">
     <title lang="pl">Śniadanie u Tiffany'ego</title>
     <desc lang="pl">Czarująca Holly Golightly (Audrey Hepburn) przyjeżdża z prowincji do Nowego Jorku z myślą o zrobieniu wielkiej kariery. Dziewczyna prowadzi nieco ekscentryczny tryb życia, jest zwariowana i nierozważna. Jej złym nawykiem jest zapominanie kluczy od frontowych drzwi domu, w którym mieszka. Najbardziej cierpi na tym sąsiad, budzony przez roztargnioną dziewczynę bez względu na porę. Pewnego wieczoru Holly dzwoni do mieszkania nowego lokatora, Paula Varjaka (George Peppard), początkującego pisarza. Tak nawiązuje się między nimi znajomość, która szybko przeradza się w przyjaźń. Wkrótce mężczyzna uświadamia sobie, że jest zakochany w uroczej dziewczynie. Ona odrzuca jednak jego oświadczyny, marząc o małżeństwie z milionerem. Ekranizacja powieści Trumana Capote'a. Film został nagrodzony Oscarem za muzykę i piosenkę "Moon River", wykonywaną przez Audrey Hepburn.</desc>
     <credits>
@@ -1071598,19 +1071639,19 @@ Cała Kraina Baśni czeka z niecierpliwością na kolejną dobranockę, którą 
       <value>8/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101143500 +0100" stop="20270101145500 +0100" channel="Show TV">
+  <programme start="20270101144000 +0100" stop="20270101150000 +0100" channel="Show TV">
     <title lang="pl">A billionaire love triangle</title>
     <desc lang="pl">Ambitna Elena przyjmuje zlecenie od miliardera Juliana. Sprawy się komplikują, gdy pojawia się Damian. To brat i rywal Juliana, a zarazem dawna miłość Eleny. Musi ona wybrać między karierą a sercem.</desc>
     <date>2026</date>
     <category lang="pl">telenowela</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028560.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4777374.jpg" />
     <country lang="pl">"USA"</country>
     <episode-num system="onscreen">S1E2</episode-num>
     <rating>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20270101145500 +0100" stop="20270101153500 +0100" channel="Show TV">
+  <programme start="20270101150000 +0100" stop="20270101154000 +0100" channel="Show TV">
     <title lang="pl">Dzieci Diuny</title>
     <desc lang="pl">Na planecie Diuna nadszedł czas zmian. Wskutek nawadniania i sadzenia roślinności zmniejsza się obszar pustynny. Giną czerwie i "przyprawa" - poszukiwany w całym galaktycznym imperium narkotyk. Arrakin, stolica Diuny, to dom imperatora - Paula Atrydy Muad'Diba (Alec Newman). Dzięki jego proroczym wizjom dokonano wielu podbojów na innych planetach. Teraz wyrusza on na pustynię, pozostawiając władzę w rękach opętanej siostry Alii (Daniela Amavia). Rządzi ona w imieniu dzieci Paula - bliźniąt, które kiedy dorosną, zmienią na zawsze oblicze Diuny i wszechświata. Pomoże im w tym zakon Bene Gesserit.</desc>
     <credits>
@@ -1071638,7 +1071679,7 @@ Cała Kraina Baśni czeka z niecierpliwością na kolejną dobranockę, którą 
       <value>5/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101153500 +0100" stop="20270101161500 +0100" channel="Show TV">
+  <programme start="20270101154000 +0100" stop="20270101162000 +0100" channel="Show TV">
     <title lang="pl">Dzieci Diuny</title>
     <desc lang="pl">Na planecie Diuna nadszedł czas zmian. Wskutek nawadniania i sadzenia roślinności zmniejsza się obszar pustynny. Giną czerwie i "przyprawa" - poszukiwany w całym galaktycznym imperium narkotyk. Arrakin, stolica Diuny, to dom imperatora - Paula Atrydy Muad'Diba (Alec Newman). Dzięki jego proroczym wizjom dokonano wielu podbojów na innych planetach. Teraz wyrusza on na pustynię, pozostawiając władzę w rękach opętanej siostry Alii (Daniela Amavia). Rządzi ona w imieniu dzieci Paula - bliźniąt, które kiedy dorosną, zmienią na zawsze oblicze Diuny i wszechświata. Pomoże im w tym zakon Bene Gesserit
 Dzieci Paula i Chani, syn Leto II (James McAvoy) i córka Ghanima (Jessica Brooks) wchodzą już w wiek dorosły. Opiekę nad nimi sprawuje siostra cesarza Alia (Daniela Amavia) oraz księżniczka Irulan (Julie Cox). Do Arrakis odwiedzić swoje wnuki przybywa Lady Jessica (Alice Krige). Jej wizyta okazuje się zbawienna w skutkach, bowiem Alia coraz bardziej traci nad sobą kontrolę i zaczyna w swoim szaleństwie zagrażać dzieciom. Zostaje podjęta decyzja, aby ukryć następców tronu przed jej gniewem. Sytuację komplikuje jeszcze bardziej intryga księżniczki Wensicii (Susan Sarandon), która zamierza obalić dynastię Atrydów.</desc>
@@ -1071667,32 +1071708,33 @@ Dzieci Paula i Chani, syn Leto II (James McAvoy) i córka Ghanima (Jessica Brook
       <value>5/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101161500 +0100" stop="20270101163000 +0100" channel="Show TV">
-    <title lang="pl">Stars Over the Deck</title>
-    <desc lang="pl">Na luksusowym jachcie splatają się losy załogi i pasażerów.</desc>
-    <date>2026</date>
-    <category lang="pl">serial obyczajowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028560.jpg" />
-    <country lang="pl">"Słowacja"</country>
-    <episode-num system="onscreen">E1</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20270101163000 +0100" stop="20270101164500 +0100" channel="Show TV">
+  <programme start="20270101162000 +0100" stop="20270101163500 +0100" channel="Show TV">
     <title lang="pl">Stars Over the Deck</title>
     <desc lang="pl">Na luksusowym jachcie splatają się losy załogi i pasażerów.</desc>
     <date>2026</date>
     <category lang="pl">serial obyczajowy</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028574.jpg" />
     <country lang="pl">"Słowacja"</country>
+    <episode-num system="onscreen">E1</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20270101163500 +0100" stop="20270101165500 +0100" channel="Show TV">
+    <title lang="pl">Stars Over the Deck</title>
+    <desc lang="pl">Na luksusowym jachcie splatają się losy załogi i pasażerów.</desc>
+    <date>2026</date>
+    <category lang="pl">serial obyczajowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028560.jpg" />
+    <country lang="pl">"Słowacja"</country>
     <episode-num system="onscreen">E2</episode-num>
     <rating>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20270101164500 +0100" stop="20270101170500 +0100" channel="Show TV">
+  <programme start="20270101165500 +0100" stop="20270101170500 +0100" channel="Show TV">
     <title lang="pl">Black Run</title>
+    <desc lang="pl">Val d'Isere. Steven, słynny narciarz, rozbija się podczas wyścigu. Catherine opuszcza go, ale po latach wraca w Alpy u boku narzeczonego, planując ślub w ośrodku, który należy do Stevena.</desc>
     <date>2026</date>
     <category lang="pl">serial obyczajowy</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4777374.jpg" />
@@ -1071702,7 +1071744,7 @@ Dzieci Paula i Chani, syn Leto II (James McAvoy) i córka Ghanima (Jessica Brook
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20270101170500 +0100" stop="20270101185500 +0100" channel="Show TV">
+  <programme start="20270101170500 +0100" stop="20270101184500 +0100" channel="Show TV">
     <title lang="pl">Żona dla Mikołaja</title>
     <desc lang="pl">Los Angeles. Od śmierci męża Beth (Crystal Bernard) samotnie wychowuje synka, Jake'a (Dominic Scott Kay). Pracująca w branży reklamowej kobieta utraciła wiarę w miłość. Zbliża się Boże Narodzenie. Beth szykuje kampanię promującą najnowszy produkt. Chce do niej zaangażować kogoś, kto wcieli się w postać Świętego Mikołaja. Sama Beth nie wierzy w niego i usiłuje wytłumaczyć Jake'owi, że ktoś taki naprawdę nie istnieje. Mimo to jej syn pisze do Mikołaja list z prośbą o nowego tatę. Tymczasem na biegunie północnym syn Świętego Mikołaja, Nick (Steve Guttenberg), szykuje się do przejęcia obowiązków ojca. Najpierw musi jednak znaleźć sobie żonę. Wkrótce Nick otrzymuje list Jake'a i zaczyna interesować się Beth. Niestety, przywrócenie kobiecie wiary w miłość wcale nie będzie łatwe.</desc>
     <credits>
@@ -1071729,7 +1071771,20 @@ Dzieci Paula i Chani, syn Leto II (James McAvoy) i córka Ghanima (Jessica Brook
       <value>5/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101185500 +0100" stop="20270101192000 +0100" channel="Show TV">
+  <programme start="20270101184500 +0100" stop="20270101190000 +0100" channel="Show TV">
+    <title lang="pl">Dziesięć najlepszych</title>
+    <sub-title lang="pl">Świąteczne hity filmowe</sub-title>
+    <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
+    <date>2018</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4104936.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E4</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20270101190000 +0100" stop="20270101192000 +0100" channel="Show TV">
     <title lang="pl">A billionaire love triangle</title>
     <desc lang="pl">Ambitna Elena przyjmuje zlecenie od miliardera Juliana. Sprawy się komplikują, gdy pojawia się Damian. To brat i rywal Juliana, a zarazem dawna miłość Eleny. Musi ona wybrać między karierą a sercem.</desc>
     <date>2026</date>
@@ -1071792,7 +1071847,7 @@ Dzieci Paula i Chani, syn Leto II (James McAvoy) i córka Ghanima (Jessica Brook
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20270101223000 +0100" stop="20270101230500 +0100" channel="Show TV">
+  <programme start="20270101223000 +0100" stop="20270101230000 +0100" channel="Show TV">
     <title lang="pl">Dziesięć najlepszych</title>
     <sub-title lang="pl">Najlepsze filmy erotyczne</sub-title>
     <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
@@ -1071805,7 +1071860,20 @@ Dzieci Paula i Chani, syn Leto II (James McAvoy) i córka Ghanima (Jessica Brook
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20270101230500 +0100" stop="20270102005500 +0100" channel="Show TV">
+  <programme start="20270101230000 +0100" stop="20270101231500 +0100" channel="Show TV">
+    <title lang="pl">Dziesięć najlepszych</title>
+    <sub-title lang="pl">Najbardziej dochodowe filmy 18+</sub-title>
+    <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
+    <date>2018</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4104936.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E20</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20270101231500 +0100" stop="20270102010500 +0100" channel="Show TV">
     <title lang="pl">Zjedzeni żywcem</title>
     <desc lang="pl">Właściciel położonego na bagnach hotelu, Stary Judd (Neville Brand), trzyma obok swojego przybytku krokodyla. Pewnej nocy do pensjonatu przybywa rodzina. Pobyt zmienia się w koszmar.</desc>
     <credits>
@@ -1071832,7 +1071900,7 @@ Dzieci Paula i Chani, syn Leto II (James McAvoy) i córka Ghanima (Jessica Brook
       <value>4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102005500 +0100" stop="20270102030000 +0100" channel="Show TV">
+  <programme start="20270102010500 +0100" stop="20270102030500 +0100" channel="Show TV">
     <title lang="pl">Koszmary</title>
     <desc lang="pl">Peter Quint (Marlon Brando) i pani Jessel (Stephanie Beacham) zostają zabici. Detektywi odtwarzają wydarzenia, które doprowadziły do zbrodni. Popełniły ją dzieci będące pod opieką ofiar zabójstwa.</desc>
     <credits>
@@ -1071856,7 +1071924,7 @@ Dzieci Paula i Chani, syn Leto II (James McAvoy) i córka Ghanima (Jessica Brook
       <value>4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102030000 +0100" stop="20270102034000 +0100" channel="Show TV">
+  <programme start="20270102030500 +0100" stop="20270102034000 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1071892,7 +1071960,7 @@ Dzieci Paula i Chani, syn Leto II (James McAvoy) i córka Ghanima (Jessica Brook
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20270102045500 +0100" stop="20270102053000 +0100" channel="Show TV">
+  <programme start="20270102045500 +0100" stop="20270102052500 +0100" channel="Show TV">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1071904,15 +1071972,41 @@ Dzieci Paula i Chani, syn Leto II (James McAvoy) i córka Ghanima (Jessica Brook
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20270102053000 +0100" stop="20270102060000 +0100" channel="Show TV">
+  <programme start="20270102052500 +0100" stop="20270102054500 +0100" channel="Show TV">
     <title lang="pl">Dziesięć najlepszych</title>
-    <sub-title lang="pl">Święty Mikołaj na wielkim ekranie</sub-title>
+    <sub-title lang="pl">Najpiękniejsze suknie z niezapomnianych filmów</sub-title>
     <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
     <date>2018</date>
     <category lang="pl">program rozrywkowy</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4104936.jpg" />
     <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">E36</episode-num>
+    <episode-num system="onscreen">E16</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20270102054500 +0100" stop="20270102055500 +0100" channel="Show TV">
+    <title lang="pl">Ikony</title>
+    <sub-title lang="pl">Alfred Hitchcock</sub-title>
+    <desc lang="pl">Poszczególne odcinki są poświęcone legendom, których biografie do dziś budzą zainteresowanie widzów. Ich twórczość zyskała miano ponadczasowej, zaś twarze są rozpoznawalne w Polsce i na świecie.</desc>
+    <date>2021</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3897318.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E26</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20270102055500 +0100" stop="20270102060000 +0100" channel="Show TV">
+    <title lang="pl">Cannes 2024</title>
+    <sub-title lang="pl">2025 - THE PHEONICIEN SCHEME</sub-title>
+    <desc lang="pl">Relacje z 77. Festiwalu Filmowego w Cannes 2024.</desc>
+    <date>2024</date>
+    <category lang="pl">magazyn kulturalny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5950681.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E1</episode-num>
     <rating>
       <value>12</value>
     </rating>
@@ -1074269,7 +1074363,7 @@ Cała Kraina Baśni czeka z niecierpliwością na kolejną dobranockę, którą 
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20270101060000 +0000" stop="20270101063500 +0000" channel="Red Carpet">
+  <programme start="20270101060000 +0000" stop="20270101063000 +0000" channel="Red Carpet">
     <title lang="pl">Everest</title>
     <desc lang="pl">Młoda kobieta desperacko pragnie zdobyć sympatię i uznanie swojego ojca. Wyrusza na pełną niebezpieczeństw wyprawę, której celem jest zdobycie najwyższego szczytu świata.</desc>
     <credits>
@@ -1074293,7 +1074387,7 @@ Cała Kraina Baśni czeka z niecierpliwością na kolejną dobranockę, którą 
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20270101063500 +0000" stop="20270101071000 +0000" channel="Red Carpet">
+  <programme start="20270101063000 +0000" stop="20270101070500 +0000" channel="Red Carpet">
     <title lang="pl">Everest</title>
     <desc lang="pl">Młoda kobieta desperacko pragnie zdobyć sympatię i uznanie swojego ojca. Wyrusza na pełną niebezpieczeństw wyprawę, której celem jest zdobycie najwyższego szczytu świata.</desc>
     <credits>
@@ -1074317,7 +1074411,7 @@ Cała Kraina Baśni czeka z niecierpliwością na kolejną dobranockę, którą 
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20270101071000 +0000" stop="20270101074000 +0000" channel="Red Carpet">
+  <programme start="20270101070500 +0000" stop="20270101073500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1074329,7 +1074423,7 @@ Cała Kraina Baśni czeka z niecierpliwością na kolejną dobranockę, którą 
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20270101074000 +0000" stop="20270101081500 +0000" channel="Red Carpet">
+  <programme start="20270101073500 +0000" stop="20270101081000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <sub-title lang="pl">Kabaret A JAK! 1</sub-title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
@@ -1074342,7 +1074436,19 @@ Cała Kraina Baśni czeka z niecierpliwością na kolejną dobranockę, którą 
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20270101081500 +0000" stop="20270101085500 +0000" channel="Red Carpet">
+  <programme start="20270101081000 +0000" stop="20270101082000 +0000" channel="Red Carpet">
+    <title lang="pl">Gwiazdy amerykańskiego kina</title>
+    <sub-title lang="pl">Sandra Bullock</sub-title>
+    <date>2024</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4419712.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">S1E2</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20270101082000 +0000" stop="20270101090000 +0000" channel="Red Carpet">
     <title lang="pl">Arabela</title>
     <sub-title lang="pl">Ucieczka Arabeli</sub-title>
     <desc lang="pl">Córka władcy Krainy Baśni, księżniczka Arabela (Jana Nagyová), jest ścigana przez chytrego i zarozumiałego czarodzieja Rumburaka (Jirzí Lábus). Ucieka przed nim do rzeczywistego świata. Spotyka tu Petra Majera (Vladimír Dlouhý), obywatela Czechosłowacji. Z biegiem czasu zakochuje się w nim. Losy bohaterów tego serialu często zależą od użycia magicznych przedmiotów. Najważniejszym z nich jest pierścień życzeń. Akcja serialu dzieje się w świecie baśniowych postaci, a także w realiach socjalistycznej Czechosłowacji. Fantastycznym elementom towarzyszy humorystyczna krytyka obyczajów czechosłowackich w dobie przełomu lat 70. i 80. XX w.</desc>
@@ -1074368,7 +1074474,7 @@ Cała Kraina Baśni czeka z niecierpliwością na kolejną dobranockę, którą 
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20270101085500 +0000" stop="20270101093500 +0000" channel="Red Carpet">
+  <programme start="20270101090000 +0000" stop="20270101093500 +0000" channel="Red Carpet">
     <title lang="pl">Arabela</title>
     <sub-title lang="pl">Zniknięcie Piotra</sub-title>
     <desc lang="pl">Córka władcy Krainy Baśni, księżniczka Arabela (Jana Nagyová), jest ścigana przez chytrego i zarozumiałego czarodzieja Rumburaka (Jirzí Lábus). Ucieka przed nim do rzeczywistego świata. Spotyka tu Petra Majera (Vladimír Dlouhý), obywatela Czechosłowacji. Z biegiem czasu zakochuje się w nim. Losy bohaterów tego serialu często zależą od użycia magicznych przedmiotów. Najważniejszym z nich jest pierścień życzeń. Akcja serialu dzieje się w świecie baśniowych postaci, a także w realiach socjalistycznej Czechosłowacji. Fantastycznym elementom towarzyszy humorystyczna krytyka obyczajów czechosłowackich w dobie przełomu lat 70. i 80. XX w.</desc>
@@ -1074407,7 +1074513,7 @@ Cała Kraina Baśni czeka z niecierpliwością na kolejną dobranockę, którą 
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20270101095000 +0000" stop="20270101113000 +0000" channel="Red Carpet">
+  <programme start="20270101095000 +0000" stop="20270101112500 +0000" channel="Red Carpet">
     <title lang="pl">Jak wyrwać ząb wielorybowi</title>
     <desc lang="pl">Anna (Jana Preissová) jest tancerką baletową, samotnie wychowującą ośmioletniego syna, Vaszka (Tomáš Holý). Mimo że balet zajmuje jej mnóstwo czasu, Anna stara się nie zaniedbywać syna i poświęcać mu wiele uwagi. Chłopiec jest impulsywny i ma głowę pełną pomysłów, które często wprawiają ją w zakłopotanie. Vaszko bardzo kocha matkę i zrobiłby wszystko, by była szczęśliwa, dlatego też postanawia znaleźć dla niej odpowiedniego kandydata na męża. Pewnego dnia za radą gosposi Anna bierze kilka dni wolnego i zabiera syna na wycieczkę w góry. Jednak zaraz po przyjeździe do schroniska okazuje się, że musi wracać do miasta. Kobieta postanawia zostawić Vaszka z dawnym znajomym, Luboszem (František Němec), który jest tam ratownikiem górskim. Mężczyzna spędzając czas z Vaszkiem uświadamia sobie, że chłopiec może być jego synem. Anna jednak temu zaprzecza. Mimo to Lubosz zrobi wszystko, by odzyskać jej miłość i poświęcić się Annie i jej synowi, bez którego nie wyobraża już sobie życia.</desc>
     <credits>
@@ -1074425,7 +1074531,7 @@ Cała Kraina Baśni czeka z niecierpliwością na kolejną dobranockę, którą 
     </credits>
     <date>1977</date>
     <category lang="pl">komedia</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028562.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5047861.jpg" />
     <country lang="pl">"Czechosłowacja"</country>
     <rating>
       <value>12</value>
@@ -1074434,33 +1074540,7 @@ Cała Kraina Baśni czeka z niecierpliwością na kolejną dobranockę, którą 
       <value>7/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101113000 +0000" stop="20270101114500 +0000" channel="Red Carpet">
-    <title lang="pl">Muzyczny express gold</title>
-    <sub-title lang="pl">Sylwestrowe hity</sub-title>
-    <desc lang="pl">W programie pojawią się największe gwiazdy muzyki i klasyczne przeboje. Poświęcony jest również fenomenom w światowej muzyce rozrywkowej.</desc>
-    <date>2018</date>
-    <category lang="pl">program muzyczny</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5950677.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">E6</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20270101114500 +0000" stop="20270101120000 +0000" channel="Red Carpet">
-    <title lang="pl">Dziesięć najlepszych</title>
-    <sub-title lang="pl">Święty Mikołaj na wielkim ekranie</sub-title>
-    <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
-    <date>2018</date>
-    <category lang="pl">program rozrywkowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4104936.jpg" />
-    <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">E36</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20270101120000 +0000" stop="20270101122500 +0000" channel="Red Carpet">
+  <programme start="20270101112500 +0000" stop="20270101114500 +0000" channel="Red Carpet">
     <title lang="pl">Top 13 - ranking gwiazd</title>
     <sub-title lang="pl">Najpiękniejsze jarmarki bożonarodzeniowe w Europie</sub-title>
     <desc lang="pl">W programie znajdzie się trochę ciekawej wiedzy. Jego idea to: sprawdzanie, prześwietlanie i wybieranie - najlepszych, najgorszych, najbogatszych, najbiedniejszych oraz fascynujących znanych osób.</desc>
@@ -1074473,7 +1074553,46 @@ Cała Kraina Baśni czeka z niecierpliwością na kolejną dobranockę, którą 
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20270101122500 +0000" stop="20270101143500 +0000" channel="Red Carpet">
+  <programme start="20270101114500 +0000" stop="20270101120000 +0000" channel="Red Carpet">
+    <title lang="pl">Muzyczny express gold</title>
+    <sub-title lang="pl">Sylwestrowe hity</sub-title>
+    <desc lang="pl">W programie pojawią się największe gwiazdy muzyki i klasyczne przeboje. Poświęcony jest również fenomenom w światowej muzyce rozrywkowej.</desc>
+    <date>2018</date>
+    <category lang="pl">program muzyczny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5950677.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E6</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20270101120000 +0000" stop="20270101122000 +0000" channel="Red Carpet">
+    <title lang="pl">Dziesięć najlepszych</title>
+    <sub-title lang="pl">Święty Mikołaj na wielkim ekranie</sub-title>
+    <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
+    <date>2018</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4104936.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E36</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20270101122000 +0000" stop="20270101123000 +0000" channel="Red Carpet">
+    <title lang="pl">Dziesięć najlepszych</title>
+    <sub-title lang="pl">Filmy, które przypomną uroki zimy</sub-title>
+    <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
+    <date>2018</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4104936.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E37</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20270101123000 +0000" stop="20270101144000 +0000" channel="Red Carpet">
     <title lang="pl">Śniadanie u Tiffany'ego</title>
     <desc lang="pl">Czarująca Holly Golightly (Audrey Hepburn) przyjeżdża z prowincji do Nowego Jorku z myślą o zrobieniu wielkiej kariery. Dziewczyna prowadzi nieco ekscentryczny tryb życia, jest zwariowana i nierozważna. Jej złym nawykiem jest zapominanie kluczy od frontowych drzwi domu, w którym mieszka. Najbardziej cierpi na tym sąsiad, budzony przez roztargnioną dziewczynę bez względu na porę. Pewnego wieczoru Holly dzwoni do mieszkania nowego lokatora, Paula Varjaka (George Peppard), początkującego pisarza. Tak nawiązuje się między nimi znajomość, która szybko przeradza się w przyjaźń. Wkrótce mężczyzna uświadamia sobie, że jest zakochany w uroczej dziewczynie. Ona odrzuca jednak jego oświadczyny, marząc o małżeństwie z milionerem. Ekranizacja powieści Trumana Capote'a. Film został nagrodzony Oscarem za muzykę i piosenkę "Moon River", wykonywaną przez Audrey Hepburn.</desc>
     <credits>
@@ -1074500,19 +1074619,19 @@ Cała Kraina Baśni czeka z niecierpliwością na kolejną dobranockę, którą 
       <value>8/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101143500 +0000" stop="20270101145500 +0000" channel="Red Carpet">
+  <programme start="20270101144000 +0000" stop="20270101150000 +0000" channel="Red Carpet">
     <title lang="pl">A billionaire love triangle</title>
     <desc lang="pl">Ambitna Elena przyjmuje zlecenie od miliardera Juliana. Sprawy się komplikują, gdy pojawia się Damian. To brat i rywal Juliana, a zarazem dawna miłość Eleny. Musi ona wybrać między karierą a sercem.</desc>
     <date>2026</date>
     <category lang="pl">telenowela</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028560.jpg" />
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4777374.jpg" />
     <country lang="pl">"USA"</country>
     <episode-num system="onscreen">S1E2</episode-num>
     <rating>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20270101145500 +0000" stop="20270101153500 +0000" channel="Red Carpet">
+  <programme start="20270101150000 +0000" stop="20270101154000 +0000" channel="Red Carpet">
     <title lang="pl">Dzieci Diuny</title>
     <desc lang="pl">Na planecie Diuna nadszedł czas zmian. Wskutek nawadniania i sadzenia roślinności zmniejsza się obszar pustynny. Giną czerwie i "przyprawa" - poszukiwany w całym galaktycznym imperium narkotyk. Arrakin, stolica Diuny, to dom imperatora - Paula Atrydy Muad'Diba (Alec Newman). Dzięki jego proroczym wizjom dokonano wielu podbojów na innych planetach. Teraz wyrusza on na pustynię, pozostawiając władzę w rękach opętanej siostry Alii (Daniela Amavia). Rządzi ona w imieniu dzieci Paula - bliźniąt, które kiedy dorosną, zmienią na zawsze oblicze Diuny i wszechświata. Pomoże im w tym zakon Bene Gesserit.</desc>
     <credits>
@@ -1074540,7 +1074659,7 @@ Cała Kraina Baśni czeka z niecierpliwością na kolejną dobranockę, którą 
       <value>5/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101153500 +0000" stop="20270101161500 +0000" channel="Red Carpet">
+  <programme start="20270101154000 +0000" stop="20270101162000 +0000" channel="Red Carpet">
     <title lang="pl">Dzieci Diuny</title>
     <desc lang="pl">Na planecie Diuna nadszedł czas zmian. Wskutek nawadniania i sadzenia roślinności zmniejsza się obszar pustynny. Giną czerwie i "przyprawa" - poszukiwany w całym galaktycznym imperium narkotyk. Arrakin, stolica Diuny, to dom imperatora - Paula Atrydy Muad'Diba (Alec Newman). Dzięki jego proroczym wizjom dokonano wielu podbojów na innych planetach. Teraz wyrusza on na pustynię, pozostawiając władzę w rękach opętanej siostry Alii (Daniela Amavia). Rządzi ona w imieniu dzieci Paula - bliźniąt, które kiedy dorosną, zmienią na zawsze oblicze Diuny i wszechświata. Pomoże im w tym zakon Bene Gesserit
 Dzieci Paula i Chani, syn Leto II (James McAvoy) i córka Ghanima (Jessica Brooks) wchodzą już w wiek dorosły. Opiekę nad nimi sprawuje siostra cesarza Alia (Daniela Amavia) oraz księżniczka Irulan (Julie Cox). Do Arrakis odwiedzić swoje wnuki przybywa Lady Jessica (Alice Krige). Jej wizyta okazuje się zbawienna w skutkach, bowiem Alia coraz bardziej traci nad sobą kontrolę i zaczyna w swoim szaleństwie zagrażać dzieciom. Zostaje podjęta decyzja, aby ukryć następców tronu przed jej gniewem. Sytuację komplikuje jeszcze bardziej intryga księżniczki Wensicii (Susan Sarandon), która zamierza obalić dynastię Atrydów.</desc>
@@ -1074569,32 +1074688,33 @@ Dzieci Paula i Chani, syn Leto II (James McAvoy) i córka Ghanima (Jessica Brook
       <value>5/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101161500 +0000" stop="20270101163000 +0000" channel="Red Carpet">
-    <title lang="pl">Stars Over the Deck</title>
-    <desc lang="pl">Na luksusowym jachcie splatają się losy załogi i pasażerów.</desc>
-    <date>2026</date>
-    <category lang="pl">serial obyczajowy</category>
-    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028560.jpg" />
-    <country lang="pl">"Słowacja"</country>
-    <episode-num system="onscreen">E1</episode-num>
-    <rating>
-      <value>12</value>
-    </rating>
-  </programme>
-  <programme start="20270101163000 +0000" stop="20270101164500 +0000" channel="Red Carpet">
+  <programme start="20270101162000 +0000" stop="20270101163500 +0000" channel="Red Carpet">
     <title lang="pl">Stars Over the Deck</title>
     <desc lang="pl">Na luksusowym jachcie splatają się losy załogi i pasażerów.</desc>
     <date>2026</date>
     <category lang="pl">serial obyczajowy</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028574.jpg" />
     <country lang="pl">"Słowacja"</country>
+    <episode-num system="onscreen">E1</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20270101163500 +0000" stop="20270101165500 +0000" channel="Red Carpet">
+    <title lang="pl">Stars Over the Deck</title>
+    <desc lang="pl">Na luksusowym jachcie splatają się losy załogi i pasażerów.</desc>
+    <date>2026</date>
+    <category lang="pl">serial obyczajowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5028560.jpg" />
+    <country lang="pl">"Słowacja"</country>
     <episode-num system="onscreen">E2</episode-num>
     <rating>
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20270101164500 +0000" stop="20270101170500 +0000" channel="Red Carpet">
+  <programme start="20270101165500 +0000" stop="20270101170500 +0000" channel="Red Carpet">
     <title lang="pl">Black Run</title>
+    <desc lang="pl">Val d'Isere. Steven, słynny narciarz, rozbija się podczas wyścigu. Catherine opuszcza go, ale po latach wraca w Alpy u boku narzeczonego, planując ślub w ośrodku, który należy do Stevena.</desc>
     <date>2026</date>
     <category lang="pl">serial obyczajowy</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4777374.jpg" />
@@ -1074604,7 +1074724,7 @@ Dzieci Paula i Chani, syn Leto II (James McAvoy) i córka Ghanima (Jessica Brook
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20270101170500 +0000" stop="20270101185500 +0000" channel="Red Carpet">
+  <programme start="20270101170500 +0000" stop="20270101184500 +0000" channel="Red Carpet">
     <title lang="pl">Żona dla Mikołaja</title>
     <desc lang="pl">Los Angeles. Od śmierci męża Beth (Crystal Bernard) samotnie wychowuje synka, Jake'a (Dominic Scott Kay). Pracująca w branży reklamowej kobieta utraciła wiarę w miłość. Zbliża się Boże Narodzenie. Beth szykuje kampanię promującą najnowszy produkt. Chce do niej zaangażować kogoś, kto wcieli się w postać Świętego Mikołaja. Sama Beth nie wierzy w niego i usiłuje wytłumaczyć Jake'owi, że ktoś taki naprawdę nie istnieje. Mimo to jej syn pisze do Mikołaja list z prośbą o nowego tatę. Tymczasem na biegunie północnym syn Świętego Mikołaja, Nick (Steve Guttenberg), szykuje się do przejęcia obowiązków ojca. Najpierw musi jednak znaleźć sobie żonę. Wkrótce Nick otrzymuje list Jake'a i zaczyna interesować się Beth. Niestety, przywrócenie kobiecie wiary w miłość wcale nie będzie łatwe.</desc>
     <credits>
@@ -1074631,7 +1074751,20 @@ Dzieci Paula i Chani, syn Leto II (James McAvoy) i córka Ghanima (Jessica Brook
       <value>5/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101185500 +0000" stop="20270101192000 +0000" channel="Red Carpet">
+  <programme start="20270101184500 +0000" stop="20270101190000 +0000" channel="Red Carpet">
+    <title lang="pl">Dziesięć najlepszych</title>
+    <sub-title lang="pl">Świąteczne hity filmowe</sub-title>
+    <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
+    <date>2018</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4104936.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E4</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20270101190000 +0000" stop="20270101192000 +0000" channel="Red Carpet">
     <title lang="pl">A billionaire love triangle</title>
     <desc lang="pl">Ambitna Elena przyjmuje zlecenie od miliardera Juliana. Sprawy się komplikują, gdy pojawia się Damian. To brat i rywal Juliana, a zarazem dawna miłość Eleny. Musi ona wybrać między karierą a sercem.</desc>
     <date>2026</date>
@@ -1074694,7 +1074827,7 @@ Dzieci Paula i Chani, syn Leto II (James McAvoy) i córka Ghanima (Jessica Brook
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20270101223000 +0000" stop="20270101230500 +0000" channel="Red Carpet">
+  <programme start="20270101223000 +0000" stop="20270101230000 +0000" channel="Red Carpet">
     <title lang="pl">Dziesięć najlepszych</title>
     <sub-title lang="pl">Najlepsze filmy erotyczne</sub-title>
     <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
@@ -1074707,7 +1074840,20 @@ Dzieci Paula i Chani, syn Leto II (James McAvoy) i córka Ghanima (Jessica Brook
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20270101230500 +0000" stop="20270102005500 +0000" channel="Red Carpet">
+  <programme start="20270101230000 +0000" stop="20270101231500 +0000" channel="Red Carpet">
+    <title lang="pl">Dziesięć najlepszych</title>
+    <sub-title lang="pl">Najbardziej dochodowe filmy 18+</sub-title>
+    <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
+    <date>2018</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4104936.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E20</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20270101231500 +0000" stop="20270102010500 +0000" channel="Red Carpet">
     <title lang="pl">Zjedzeni żywcem</title>
     <desc lang="pl">Właściciel położonego na bagnach hotelu, Stary Judd (Neville Brand), trzyma obok swojego przybytku krokodyla. Pewnej nocy do pensjonatu przybywa rodzina. Pobyt zmienia się w koszmar.</desc>
     <credits>
@@ -1074734,7 +1074880,7 @@ Dzieci Paula i Chani, syn Leto II (James McAvoy) i córka Ghanima (Jessica Brook
       <value>4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102005500 +0000" stop="20270102030000 +0000" channel="Red Carpet">
+  <programme start="20270102010500 +0000" stop="20270102030500 +0000" channel="Red Carpet">
     <title lang="pl">Koszmary</title>
     <desc lang="pl">Peter Quint (Marlon Brando) i pani Jessel (Stephanie Beacham) zostają zabici. Detektywi odtwarzają wydarzenia, które doprowadziły do zbrodni. Popełniły ją dzieci będące pod opieką ofiar zabójstwa.</desc>
     <credits>
@@ -1074758,7 +1074904,7 @@ Dzieci Paula i Chani, syn Leto II (James McAvoy) i córka Ghanima (Jessica Brook
       <value>4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102030000 +0000" stop="20270102034000 +0000" channel="Red Carpet">
+  <programme start="20270102030500 +0000" stop="20270102034000 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1074794,7 +1074940,7 @@ Dzieci Paula i Chani, syn Leto II (James McAvoy) i córka Ghanima (Jessica Brook
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20270102045500 +0000" stop="20270102053000 +0000" channel="Red Carpet">
+  <programme start="20270102045500 +0000" stop="20270102052500 +0000" channel="Red Carpet">
     <title lang="pl">Kabaret bez granic</title>
     <desc lang="pl">Wystąpią Trzecia Strona Medalu, Czwarta Fala, FiFa-RaFa, Z Konopi, A JAK!, a także Antoni Gorgoń-Grucha. Widzowie mogą liczyć na zabawne monologi, piosenki oraz scenki z trafnymi obserwacjami.</desc>
     <date>2024</date>
@@ -1074806,15 +1074952,41 @@ Dzieci Paula i Chani, syn Leto II (James McAvoy) i córka Ghanima (Jessica Brook
       <value>12</value>
     </rating>
   </programme>
-  <programme start="20270102053000 +0000" stop="20270102060000 +0000" channel="Red Carpet">
+  <programme start="20270102052500 +0000" stop="20270102054500 +0000" channel="Red Carpet">
     <title lang="pl">Dziesięć najlepszych</title>
-    <sub-title lang="pl">Święty Mikołaj na wielkim ekranie</sub-title>
+    <sub-title lang="pl">Najpiękniejsze suknie z niezapomnianych filmów</sub-title>
     <desc lang="pl">W programie przedstawiane są najciekawsze zjawiska popkultury i świata rozrywki, które przynoszą olbrzymie dochody.</desc>
     <date>2018</date>
     <category lang="pl">program rozrywkowy</category>
     <icon src="https://ptv-prod.wphcdn.cloud/media/akpa4104936.jpg" />
     <country lang="pl">"Polska"</country>
-    <episode-num system="onscreen">E36</episode-num>
+    <episode-num system="onscreen">E16</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20270102054500 +0000" stop="20270102055500 +0000" channel="Red Carpet">
+    <title lang="pl">Ikony</title>
+    <sub-title lang="pl">Alfred Hitchcock</sub-title>
+    <desc lang="pl">Poszczególne odcinki są poświęcone legendom, których biografie do dziś budzą zainteresowanie widzów. Ich twórczość zyskała miano ponadczasowej, zaś twarze są rozpoznawalne w Polsce i na świecie.</desc>
+    <date>2021</date>
+    <category lang="pl">program rozrywkowy</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa3897318.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E26</episode-num>
+    <rating>
+      <value>12</value>
+    </rating>
+  </programme>
+  <programme start="20270102055500 +0000" stop="20270102060000 +0000" channel="Red Carpet">
+    <title lang="pl">Cannes 2024</title>
+    <sub-title lang="pl">2025 - THE PHEONICIEN SCHEME</sub-title>
+    <desc lang="pl">Relacje z 77. Festiwalu Filmowego w Cannes 2024.</desc>
+    <date>2024</date>
+    <category lang="pl">magazyn kulturalny</category>
+    <icon src="https://ptv-prod.wphcdn.cloud/media/akpa5950681.jpg" />
+    <country lang="pl">"Polska"</country>
+    <episode-num system="onscreen">E1</episode-num>
     <rating>
       <value>12</value>
     </rating>
