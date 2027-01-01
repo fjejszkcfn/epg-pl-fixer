@@ -1069568,6 +1069568,53 @@ Sezon: 2027
     <date>2026</date>
     <episode-num system="onscreen">S3</episode-num>
   </programme>
+  <programme start="20270102072500 +0100" stop="20270102082000 +0100" channel="Super Express">
+    <title lang="pl">WARZECHA KONTRA</title>
+    <desc lang="pl">Program, dzięki, któremu będziesz na bieżąco z informacjami ze Świata. Usłyszysz opinie cenionych specjalistów w danej dziedzinie. Nie zabraknie również zaciętych dyskusji i ostrej wymiany zdań.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S3</episode-num>
+  </programme>
+  <programme start="20270102082000 +0100" stop="20270102085500 +0100" channel="Super Express">
+    <title lang="pl">ALFABET MILLERA NA ŻYWO</title>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20270102085500 +0100" stop="20270102093500 +0100" channel="Super Express">
+    <title lang="pl">Co nas czeka?</title>
+    <desc lang="pl">Cykl wywiadów z ekspertami, dziennikarzami i pasjonatami otwierający widzowi świat, który może być dla niego zupełnie obcy.</desc>
+    <date>2024</date>
+    <episode-num system="onscreen">S1E65</episode-num>
+  </programme>
+  <programme start="20270102093500 +0100" stop="20270102102000 +0100" channel="Super Express">
+    <title lang="pl">NAJSZTUB PYTA</title>
+    <desc lang="pl">Piotr Najsztub co tydzień zapraszać będzie swoich gości na pogłębioną rozmowę o polityce, wyzwaniach współczesności i czekającej nas przyszłości.</desc>
+    <date>2025</date>
+    <episode-num system="onscreen">E56</episode-num>
+  </programme>
+  <programme start="20270102102000 +0100" stop="20270102111500 +0100" channel="Super Express">
+    <title lang="pl">WARZECHA KONTRA</title>
+    <desc lang="pl">Program, dzięki, któremu będziesz na bieżąco z informacjami ze Świata. Usłyszysz opinie cenionych specjalistów w danej dziedzinie. Nie zabraknie również zaciętych dyskusji i ostrej wymiany zdań.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S3</episode-num>
+  </programme>
+  <programme start="20270102111500 +0100" stop="20270102123500 +0100" channel="Super Express">
+    <title lang="pl">Komentarze</title>
+    <desc lang="pl">Karolina Pajączkowska zaprasza swoich gości do rozmowy na temat bieżących wydarzeń sceny politycznej.</desc>
+    <date>2025</date>
+    <episode-num system="onscreen">S1</episode-num>
+  </programme>
+  <programme start="20270102123500 +0100" stop="20270102133500 +0100" channel="Super Express">
+    <title lang="pl">WARZECHA KONTRA</title>
+    <desc lang="pl">Program, dzięki, któremu będziesz na bieżąco z informacjami ze Świata. Usłyszysz opinie cenionych specjalistów w danej dziedzinie. Nie zabraknie również zaciętych dyskusji i ostrej wymiany zdań.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S3</episode-num>
+  </programme>
+  <programme start="20270102133500 +0100" stop="20270102143000 +0100" channel="Super Express">
+    <title lang="pl">Co nas czeka?</title>
+    <desc lang="pl">Cykl wywiadów z ekspertami, dziennikarzami i pasjonatami otwierający widzowi świat, który może być dla niego zupełnie obcy.</desc>
+    <date>2024</date>
+    <episode-num system="onscreen">S1E67</episode-num>
+  </programme>
   <programme start="20261231000500 +0000" stop="20261231010500 +0000" channel="Pogoda24 TV">
     <title lang="pl">77 TV 4: Przypadki sąsiedzkie</title>
   </programme>
@@ -1070138,9 +1070185,219 @@ Sezon: 2027
     <date>2027</date>
     <category lang="pl">Muzyka</category>
   </programme>
-  <programme start="20270101060800 +0000" stop="20270102000000 +0000" channel="Quadro 4K">
+  <programme start="20270101060800 +0000" stop="20270101064200 +0000" channel="Quadro 4K">
     <title lang="pl">Ледяной мир Гренландии</title>
     <desc lang="pl">Суровая природа Гренландии превращает край вечной мерзлоты в необыкновенный мир фантастических пейзажей. Могучие ледники медленно движутся среди гор, огромные айсберги дрейфуют в холодных водах, а ледяные каньоны и глубокие фьорды создают впечатляющие панорамы, сформированные тысячелетиями.</desc>
+    <date>2027</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20270101064200 +0000" stop="20270101071900 +0000" channel="Quadro 4K">
+    <title lang="pl">Technorelaks. Tokio</title>
+    <desc lang="pl">Токио – это город, где сливаются передовые технологии и моменты тишины. В этом видео вы сможете насладиться атмосферой технорелакса, наблюдая, как инновационные технологии и спокойные уголки города переплетаются, создавая уникальное сочетание современности и гармонии.</desc>
+    <date>2027</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20270101071900 +0000" stop="20270101080300 +0000" channel="Quadro 4K">
+    <title lang="pl">Świat żółwi morskich</title>
+    <desc lang="pl">Программа перенесет вас в удивительный океанический мир, полный ярких красок и спокойствия. Вы станете свидетелем жизни черепах, которые уже миллионы лет бороздят морские просторы. Наблюдайте за грациозными движениями черепах, слушайте успокаивающий шум волн и наслаждайтесь красотой коралловых рифов.</desc>
+    <date>2027</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20270101080300 +0000" stop="20270101084700 +0000" channel="Quadro 4K">
+    <title lang="pl">Transylwania</title>
+    <desc lang="pl">Программа приглашает вас в мистическое путешествие по одному из самых загадочных регионов Румынии. Здесь вы найдете средневековые замки, окруженные легендами, живописные деревни и дикие карпатские леса. Узнайте больше о культуре и традициях Трансильвании, ее истории и народных поверьях!</desc>
+    <date>2027</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20270101084700 +0000" stop="20270101090100 +0000" channel="Quadro 4K">
+    <title lang="pl">Dolina Mont-Avic. Włochy</title>
+    <desc lang="pl">Вы отправитесь в долину Мон-Авик, расположенную в Италии, чтобы исследовать ее удивительные природные красоты. Долина, окруженная горными вершинами, привлекает путешественников не только своими живописными пейзажами, но и историей, тесно связанной с культурным наследием региона. Италия.</desc>
+    <date>2027</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20270101090100 +0000" stop="20270101093300 +0000" channel="Quadro 4K">
+    <title lang="pl">Na końcu świata (Australia)</title>
+    <desc lang="pl">Австралия – это место, где древние традиции переплетаются с современностью, а дикая природа поражает своим разнообразием. Россия.</desc>
+    <date>2027</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20270101093300 +0000" stop="20270101100400 +0000" channel="Quadro 4K">
+    <title lang="pl">Egipt od Nilu po piramidy</title>
+    <desc lang="pl">Зрителей ждет увлекательное погружение в атмосферу загадочного Египта. Маршрут пролегает вдоль великого Нила, где на каждом повороте открываются новые тайны древней цивилизации. Величественные пирамиды, загадочные храмы, древние города и уникальные традиции оживают на экране, позволяя почувствовать дух времени и узнать, как река Нил повлияла на развитие культуры, архитектуры и образа жизни народа.</desc>
+    <date>2027</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20270101100400 +0000" stop="20270101104700 +0000" channel="Quadro 4K">
+    <title lang="pl">Jeden dzień we Włoszech</title>
+    <desc lang="pl">Вы готовы перенестись в страну солнца, вина и страстей? Совершите увлекательное путешествие по итальянскому полуострову, впитывая ароматы свежих продуктов на рынках Рима, наслаждаясь итальянской кухней в уютных ресторанах Флоренции и любуясь закатами на берегах Неаполя.</desc>
+    <date>2027</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20270101104700 +0000" stop="20270101124200 +0000" channel="Quadro 4K">
+    <title lang="pl">Melodia chmur</title>
+    <desc lang="pl">Это видео переносит в мир неба, где каждое облако напоминает произведение искусства. Наслаждайтесь видом облаков, которые мягко меняют свои формы и танцуют на ветру, создавая атмосферу спокойствия и гармонии. Погрузитесь в эти умиротворяющие моменты, наполняя душу тишиной и легкостью.</desc>
+    <date>2027</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20270101124200 +0000" stop="20270101132000 +0000" channel="Quadro 4K">
+    <title lang="pl">Charakter stanu Idaho</title>
+    <desc lang="pl">Отправляйтесь в путешествие по одному из самых живописных регионов США – штату Айдахо! Вы откроете для себя великолепие горных хребтов, бурных рек, густых лесов и уникальных геотермальных источников. Узнайте, как местные экосистемы приспосабливаются к различным климатическим зонам, и познакомьтесь с редкими видами животных и растений, обитающими в этом регионе. Россия.</desc>
+    <date>2027</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20270101132000 +0000" stop="20270101135600 +0000" channel="Quadro 4K">
+    <title lang="pl">Wybrzeże Morza Czarnego</title>
+    <desc lang="pl">Добро пожаловать на побережье Черного моря – уникальное место, где сливаются величие природы и магия бескрайних горизонтов. В этом видео мы приглашаем вас насладиться величественными пейзажами, горным воздухом и успокаивающим шумом волн. Побережье Черного моря поражает своим разнообразием: от живописных песчаных пляжей и уютных бухт до захватывающих дух скал и зеленых холмов.</desc>
+    <date>2027</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20270101135600 +0000" stop="20270101142600 +0000" channel="Quadro 4K">
+    <title lang="pl">Madera. Portugalia</title>
+    <desc lang="pl">Мадейра – это португальский остров, который по праву считается природным раем. В этом видео вы сможете полюбоваться зелеными холмами, величественными горами и живописными побережьями, почувствовать атмосферу спокойствия и уединенности, наслаждаясь природной красотой этого удивительного уголка мира.</desc>
+    <date>2027</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20270101142600 +0000" stop="20270101150100 +0000" channel="Quadro 4K">
+    <title lang="pl">Wiosenny szkic</title>
+    <desc lang="pl">Присоединяйтесь к нам в путешествии по живописным уголкам. Мы покажем вам всю красоту пробуждающейся природы глазами талантливых фотографов и художников, откроем секреты весенних растений и познакомимся с редкими животными, возвращающимися домой после зимовки.</desc>
+    <date>2027</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20270101150100 +0000" stop="20270101153200 +0000" channel="Quadro 4K">
+    <title lang="pl">Irlandia – Szmaragdowy Kraj</title>
+    <desc lang="pl">Вы окажетесь в Ирландии, известной своими зелеными холмами, древними замками и живописными пейзажами. В передаче расскажем о природных богатствах страны, ее культуре и традициях, которые сохраняются на протяжении веков. Вы увидите, как Ирландия сочетает в себе древнее наследие и уникальную атмосферу.</desc>
+    <date>2027</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20270101153200 +0000" stop="20270101155500 +0000" channel="Quadro 4K">
+    <title lang="pl">d/s Złoty Pierścień Rosji</title>
+    <desc lang="pl">Приглашаем вас в увлекательное путешествие по историческим и культурным жемчужинам нашей страны! Документальный проект погрузит вас в атмосферу древних городов, каждый из которых хранит свою уникальную историю и традиции. Не пропустите возможность открыть для себя Россию с новой стороны и насладиться красотой ее Золотого кольца! Россия.</desc>
+    <date>2027</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20270101155500 +0000" stop="20270101170100 +0000" channel="Quadro 4K">
+    <title lang="pl">Park Narodowy Yellowstone</title>
+    <desc lang="pl">Отправляемся в путешествие по одному из старейших и самых известных национальных парков мира – Йеллоустоуна! Этот уникальный заповедник поражает разнообразием природных чудес: гейзеры, горячие источники, водопады и густые леса соседствуют с обширными равнинами, где свободно разгуливают бизоны, волки и медведи гризли.</desc>
+    <date>2027</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20270101170100 +0000" stop="20270101172700 +0000" channel="Quadro 4K">
+    <title lang="pl">d/f Toronto: miasto nad jeziorem</title>
+    <desc lang="pl">Путешествуем в один из красивейших мегаполисов мира, где каждый район – словно отдельная история. Город, знаменитый своим динамичным ритмом жизни, ультрасовременными высотками и уникальной мультикультурной средой. Мы покажем вам, почему Торонто заслуженно считается одним из лучших мест для жизни и путешествий. Канада.</desc>
+    <date>2027</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20270101172700 +0000" stop="20270101182900 +0000" channel="Quadro 4K">
+    <title lang="pl">Natura Skandynawii</title>
+    <desc lang="pl">Узнайте больше о редких видах животных, обитающих в суровых условиях севера, и насладитесь красотой природных ландшафтов, которые кажутся неотделимыми от мифологии викингов. Погружайтесь в атмосферу спокойствия и гармонии, наблюдая за уникальной природой Скандинавии! Германия.</desc>
+    <date>2027</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20270101182900 +0000" stop="20270101184700 +0000" channel="Quadro 4K">
+    <title lang="pl">Geometria miejska</title>
+    <desc lang="pl">Город – это не только здания и дороги, но и сложная система форм, линий и пропорций, создающих особую атмосферу мегаполиса. Архитектурные детали, скрытые в повседневности, становятся предметом пристального внимания: как простые элементы превращаются в произведения искусства, как гармония и контрасты влияют на комфорт и настроение жителей. Путешествие по улицам, площадям и паркам позволит взглянуть.</desc>
+    <date>2027</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20270101184700 +0000" stop="20270101191800 +0000" channel="Quadro 4K">
+    <title lang="pl">W świecie kwiatów</title>
+    <desc lang="pl">Приглашаем вас окунуться в удивительный мир цветов! В этой программе мы отправимся в путешествие по самым красивым уголкам планеты, чтобы узнать больше о разнообразии растительного мира. Вы увидите редкие виды цветов, услышите интересные факты об их происхождении и роли в экосистеме.</desc>
+    <date>2027</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20270101191800 +0000" stop="20270101202100 +0000" channel="Quadro 4K">
+    <title lang="pl">d/f kraje Beneluksu</title>
+    <desc lang="pl">От круизов по каналам Амстердама до прогулок по сказочным площадям Брюсселя и знакомства с живописными деревнями Люксембурга – предлагаем вашему вниманию эксклюзивное путешествие по странам Бенилюкса. Почувствуйте аромат голландских тюльпанов, попробуйте знаменитое бельгийское пиво и проникнитесь уютом малых княжеств. Россия.</desc>
+    <date>2027</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20270101202100 +0000" stop="20270101210100 +0000" channel="Quadro 4K">
+    <title lang="pl">Wyspa Aruba. Karibs</title>
+    <desc lang="pl">Приглашаем вас в солнечное приключение по острову Аруба в Карибском море! В программе вы сможете насладиться великолепными пляжами с белым песком, бирюзовыми водами океана и уникальной флорой и фауной региона. Узнайте больше о местной культуре, традициях и образе жизни, а также исследуйте скрытые уголки этого тропического рая. Россия.</desc>
+    <date>2027</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20270101210100 +0000" stop="20270101213300 +0000" channel="Quadro 4K">
+    <title lang="pl">Niemcy</title>
+    <desc lang="pl">Приглашаем вас в увлекательное путешествие по Германии! Мы познакомим вас с культурой, историей и достопримечательностями этой удивительной страны. Вы увидите знаменитые замки, современные мегаполисы, живописные деревушки и национальные парки. Присоединяйтесь к нам и откройте для себя Германию с новой стороны! Германия.</desc>
+    <date>2027</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20270101213300 +0000" stop="20270101220400 +0000" channel="Quadro 4K">
+    <title lang="pl">Ptaki tropikalne</title>
+    <desc lang="pl">Погрузитесь в яркий мир тропических птиц вместе с нашей программой! Вас ждут завораживающие кадры экзотических пернатых обитателей джунглей, их удивительные песни и поведение в естественной среде обитания. Узнайте больше о разнообразии видов, их привычках и роли в экосистеме! Россия.</desc>
+    <date>2027</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20270101220400 +0000" stop="20270101225000 +0000" channel="Quadro 4K">
+    <title lang="pl">Jezioro Tahoe</title>
+    <desc lang="pl">Программа приглашает вас в путешествие к одному из самых живописных пресноводных водоемов Северной Америки. Озеро Тахо славится своей кристально чистой водой и захватывающими дух пейзажами. Вы узнаете о его уникальной экосистеме, богатой флоре и фауне, а также о том, как местные жители и туристы наслаждаются этим природным чудом круглый год. США.</desc>
+    <date>2027</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20270101225000 +0000" stop="20270101235400 +0000" channel="Quadro 4K">
+    <title lang="pl">Muzyczny relaks (Olafur Arnalds, Islandia)</title>
+    <desc lang="pl">Это видео, которое погружает в мир звуков, создающих атмосферу спокойствия и гармонии. Слушайте умиротворяющие мелодии, которые плавно перетекают в звуки природы, помогая избавиться от стресса и найти внутренний баланс. Это путешествие в мир музыки и тишины, которое подарит вам мгновения полного покоя.</desc>
+    <date>2027</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20270101235400 +0000" stop="20270102000000 +0000" channel="Quadro 4K">
+    <title lang="pl">д/с Удивительные пейзажи</title>
+    <desc lang="pl">Отправьтесь в захватывающее визуальное путешествие по самым живописным и труднодоступным уголкам нашей планеты. С высоты птичьего полета открываются грандиозные панорамы нетронутой природы: величественные горные хребты, бескрайние океанские просторы, густые первозданные леса и безмолвные пустыни. Уникальные съемки позволяют по-новому взглянуть на великолепие окружающего мира, ощутить гармонию прир.</desc>
+    <date>2027</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20270102004800 +0000" stop="20270102014000 +0000" channel="Quadro 4K">
+    <title lang="pl">Podróż w jesień</title>
+    <desc lang="pl">Погрузитесь в золотую пору года вместе с программой на канале про природу! Осень – время, когда природа преображается, даря нам яркие краски и особые звуки. Мы отправимся в путешествие по лесам и полям, чтобы показать, как меняются ландшафты, как готовятся к зиме животные и растения. Россия.</desc>
+    <date>2027</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20270102014000 +0000" stop="20270102021700 +0000" channel="Quadro 4K">
+    <title lang="pl">d/s Świat dzikiej przyrody</title>
+    <desc lang="pl">Погрузитесь в удивительный мир дикой природы вместе с нашей программой! Вас ждут захватывающие истории о жизни животных в разных уголках планеты, редкие кадры их поведения в естественной среде обитания и увлекательные рассказы о сохранении биоразнообразия. Узнайте, как животные приспосабливаются к изменениям климата, какие удивительные стратегии выживания они используют, как человек влияет на их с.</desc>
+    <date>2027</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20270102021700 +0000" stop="20270102030100 +0000" channel="Quadro 4K">
+    <title lang="pl">Portugalia</title>
+    <desc lang="pl">Программа приглашает вас в увлекательное путешествие по стране контрастов и традиций. Узнайте больше о португальской культуре, гастрономии и богатейшем морском наследии. Португалия – это место, где прошлое встречается с настоящим, а теплое Средиземноморское солнце согревает душу. Португалия.</desc>
+    <date>2027</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20270102030100 +0000" stop="20270102031300 +0000" channel="Quadro 4K">
+    <title lang="pl">Spaceruj po dachach</title>
+    <desc lang="pl">Эксклюзивная экскурсия проведет вас по панорамным крышам городских высоток, открывающим фантастические перспективы. Легендарные здания, живописные кварталы и исторические достопримечательности предстанут перед вами в новом свете. Этот проект подарит ни с чем несравнимые впечатления!</desc>
+    <date>2027</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20270102031300 +0000" stop="20270102034500 +0000" channel="Quadro 4K">
+    <title lang="pl">Miejskie krajobrazy Szkocji</title>
+    <desc lang="pl">Путешествие по городским ландшафтам Шотландии открывает удивительный мир, где прошлое встречается с настоящим на каждом шагу. Пешеходные улицы, уютные парки, старинные мосты и современные районы создают неповторимый облик городов. Архитектурные детали, зеленые зоны и водные пространства формируют особую атмосферу, в которой хочется задержаться подольше. Оцените, как гармонично вписаны природные эл.</desc>
+    <date>2027</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20270102034500 +0000" stop="20270102041800 +0000" channel="Quadro 4K">
+    <title lang="pl">Wodospady Kalifornii</title>
+    <desc lang="pl">Приглашаем вас окунуться в мир природных чудес Калифорнии! В нашем эфире – программа, которая перенесет вас в мир мощных потоков воды, струящихся среди живописных гор и лесов. Насладитесь видом величественных водопадов, наслаждайтесь звуками бурлящей воды и шелестом листвы.</desc>
+    <date>2027</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20270102041800 +0000" stop="20270102045000 +0000" channel="Quadro 4K">
+    <title lang="pl">Paryskie chwile</title>
+    <desc lang="pl">Париж – это особая атмосфера, ощущение праздника и праздник вкуса, будь то кофе в крошечной кофейне Монмартра или дегустация вин в маленьком бистро Латинского квартала. Во Франции жизнь течет медленно, давая возможность наслаждаться каждым моментом, каждым звуком, ароматом и вкусом.</desc>
+    <date>2027</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20270102045000 +0000" stop="20270102055200 +0000" channel="Quadro 4K">
+    <title lang="pl">Natura Hiszpanii</title>
+    <desc lang="pl">Захватывающие виды горных массивов, бескрайние пляжи, загадочные леса и пустыни – все это разнообразие природы Испании раскрывается в каждом эпизоде. Вы узнаете о национальных парках, охраняемых территориях и природных феноменах, которые формируют уникальный климат и биоразнообразие страны. Путешествие по самым красивым и малоизвестным уголкам позволит взглянуть на Испанию с новой стороны, вдохнов.</desc>
+    <date>2027</date>
+    <category lang="pl">Muzyka</category>
+  </programme>
+  <programme start="20270102055200 +0000" stop="20270103000000 +0000" channel="Quadro 4K">
+    <title lang="pl">Czarnogóra w poszukiwaniu skarbów przyrody</title>
+    <desc lang="pl">Отправляемся в Черногорию – страну, где природа сохранила свою первозданную красоту. В этой программе мы предлагаем вам открыть для себя настоящие природные сокровища Балканского полуострова. Вы увидите кристально чистые озера, высокие горы, густые леса и живописные побережья Адриатического моря. Россия.</desc>
     <date>2027</date>
     <category lang="pl">Muzyka</category>
   </programme>
