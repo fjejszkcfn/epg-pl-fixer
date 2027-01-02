@@ -1072772,6 +1072772,50 @@ Sezon: 2027
     <date>2026</date>
     <episode-num system="onscreen">S2</episode-num>
   </programme>
+  <programme start="20270103071500 +0100" stop="20270103082000 +0100" channel="Super Express">
+    <title lang="pl">DUDEK O POLITYCE</title>
+    <desc lang="pl">Antoni Dudek analizuje najważniejsze wydarzenia polityczne w Polsce i na świecie, przybliżając widzom mechanizmy decyzyjne oraz wpływ polityki na codzienne życie.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20270103082000 +0100" stop="20270103091500 +0100" channel="Super Express">
+    <title lang="pl">WARZECHA KONTRA</title>
+    <desc lang="pl">Program, dzięki, któremu będziesz na bieżąco z informacjami ze Świata. Usłyszysz opinie cenionych specjalistów w danej dziedzinie. Nie zabraknie również zaciętych dyskusji i ostrej wymiany zdań.</desc>
+    <date>2026</date>
+    <episode-num system="onscreen">S3</episode-num>
+  </programme>
+  <programme start="20270103091500 +0100" stop="20270103095000 +0100" channel="Super Express">
+    <title lang="pl">ALFABET MILLERA NA ŻYWO</title>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20270103095000 +0100" stop="20270103114000 +0100" channel="Super Express">
+    <title lang="pl">NOCNA ZMIANA</title>
+    <desc lang="pl">Co tydzień autorzy komentują bieżące wydarzenia polityczne, analizują zachodzące zmiany i dzielą się opiniami na najważniejsze tematy.</desc>
+    <date>2026</date>
+  </programme>
+  <programme start="20270103114000 +0100" stop="20270103122500 +0100" channel="Super Express">
+    <title lang="pl">NAJSZTUB PYTA</title>
+    <desc lang="pl">Piotr Najsztub co tydzień zapraszać będzie swoich gości na pogłębioną rozmowę o polityce, wyzwaniach współczesności i czekającej nas przyszłości.</desc>
+    <date>2025</date>
+    <episode-num system="onscreen">E56</episode-num>
+  </programme>
+  <programme start="20270103122500 +0100" stop="20270103130000 +0100" channel="Super Express">
+    <title lang="pl">ALFABET MILLERA NA ŻYWO</title>
+    <date>2026</date>
+    <episode-num system="onscreen">S2</episode-num>
+  </programme>
+  <programme start="20270103130000 +0100" stop="20270103135500 +0100" channel="Super Express">
+    <title lang="pl">SUPER RING</title>
+    <desc lang="pl">Artur Jarząbek zaprasza do studia ekspertów oraz gości, by wspólnie przeanalizować najnowsze informacje wpływające na codzienne życie widzów.</desc>
+    <date>2026</date>
+  </programme>
+  <programme start="20270103135500 +0100" stop="20270103145500 +0100" channel="Super Express">
+    <title lang="pl">Co nas czeka?</title>
+    <desc lang="pl">Cykl wywiadów z ekspertami, dziennikarzami i pasjonatami otwierający widzowi świat, który może być dla niego zupełnie obcy.</desc>
+    <date>2024</date>
+    <episode-num system="onscreen">S1E67</episode-num>
+  </programme>
   <programme start="20270101000500 +0000" stop="20270101010500 +0000" channel="Pogoda24 TV">
     <title lang="pl">77 TV 5: Przypadki zaskakujących zawodów</title>
   </programme>
